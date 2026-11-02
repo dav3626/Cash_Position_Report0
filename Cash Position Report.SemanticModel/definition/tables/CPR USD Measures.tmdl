@@ -1,0 +1,926 @@
+table 'CPR USD Measures'
+	lineageTag: c6f7aa61-4690-4ab2-9620-f39574ac17a2
+
+	measure 'USD Total Cash Balance' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Total Cash Balance] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Total Cash Balance] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: 0a976744-d10f-4f18-aad5-6c870dd1e880
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Payables & Current Liabilities' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Payables & CurLiab RunT Minus 2239] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Payables & CurLiab RunT Minus 2239] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 320468bc-d00c-4b83-b19b-95ef32e8b1da
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Short-term Receivables' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term C&R RunT - 1239] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term C&R RunT - 1239] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 91e34016-39be-49c8-9319-b5e1036d04c5
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal DS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal DS] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal DS] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 0bf23346-711b-49ad-bdff-ef49bb5320d8
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal FD' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal FD] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal FD] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: dbda541f-8a4e-4a0a-83db-5236d580ecb5
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal GCM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal GCM] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal GCM] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: e3700c85-4c03-44d1-8892-fe258b35db9d
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal JF' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal JF] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal JF] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 95b572e2-e03d-4b70-a1c5-1036f8a301a6
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal LDHR' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal LDHR] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal LDHR] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 6a6c3217-1950-4ce5-8388-e29826ca2f8e
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal LS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal LS] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal LS] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: e22e6240-7d5d-4fc0-a01b-a7cec2718a13
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal Nat Leadership' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Nat Leadership] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Nat Leadership] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: ea9fff4e-0059-4beb-b5dd-51e6702d02b0
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal Ops' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Ops] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Ops] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 6b729a1b-ccc8-4a2f-9f0f-1b2711092104
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Other] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Other] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 90015f36-1d31-4a6a-9212-73bae52b41b0
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal Resource Mins Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Resource Mins Other] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Resource Mins Other] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 587ac455-6ab9-4d1c-9747-534b15a28edd
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal SLM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal SLM] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal SLM] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 5c440b23-6b47-49d9-ac86-6fdf0726ca27
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal Staff' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Staff] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Staff] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 7331ab60-a456-44d7-a982-51a54709a4c7
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal LDHR' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal LDHR] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal LDHR] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: d9a678d8-5354-4cec-9010-e581e81c057c
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal DS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal DS] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal DS] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 440081d7-9a10-481b-9690-877de4e011e6
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal FD' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal FD] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal FD] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 6c618056-cd02-4847-9651-f73d21cc2d2a
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal GCM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal GCM] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal GCM] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: dd2c51ea-408c-45c6-84ce-7f87439484ef
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal JF' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal JF] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal JF] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 15c37416-1e86-439c-bf86-68e2e1031499
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal SLM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal SLM] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal SLM] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 250ac9bd-04a9-4f77-b764-85de8a6cf3ef
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal LS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal LS] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal LS] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 0bcdb6fa-d9db-4cb7-aad2-6ac17357088b
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal Nat Leadership' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Nat Leadership] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Nat Leadership] * [xRate USDperLC]
+			    )
+			)
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 7f184a08-2d1f-47a9-bc48-fb5b9a06785c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD NegBal Ops' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Ops] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Ops] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 0ba9d62e-0f6e-40e3-8331-19396fc686ef
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Other] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Other] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 09c162d1-d90f-40b1-95a2-6f717661e0df
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal Resource Mins Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Resource Mins Other] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Resource Mins Other] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 2486dbfb-134a-4259-be7c-3dbfbcf8ddf8
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal Staff' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Staff] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Staff] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 739e3393-d10b-4fb6-aa2c-235bdd488766
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor FD' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor FD] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor FD] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 0d24ac92-a38f-4131-a762-3c257d13e644
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor LDHR' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor LDHR] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor LDHR] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 3c434dd2-4355-4c05-8776-dc5c3752e9dc
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor GCM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor GCM] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor GCM] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 9b0665c9-6df5-4cd0-b436-3939b02e5727
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor Nat Leadership' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Nat Leadership] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Nat Leadership] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: edb6abdf-6886-4f90-9d9c-813162e9f388
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor Ops' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Operations] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Operations] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 4d9ced5b-cd86-452e-b265-ff37eb949053
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Other] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Other] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 8a3677f2-885c-4c28-b3f7-905a9a573b30
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor Resource Min' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Resource Min] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Resource Min] * [xRate USDperLC]
+			    )
+			)
+		formatString: 0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: ed73838d-bd02-4cec-8c06-6a647aa3b33c
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor JF' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor JF] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor JF] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: cf29d344-8442-47d7-9a8b-0f0529de8f92
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor All' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor All] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor All] * [xRate USDperLC]
+			    )
+			)
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 9ef71268-1469-449f-97cd-fed02fa4bb8c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD Donor Staff' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Staff] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Staff] * [xRate USDperLC]
+			    )
+			)
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 8a94ef86-533b-4812-92a3-69a1d52cd28e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD Donor LS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor LS] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor LS] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 6718b06a-5182-499f-9b9c-0f350b93dc2b
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Unrestricted Fund Balance' = ```
+			
+			    [USD Total Cash Balance] 
+			  + [USD Donor All] 
+			  + [USD Other Restrictions Running Total]
+			```
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 8d701fc8-90e4-45a5-9418-2acfbdc4aba5
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Unrestricted Fund Balance after Internal Restrictions' = ```
+			
+			    [USD Unrestricted Fund Balance] + [USD Internal All]
+			```
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 5d07baea-8e02-4e40-af5a-61a88d31c9d4
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal All' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Internal Restricted Sum] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Internal Restricted Sum] * [xRate USDperLC]
+			    )
+			)
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 9560d621-04e8-436f-8551-f59777a7eb93
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD Donor SLM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor SLM] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor SLM] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 5ad3b63a-feed-4238-8c64-e54754c89087
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor Resource Mins Other' = ```
+			
+			    [USD Donor Resource Min] - [USD Donor JF]
+			```
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 97b78861-0371-4125-80a3-b23e57274df5
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Donor DS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor DS] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor DS] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 5fdd78ac-9442-4b7d-8ef6-885b224131cf
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Average Expenses Monthly' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [12 Month Avg Min Exp] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [12 Month Avg Min Exp] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 5ffa2bec-4059-4c3d-93be-38f8150e6c50
+
+		changedProperty = FormatString
+
+	measure 'USD Total Balance' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [RC Bal Total LC] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [RC Bal Total LC] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		lineageTag: 44295fbb-307a-465a-ac4c-6ffadfc732ff
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Internal' = ```
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Internal Restricted Sum] * [xRate USDperLC],
+			    SUMX ( 
+			        VALUES ( 'Entity Profile'[Entity Name] ), 
+			        [Internal Restricted Sum] ) * [xRate USDperLC]
+			)
+			```
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 494da169-8860-4553-a73b-d058e460099c
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD NegBal NotStaff' = ```
+			
+			    [LC NegBal NotStaff] * [xRate USDperLC]
+			```
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 70e6aad4-15fb-4b40-a306-cee0ad41aa72
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD NegBal All' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal All] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal All] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 91c1f418-7b49-4a75-9c75-b7328cbd9991
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Money at Regional Bank Accounts' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Money at Regional Bank Accounts] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Money at Regional Bank Accounts] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: c678099a-4f6c-43bf-95fe-dedfaa41e029
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Short-Term Collectibles - Condensed' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term Collectibles & Receivables Running Total] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term Collectibles & Receivables Running Total] * [xRate USDperLC]
+			    )
+			) + [USD Money at Regional Bank Accounts]
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: b84c52b5-c644-4dc6-8df2-3a87aaf1265e
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Transmittal Cash Clearing' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Transmittal Cash Clearing] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Transmittal Cash Clearing] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: 33d04eeb-bc77-469f-8ac4-b864f5b66497
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Bank & Cash' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Total Bank & Cash] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Total Bank & Cash] * [xRate USDperLC]
+			    )
+			)
+		displayFolder: 0 Cash Measures
+		lineageTag: 5dd544bf-4add-4d56-b80c-45f74281de62
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD Short-Term Receivables & Payables Condensed' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term Receivables & Payables] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term Receivables & Payables] * [xRate USDperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 46977d65-db26-4025-9218-207037402011
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'USD Financial Agility Measure Adjusted' =
+			
+			DIVIDE (
+			    [USD Unrestricted Fund Balance],
+			    [USD Average Expenses Monthly Adjusted],
+			    BLANK ()
+			)
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 3d9f3f97-5058-411b-a801-a11a2234d486
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD Average Expenses Monthly Adjusted' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [12 Month Avg Min Exp Adjusted] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [12 Month Avg Min Exp Adjusted] * [xRate USDperLC] )
+			   )
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 51f8e504-f524-4e7b-af6a-25ffe4689401
+
+	measure 'USD Financial Agility Measure' =
+			
+			DIVIDE (
+			    [USD Unrestricted Fund Balance],
+			    [USD Average Expenses Monthly],
+			    BLANK ()
+			)
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 24681511-86b7-4dc0-9326-40410bdfcf79
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'xRate USDperLC' =
+			
+			CALCULATE (
+			    SELECTEDVALUE ( 'Exchange Rate Table'[Exchange_Rate] ),
+			    'Exchange Rate Table'[Base_Currency] = "USD"
+			)
+			//This is intended to be used in a Matrix where the context will limit Local Currency & the MonthYear each to a single value.
+		displayFolder: 0 Cash Measures
+		lineageTag: 65490d10-15b0-43e1-96d1-824465411079
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'xRate LCperUSD' = ```
+			
+			    DIVIDE ( 1, [xRate USDperLC], BLANK () )
+			```
+		displayFolder: 0 Cash Measures
+		lineageTag: b59f3512-e669-4577-b46e-891d52a9c6f5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'USD Other Restrictions Running Total' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term Receivables & Liabilities RunT] * [xRate USDperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term Receivables & Liabilities RunT] * [xRate USDperLC]
+			    )
+			)
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 96a8e00e-869f-428d-8db1-cb14836542c8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'CPR USD Measures-2227db15-0c00-4bf8-bc07-fb6c355c920f' = m
+		mode: import
+		queryGroup: 'Measure Tables'
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_QueryRelationships = {"columnCount":0,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":[],"ColumnCount":0,"KeyColumnNames":[],"ColumnIdentities":[],"RelationshipInfo":[]}
+
+	annotation PBI_ResultType = Table
+

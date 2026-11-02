@@ -1,0 +1,62 @@
+relationship 703f4431-7f5c-4ba4-b7f7-a2e37206a06b
+	fromColumn: 'RC Balances'.'Entity Wid - Fin Acct Wid'
+	toColumn: 'RC List'.'Entity Wid - Fin Acct Wid'
+
+relationship 1a286cbe-79b7-43fc-90df-96cd572e2a1e
+	fromColumn: 'RC List'.'MCC WID'
+	toColumn: MCC.'MCC WID'
+
+relationship b3631529-1559-ec8c-e33b-fd5c7710fe17
+	isActive: false
+	fromColumn: 'RC List'.entity_wid
+	toColumn: ISO3.'Netsuite Numerical ID'
+
+relationship 9ea08106-f948-5a7b-e11b-4aeccf8d214c
+	fromColumn: Language2.Language
+	toColumn: Language2-master.'Language Name'
+
+relationship 09b43567-ded5-6ccc-cef6-3af231c545e7
+	fromColumn: 'NS Transactions 4 CPR'.gl_account_wid
+	toColumn: 'GL Accounts NS'.'GL Acct WID'
+
+relationship 77fe42dd-32b4-9d63-f11d-19891270c12d
+	fromColumn: 'NS Transactions 4 CPR'.'Entity-RC WID'
+	toColumn: 'RC List'.'Entity Wid - Fin Acct Wid'
+
+relationship 33a453cc-e5e7-6557-5165-4dc4460c4351
+	fromColumn: 'Fiscal Period Table'.'Account Period ID'
+	toColumn: 'Date Table'.'Account Period ID'
+
+relationship AutoDetected_3fffb807-9b42-4bb0-aedc-819edc4c453c
+	fromColumn: 'NS Transactions 4 CPR'.'AcctPerID.FisCalID'
+	toColumn: 'Fiscal Period Table'.'AcctPerID.FisCalID'
+
+relationship ccca58ef-c17f-f7ba-1c11-6149416b47df
+	fromColumn: 'NS Transactions 4 CPR'.entity_wid
+	toColumn: 'Entity Profile'.'Row Wid'
+
+relationship b2957155-5104-584c-43e1-b4dc9716fa1a
+	fromColumn: 'RC Balances'.'Entity WID'
+	toColumn: 'Entity Profile'.'Row Wid'
+
+relationship dd13f342-5fcf-56fe-2bef-55642e1a7816
+	toCardinality: many
+	fromColumn: 'Exchange Rate Table'.Local_Currency
+	toColumn: 'Entity Profile'.'Base Currency Name'
+
+relationship f3b4bed7-0e0a-8791-9e94-9692628e2823
+	fromColumn: 'Entity Profile'.'IFM ISO 3 Code'
+	toColumn: ISO3.'IFM ISO 3 Code'
+
+relationship b6070ee5-a8e0-df18-6ea4-61d5e1987763
+	fromColumn: 'Exchange Rate Table'.MonthYearDate
+	toColumn: 'Date Table'.MonthYearDate
+
+relationship 10f67607-cc2b-c432-155e-e3afe5717d47
+	fromColumn: 'RC Balances'.'AcctPerID.FisCalID'
+	toColumn: 'Fiscal Period Table'.'AcctPerID.FisCalID'
+
+relationship 4b0d4fbf-f2c6-d080-621f-693805c6c3e2
+	fromColumn: 'NS Transactions 4 CPR'.cpr_designation_wid
+	toColumn: 'CPR Designation Types'.cpr_designation_wid
+

@@ -1,0 +1,96 @@
+table 'Data Dictionary'
+	lineageTag: eee37271-238f-4be3-8fa6-a2fc93c8ac99
+
+	column Name
+		lineageTag: 6c24f137-09a1-48bf-bd87-477caa40030a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Name]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		lineageTag: e42e6997-a359-4d89-ac7a-fb891cee36d2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Description]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Expression
+		lineageTag: f5ce5cd9-a84b-41d0-a255-91c47055c9a5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Expression]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Type
+		lineageTag: 0d54061c-01fa-4ca3-a30b-1c0ea3862ad2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Type]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Location
+		lineageTag: 901a9e00-1f3b-4d8c-9b69-32da74a1003b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Location]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Data Dictionary' = calculated
+		mode: import
+		source = ```
+				
+				VAR vColumns =
+				    SELECTCOLUMNS ( 
+				        FILTER ( INFO.VIEW.COLUMNS(),
+				            [Table] <> "Data Dictionary" && NOT ( [IsHidden] )
+				        ),
+				        "Type", "Column", 
+				        "Name", [Name],
+				        "Description", [Description],
+				        "Location", [Table],
+				        "Expression", [Expression]
+				    )
+				VAR vMeasures =
+				    SELECTCOLUMNS ( 
+				        FILTER ( INFO.VIEW.MEASURES(),
+				            [Table] <> "Data Dictionary" && NOT ( [IsHidden] )
+				        ),
+				        "Type", "Measure", 
+				        "Name", [Name],
+				        "Description", [Description],
+				        "Location", [Table],
+				        "Expression", [Expression]
+				    )
+				VAR vTables =
+				    SELECTCOLUMNS ( 
+				        FILTER ( INFO.VIEW.TABLES(),
+				            [Name] <> "Data Dictionary" && NOT ( [IsHidden] )
+				        ),
+				        "Type", "Table", 
+				        "Name", [Name],
+				        "Description", [Description],
+				        "Location", BLANK(),
+				        "Expression", [Expression]
+				    )
+				VAR vRelationships =
+				    SELECTCOLUMNS ( 
+				        INFO.VIEW.RELATIONSHIPS(),
+				        "Type", "Relationship", 
+				        "Name", [Relationship],
+				        "Description", BLANK(),
+				        "Location", BLANK(),
+				        "Expression", [Relationship]
+				    )
+				RETURN
+				
+				UNION ( vMeasures, vColumns, vTables, vRelationships )
+				```
+
+	annotation PBI_Id = de59481d3efa43539d747d776644dc74
+

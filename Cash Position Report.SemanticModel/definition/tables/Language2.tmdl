@@ -1,0 +1,76 @@
+table Language2
+	lineageTag: 5c79f3fe-dde1-4efb-a08e-f879c230aa63
+
+	column Language
+		dataType: string
+		lineageTag: ed09ba74-7e18-4600-b15e-6874f56f8af5
+		summarizeBy: none
+		sourceColumn: Language
+
+		annotation SummarizationSetBy = Automatic
+
+	column Term
+		dataType: string
+		lineageTag: 3edd4327-c045-417f-9292-f6911b940106
+		summarizeBy: none
+		sourceColumn: Term
+
+		annotation SummarizationSetBy = Automatic
+
+	column Definition-English
+		dataType: string
+		lineageTag: 04eb2720-52d7-45b6-9061-eb9d4e01b4e1
+		summarizeBy: none
+		sourceColumn: Definition-English
+
+		annotation SummarizationSetBy = Automatic
+
+	column Comment-English
+		dataType: string
+		lineageTag: c1f1011f-55c5-4e31-9bcb-872f0a42b089
+		summarizeBy: none
+		sourceColumn: Comment-English
+
+		annotation SummarizationSetBy = Automatic
+
+	column Comment-Translated
+		dataType: string
+		lineageTag: 2469bea0-c658-4ff0-b1b1-bce22f12229f
+		summarizeBy: none
+		sourceColumn: Comment-Translated
+
+		annotation SummarizationSetBy = Automatic
+
+	column Definition-Translated
+		dataType: string
+		lineageTag: e236b9a7-a1b5-4a31-8806-ede166775762
+		summarizeBy: none
+		sourceColumn: Definition-Translated
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Term Translated'
+		dataType: string
+		lineageTag: 81381bcf-82c7-4ca6-98b9-697e3556f9b0
+		summarizeBy: none
+		sourceColumn: Term Translated
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Language2 = m
+		mode: import
+		queryGroup: 'Language Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f5605162-1e4d-411c-b052-952121f3e02d" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f5605162-1e4d-411c-b052-952121f3e02d"]}[Data],
+				    Translations1 = #"f5605162-1e4d-411c-b052-952121f3e02d"{[entity="Translations 4 CPR",version=""]}[Data]
+				in
+				    Translations1
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

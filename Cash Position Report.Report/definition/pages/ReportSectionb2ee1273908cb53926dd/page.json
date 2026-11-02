@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSectionb2ee1273908cb53926dd",
+  "displayName": "Jesus Film Negative",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter582a6f03c73cbd69209b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic NegBal JF"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "Pod32",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "Param_Filter582a6f03c73cbd69209b",
+        "boundFilter": "Filter582a6f03c73cbd69209b",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic NegBal JF"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode"
+}

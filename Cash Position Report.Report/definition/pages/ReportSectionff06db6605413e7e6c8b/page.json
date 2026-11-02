@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSectionff06db6605413e7e6c8b",
+  "displayName": "DS Internal",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter6bdb335661905f05a62f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Internal DS"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "Pod15",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "Param_Filter6bdb335661905f05a62f",
+        "boundFilter": "Filter6bdb335661905f05a62f",
+        "fieldExpr": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Internal DS"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode"
+}

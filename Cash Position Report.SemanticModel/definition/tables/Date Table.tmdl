@@ -1,0 +1,150 @@
+table 'Date Table'
+	lineageTag: 00106e58-72d7-4fba-9157-4e68282977b0
+
+	column 'Account Period ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 94713eca-d6c0-4422-857b-131d3f19f73f
+		summarizeBy: none
+		sourceColumn: Account Period ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Filtered Calendar Month' =
+			
+			IF (
+			    LASTDATE ( 'Date Table'[MonthYearDate] ) > TODAY (),
+			    BLANK (),
+			    LASTDATE ( 'Date Table'[MonthYearDate] )
+			)
+		formatString: mmmm yyyy
+		lineageTag: 838c3046-1c96-42d5-a2a5-909f7683b054
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column 'End of Month' = EOMONTH ( LASTDATE ( 'Date Table'[MonthYearDate] ), 0)
+		formatString: Short Date
+		lineageTag: f57f83e8-1aea-4ab5-b6e1-98ecbd7ed412
+		summarizeBy: none
+
+		changedProperty = DataType
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 117a3d33-7e16-4b4e-81d0-43bb5634b6e4
+		summarizeBy: none
+		sourceColumn: Rank
+
+		annotation SummarizationSetBy = User
+
+	column 'Display Date'
+		dataType: string
+		lineageTag: 81fc4e96-d959-4597-a051-cc4e9345eb82
+		summarizeBy: none
+		sourceColumn: Display Date
+		sortByColumn: Rank
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d53c4d47-cc3d-4189-9462-236bb1a7f510
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column MonthYearDate
+		dataType: dateTime
+		formatString: mmmm yyyy
+		lineageTag: 7ff2d37c-772a-4714-89c7-38d098d01e76
+		summarizeBy: none
+		sourceColumn: MonthYearDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column MonthYearText
+		dataType: string
+		lineageTag: 48af4a64-9284-48b4-b723-9a7c4a98f29f
+		summarizeBy: none
+		sourceColumn: MonthYearText
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: eb495985-e242-46ba-9c4b-d6c3620eaf74
+		summarizeBy: none
+		sourceColumn: Quarter
+		sortByColumn: QuarterSort
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: d4b0a45e-4c9c-47cf-8283-675e7c3daacd
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: MonthSort
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuarterSort
+		dataType: int64
+		formatString: 0
+		lineageTag: d67ebcf3-55e9-4072-a42b-1b3d1784c84f
+		summarizeBy: none
+		sourceColumn: QuarterSort
+
+		annotation SummarizationSetBy = User
+
+	column MonthSort
+		dataType: int64
+		formatString: 0
+		lineageTag: b7ebb57f-9dbe-4740-aa98-41213a44d5f3
+		summarizeBy: none
+		sourceColumn: MonthSort
+
+		annotation SummarizationSetBy = User
+
+	partition 'Date Table-7218cfa8-f1d2-4742-a28d-9ecb13c354cb' = m
+		mode: import
+		queryGroup: 'Date Tables'
+		source =
+				let
+				    Source = PowerBI.Dataflows(null),
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+				    #"Date Table NS1" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Date Table NS 4 CPR"]}[Data]
+				in
+				    #"Date Table NS1"
+
+	annotation PBI_QueryRelationships = {"columnCount":3,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":["Section1/Date Table/Sheet1_Sheet.{Column1,0}","Section1/Date Table/Sheet1_Sheet.{Column2,1}","Section1/Date Table/Changed Type.{Calendar Month Name and Year - Text,2}"],"ColumnCount":3,"KeyColumnNames":[],"ColumnIdentities":["Section1/Date Table/Sheet1_Sheet.{Column1,0}","Section1/Date Table/Sheet1_Sheet.{Column2,1}","Section1/Date Table/Changed Type.{Calendar Month Name and Year - Text,2}"],"RelationshipInfo":[]}
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

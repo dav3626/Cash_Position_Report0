@@ -1,0 +1,36 @@
+table Language2-master
+	lineageTag: db10ff9f-3ad5-4b8c-b97e-af6315f221d2
+
+	column 'Language Name'
+		dataType: string
+		lineageTag: a6b7b06e-bf9c-44ff-84e9-7bd6bcf6d4f6
+		summarizeBy: none
+		sourceColumn: Language Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Langauge
+		dataType: string
+		lineageTag: 140b2721-7daf-44f9-8b7f-3b8cd7e7f963
+		summarizeBy: none
+		sourceColumn: Langauge
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Language2-master = m
+		mode: import
+		queryGroup: 'Language Tables'
+		source =
+				let
+				    Source = Language2,
+				    #"Filtered Rows" = Table.SelectRows(Source, each ([Term] = "Language")),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Filtered Rows",{"Language", "Term Translated"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns"),
+				    #"Renamed Columns" = Table.RenameColumns(#"Removed Duplicates",{{"Language", "Language Name"}, {"Term Translated", "Langauge"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

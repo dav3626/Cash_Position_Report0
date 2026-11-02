@@ -1,0 +1,84 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		fastCombine
+		legacyRedirects
+		returnErrorValuesAsNull
+
+queryGroup 'Measure Tables'
+
+	annotation PBI_QueryGroupOrder = 0
+
+queryGroup 'Date Tables'
+
+	annotation PBI_QueryGroupOrder = 1
+
+queryGroup 'Currency & Exchange Rate Tables'
+
+	annotation PBI_QueryGroupOrder = 3
+
+queryGroup 'Language Tables'
+
+	annotation PBI_QueryGroupOrder = 4
+
+queryGroup 'Country/Entity Tables'
+
+	annotation PBI_QueryGroupOrder = 2
+
+queryGroup 'Report Usage Tables'
+
+	annotation PBI_QueryGroupOrder = 6
+
+queryGroup 'NS Financial Tables'
+
+	annotation PBI_QueryGroupOrder = 6
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Measure Table","Measure Table (2)","Calendar Year Based Measures","Fiscal Year Based Measures","CPR Dynamic Measures","CPR Local Measures","CPR USD Measures","CPR Euro Measures","Navigation Measures","RC Measures","A-Currency Table","Currency Options OLD","Currency Options","Exchange Rate Table","Date Table","Fiscal Period Table","NS Transactions 4 CPR","GL Accounts NS","GL Accounts - CPR","Last Closed Month","CPR Designation Types","RC Balances","RC List","ISO3","Entity Profile OLD","Exchange Rate Table OLD","Exchange Rate Table3 OLD","MCC","USD","Page Tracking","Month Table","Date Table (2)","UCT New","Exchange Rate Table -I&E","Temporary Measures","Title Measures","Language2","Language2-master","Latest CPR Trans Date","Pixel Flow URL","RC Balances Acct Periods","RC Balances OLD","RC Balances Not In Entity Profile","Entity Profile","Slicer_Toggle"]
+
+annotation __TEdtr = 1
+
+annotation BestPracticeAnalyzer_IgnoreRules = {"RuleIDs":["OBJECTS_WITH_NO_DESCRIPTION"]}
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","TMDLView_Desktop","DevMode"]
+
+ref table 'RC List'
+ref table MCC
+ref table 'Measure Table'
+ref table 'Date Table'
+ref table ISO3
+ref table 'CPR USD Measures'
+ref table 'CPR Euro Measures'
+ref table 'Fiscal Period Table'
+ref table 'Page Tracking'
+ref table 'Navigation Measures'
+ref table 'CPR Designation Types'
+ref table 'RC Measures'
+ref table 'RC Balances'
+ref table 'UCT New'
+ref table 'Temporary Measures'
+ref table 'Calendar Year Based Measures'
+ref table 'Fiscal Year Based Measures'
+ref table 'CPR Local Measures'
+ref table 'CPR Dynamic Measures'
+ref table 'Currency Options'
+ref table Language2
+ref table Language2-master
+ref table 'Title Measures'
+ref table 'Pixel Flow URL'
+ref table 'NS Transactions 4 CPR'
+ref table 'GL Accounts NS'
+ref table 'Data Dictionary'
+ref table 'Entity Profile'
+ref table 'Exchange Rate Table'
+ref table Chart_Structure
+ref table Slicer_Toggle
+
+ref role Admin
+ref role 'Dynamic RLS'
+
+ref cultureInfo en-US
+

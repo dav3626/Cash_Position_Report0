@@ -1,0 +1,163 @@
+createOrReplace
+
+	table 'Title Measures'
+		lineageTag: 4c229aff-552a-4a76-a6ec-023018b1bfb3
+
+		measure tCountry = ```
+				CALCULATE(
+				    VALUES(Language2[Term Translated]), 
+				    Language2[Term] = "Country"
+				    )
+				
+				```
+			lineageTag: 8ca17839-c0c7-415e-8108-7c4e4e3bf86b
+
+		measure tRegion = ```
+				
+				CALCULATE ( 
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "Region"
+				)
+				```
+			lineageTag: 06833b99-ed75-4181-80f6-bb75f58633ea
+
+		measure tLanguageName =
+				
+				CALCULATE (
+				    VALUES ( 'Language2'[Language] ),
+				    'Language2'[Term] = "Language Name"
+				)
+			lineageTag: 829c0539-e0e4-46e4-8773-a2f7066e349a
+
+		measure tMonth_S_Year = ```
+				
+				CALCULATE ( 
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "Month / Year"
+				    )
+				```
+			lineageTag: 76b9fcca-cbd0-4d57-8256-598ca64b9a9e
+
+		measure tEntity = ```
+				CALCULATE(
+				    VALUES(Language2[Term Translated]), 
+				    Language2[Term] = "Entity"
+				)
+				```
+			lineageTag: ac97d96b-3005-4cfd-9f49-b877f135bba5
+
+		measure tCash_Position_Report = ```
+				
+				CALCULATE (
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "Cash Position Report"
+				)
+				```
+			lineageTag: d9b5853c-9965-4f37-999f-3840b3bd5d17
+
+		measure tCurrency = ```
+				CALCULATE(
+				    VALUES(Language2[Term Translated]), 
+				    Language2[Term] = "Currency"
+				    )
+				```
+			lineageTag: 228786d2-b127-49c0-b463-a25c01187878
+
+		measure tImportant_Notes_Button = ```
+				
+				CALCULATE ( 
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "See Important Notes"
+				)
+				```
+			lineageTag: 610b9d1b-39a2-4504-b2a3-691d78f104bd
+
+		measure tMultiple_Currencies = ```
+				
+				CALCULATE (
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "Multiple Currencies"
+				)
+				```
+			lineageTag: a732d217-7e9a-44c7-95b5-9a5b74b66fe5
+
+		measure tLocal_currency =
+				
+				CALCULATE (
+				    VALUES ( 'Language2'[Term Translated] ),
+				    'Language2'[Term] = "Local"
+				)
+			lineageTag: dc6afd9c-d579-4d0e-a045-867147a47cd7
+
+		measure tDateRange =
+				CALCULATE(
+				    VALUES(Language2[Term Translated]),
+				     Language2[Term] = "Date Range"
+				    )
+			lineageTag: a500bd8d-b760-487b-9164-420a038f3002
+
+		measure TFinancial_Agility_Measure_Trend =
+				
+				CALCULATE (
+				    VALUES ( Language2[Term Translated] ),
+				    Language2[Term] = "Financial Agility Measure Trend"
+				)
+			lineageTag: 33652b5d-56a7-4e74-8681-8b36efeb96ae
+
+		measure tKey_Financial_Balances =
+				
+				CALCULATE (
+				    VALUES ( Language2[Term Translated] ),
+				    Language2[Term] = "Key Financial Balances"
+				)
+			lineageTag: 52c31e05-f1d3-44c4-8f11-b993539968d5
+
+		measure tNo_Currency_Selected = ```
+				
+				CALCULATE (
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "No Currency Selected"
+				)
+				```
+			lineageTag: a28ccdb1-22f6-4393-93a2-69119dd6bbf0
+
+		measure tLanguage =
+				
+				CALCULATE (
+				    VALUES ( 'Language2'[Term Translated] ),
+				    'Language2'[Term] = "Language"
+				)
+			lineageTag: 4694841f-4c02-48c7-9b16-27cb666df1c8
+
+		measure 'tMultiple Currencies Warning 1' = ```
+				
+				CALCULATE (
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "You have chosen entities with multiple currencies. Please narrow your search to include only one currency or choose USD as your currency."
+				)
+				```
+			lineageTag: 4a0fc4b0-f687-479e-bc35-bf03cf7b04af
+
+		measure 'tMultiple Currencies Warning 2' = ```
+				
+				CALCULATE (
+				    VALUES ( Language2[Term Translated] ), 
+				    Language2[Term] = "Summarized data cannot be displayed when there are multiple currencies.  Please narrow your selected countries/entities to include only one currency or change currency selection to EUR or USD."
+				)
+				```
+			lineageTag: 3d403a7e-6982-47d7-8827-d5a987fbd312
+
+		partition 'Title Measures' = m
+			mode: import
+			queryGroup: 'Measure Tables'
+			source =
+					let
+					    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+					    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+					in
+					    #"Removed Columns"
+
+		annotation PBI_ResultType = Table
+
+		annotation PBI_NavigationStepName = Navigation
+

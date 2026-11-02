@@ -1,0 +1,116 @@
+table 'Fiscal Period Table'
+	lineageTag: bd66ef1a-8b97-4f8d-b251-4ce4cee497ae
+
+	column 'Fiscal Calendar ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 50895c51-419e-43a9-bb71-3e07e9586fb9
+		summarizeBy: count
+		sourceColumn: Fiscal Calendar ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Period'
+		dataType: int64
+		formatString: 0
+		lineageTag: 885218c5-ef11-4286-98cb-08c41852bbca
+		summarizeBy: sum
+		sourceColumn: Fiscal Period
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Year'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fbd4e19-0132-452a-97d1-7df73cf47751
+		summarizeBy: sum
+		sourceColumn: Fiscal Year
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Account Period ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: fd7eb2f7-833e-424f-a863-927b58e57844
+		summarizeBy: none
+		sourceColumn: Account Period ID
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Cal Year Date'
+		dataType: dateTime
+		formatString: mmmm yyyy
+		lineageTag: 25f02233-4340-4e2d-a5f2-85077220bfe3
+		summarizeBy: none
+		sourceColumn: Month Cal Year Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column 'AcctPerID.FisCalID'
+		dataType: double
+		lineageTag: b503d2a8-70ee-4fa0-bc10-2c7a962f355e
+		summarizeBy: none
+		sourceColumn: AcctPerID.FisCalID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ending_fy
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 63d48b64-bf72-4615-b1c0-33526b435992
+		summarizeBy: none
+		sourceColumn: ending_fy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'FY Display'
+		dataType: string
+		lineageTag: b2cbc2dd-d89b-4445-81c3-a1f3c74d1c6c
+		summarizeBy: none
+		sourceColumn: FY Display
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Staff Count Year'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 91f5bb9a-c201-4071-bbba-21daf7abb505
+		summarizeBy: none
+		sourceColumn: Staff Count Year
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'Fiscal Period Table-2c9fac4e-b468-4fac-ac3e-728a3d6ecb0f' = m
+		mode: import
+		queryGroup: 'Date Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"a7066a7b-ada6-4721-a9ce-7b81a7661cf7" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="a7066a7b-ada6-4721-a9ce-7b81a7661cf7"]}[Data],
+				    #"Fiscal Period Table_" = #"a7066a7b-ada6-4721-a9ce-7b81a7661cf7"{[entity="Fiscal Period Table (v3)",version=""]}[Data],
+				    #"Reordered Columns" = Table.ReorderColumns(#"Fiscal Period Table_",{"Month Cal Year Date", "Account Period ID", "Fiscal Calendar ID", "AcctPerID.FisCalID", "Fiscal Period", "Fiscal Year"})
+				in
+				    #"Reordered Columns"
+
+	annotation PBI_QueryRelationships = {"columnCount":5,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":["Section1/Fiscal Period Table/Changed Type.{Fiscal Calendar ID,0}","Section1/Fiscal Period Table/Changed Type.{Fiscal Period,1}","Section1/Fiscal Period Table/Changed Type.{Fiscal Year,4}","Section1/Fiscal Period Table/Changed Type.{Account Period ID,2}","Section1/Fiscal Period Table/Changed Type.{Calendar Month,3}"],"ColumnCount":5,"KeyColumnNames":[],"ColumnIdentities":["Section1/Fiscal Period Table/Changed Type.{Fiscal Calendar ID,0}","Section1/Fiscal Period Table/Changed Type.{Fiscal Period,1}","Section1/Fiscal Period Table/Changed Type.{Fiscal Year,4}","Section1/Fiscal Period Table/Changed Type.{Account Period ID,2}","Section1/Fiscal Period Table/Changed Type.{Calendar Month,3}"],"RelationshipInfo":[]}
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

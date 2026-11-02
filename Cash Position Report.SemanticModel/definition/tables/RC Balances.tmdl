@@ -1,0 +1,132 @@
+table 'RC Balances'
+	lineageTag: 10bc48ec-e457-4cbb-99ba-b3d2d9ec4cb1
+
+	column 'Account Period ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ba945e9-e46f-4785-a1a2-0df5f9779a0f
+		summarizeBy: none
+		sourceColumn: Account Period ID
+
+		annotation SummarizationSetBy = User
+
+	column 'Entity Wid - Fin Acct Wid'
+		dataType: string
+		lineageTag: 4613331e-e884-4272-9668-d90906e816c8
+		summarizeBy: none
+		sourceColumn: Entity Wid - Fin Acct Wid
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Entity WID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 241049e7-e354-4a91-84d2-29637b3b5bd0
+		summarizeBy: none
+		sourceColumn: Entity WID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'AcctPerID.FisCalID'
+		dataType: double
+		formatString: 0.0
+		lineageTag: e8aba40f-c902-4191-8724-843c0024001e
+		summarizeBy: none
+		sourceColumn: AcctPerID.FisCalID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Internal Local' =
+			
+			// Gets the Account Period and EntityWid-FinAcctWID from the 'RC Balances' table row context rather than from other tables upstream //
+			VAR vRC = 'RC Balances'[Entity Wid - Fin Acct Wid]
+			VAR vAP = 'RC Balances'[Account Period ID]
+			// Creates a 'vRows' table with a row for each cpr_designation (Donor Funds, Internal Funds, Discretionary Funds, None) //
+			// and a second column "@Amt" which calculates the amount as the sum of local transactions after applying the four filters. //
+			VAR vRows =
+			    CALCULATETABLE (
+			        ADDCOLUMNS (
+			            VALUES ( 'CPR Designation Types'[cpr_designation_name] ),
+			            "@Amt", CALCULATE ( SUM ( 'NS Transactions 4 CPR'[total_local_amount] ) )
+			        ),
+			        'RC List'[Entity Wid - Fin Acct Wid] = vRC,
+			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
+			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        FILTER ( ALL ( 'Fiscal Period Table' ),
+			            'Fiscal Period Table'[Account Period ID] <= vAP )
+			    )
+			// Based on the vRows table determines the Donor Local amount, which is the sum of any positive Donor Funds //
+			// and any negative Internal Funds, Discretionary Funds, or None, provided it is still greater than zero. //
+			VAR vInternal = MAX ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "Internal Funds" ), [@Amt] ), 2 ), 0 )
+			VAR vDonor    = MIN ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "Donor Funds" ), [@Amt] ), 2 ), 0 )
+			VAR vDisc     = MIN ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "Discretionary Funds" ), [@Amt] ), 2 ), 0 )
+			VAR vNone     = MIN ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "None" ), [@Amt] ), 2 ), 0 )
+			RETURN
+			    MAX ( ROUND ( vDonor + vInternal + vDisc + vNone, 2 ), 0 )
+		formatString: #,0
+		lineageTag: 22757641-f3ae-410f-a963-0316d2bb092e
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Donor Local' =
+			
+			// Gets the Account Period and EntityWid-FinAcctWID from the 'RC Balances' table rather than from other tables upstream //
+			VAR vRC = 'RC Balances'[Entity Wid - Fin Acct Wid]
+			VAR vAP = 'RC Balances'[Account Period ID]
+			// Creates a 'vRows' table with a row for each cpr_designation (Donor Funds, Internal Funds, Discretionary Funds, None) //
+			// and a second column "@Amt" which calculates the amount as the sum of local transactions after applying the four filters. //
+			VAR vRows =
+			    CALCULATETABLE (
+			        ADDCOLUMNS (
+			            VALUES ( 'CPR Designation Types'[cpr_designation_name] ),
+			            "@Amt", CALCULATE ( SUM ( 'NS Transactions 4 CPR'[total_local_amount] ) )
+			        ),
+			        'RC List'[Entity Wid - Fin Acct Wid] = vRC,
+			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
+			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        FILTER ( ALL ( 'Fiscal Period Table' ),
+			            'Fiscal Period Table'[Account Period ID] <= vAP )
+			    )
+			// Based on the vRows table determines the Donor Local amount, which is the sum of any positive Donor Funds //
+			// and any negative Internal Funds, Discretionary Funds, or None, provided it is still greater than zero. //
+			VAR vDonor    = MAX ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "Donor Funds" ), [@Amt] ), 2 ), 0 )
+			VAR vInternal = MIN ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "Internal Funds" ), [@Amt] ), 2 ), 0 )
+			VAR vDisc     = MIN ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "Discretionary Funds" ), [@Amt] ), 2 ), 0 )
+			VAR vNone     = MIN ( ROUND ( SUMX ( FILTER ( vRows, [cpr_designation_name] = "None" ), [@Amt] ), 2 ), 0 )
+			RETURN
+			    MAX ( ROUND ( vDonor + vInternal + vDisc + vNone, 2 ), 0 )
+		lineageTag: 92b080a7-404d-4600-91a2-d852384990e4
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Negative Local' = ```
+			
+			    MIN ( [RC Bal Total LC], 0 )
+			```
+		formatString: #,0
+		lineageTag: 0ed83f2e-b647-49a6-9d72-516b5097cf0e
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'RC Balances-5fe672d5-50fa-4213-ac84-38d50bc017fe' = m
+		mode: import
+		queryGroup: 'NS Financial Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f2428caf-744e-4521-96e8-ae5960f9d52b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f2428caf-744e-4521-96e8-ae5960f9d52b"]}[Data],
+				    #"RC Balance Base NoFY_" = #"f2428caf-744e-4521-96e8-ae5960f9d52b"{[entity="RC Balance Base (v2)",version=""]}[Data]
+				in
+				    #"RC Balance Base NoFY_"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

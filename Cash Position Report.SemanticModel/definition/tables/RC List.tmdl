@@ -1,0 +1,98 @@
+table 'RC List'
+	lineageTag: fa84285d-28a4-4aec-9bc7-9e53b4336064
+
+	column 'RC Code'
+		dataType: string
+		lineageTag: f40e52fd-afef-430d-a0d5-c39c062f25ca
+		summarizeBy: none
+		sourceColumn: RC Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RC Name'
+		dataType: string
+		lineageTag: 648527de-5e4c-400d-8387-23ba1ff64fe6
+		summarizeBy: none
+		sourceColumn: RC Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_wid
+		dataType: int64
+		formatString: 0
+		lineageTag: 50899889-8f1c-48ff-9900-5351562571e3
+		summarizeBy: sum
+		sourceColumn: entity_wid
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MCC WID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 24140469-d6b3-4a0b-9748-bc5c0809877b
+		summarizeBy: none
+		sourceColumn: MCC WID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Financial Account is Staff'
+		dataType: string
+		lineageTag: 88511072-0831-4dc0-ad7c-9564569664c1
+		summarizeBy: none
+		sourceColumn: Financial Account is Staff
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Financial Account Source Unique ID'
+		dataType: string
+		lineageTag: b7413e61-cf4a-4132-8311-74762ae21471
+		summarizeBy: none
+		sourceColumn: Financial Account Source Unique ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Entity Wid - Fin Acct Wid'
+		dataType: string
+		lineageTag: f6f847f8-9e31-4100-ad2e-8ffd590569bf
+		summarizeBy: none
+		sourceColumn: Entity Wid - Fin Acct Wid
+
+		annotation SummarizationSetBy = Automatic
+
+	column StaffTerminated
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 1623e575-a754-48b8-a775-4a29c886e2da
+		summarizeBy: none
+		sourceColumn: StaffTerminated
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Staff Unit ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: b5ee4071-3d79-481e-bcd6-0ea1fc691043
+		summarizeBy: count
+		sourceColumn: Staff Unit ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'RC List-774d6820-5b0b-4c4a-9aca-79ee70728721' = m
+		mode: import
+		queryGroup: 'NS Financial Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f2428caf-744e-4521-96e8-ae5960f9d52b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f2428caf-744e-4521-96e8-ae5960f9d52b"]}[Data],
+				    #"RC List w-StaffUnitID_" = #"f2428caf-744e-4521-96e8-ae5960f9d52b"{[entity="RC List w-StaffUnitID",version=""]}[Data]
+				in
+				    #"RC List w-StaffUnitID_"
+
+	annotation PBI_QueryRelationships = {"columnCount":5,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":["Section1/RC List/Changed Type1.{Financial Account Source Unique ID,0}","Section1/RC List/Sheet1_Sheet.{Column2,1}","Section1/RC List/Sheet1_Sheet.{Column3,2}","Section1/RC List/Sheet1_Sheet.{Column4,3}","Section1/RC List/Sheet1_Sheet.{Column5,4}"],"ColumnCount":5,"KeyColumnNames":[],"ColumnIdentities":["Section1/RC List/Changed Type1.{Financial Account Source Unique ID,0}","Section1/RC List/Sheet1_Sheet.{Column2,1}","Section1/RC List/Sheet1_Sheet.{Column3,2}","Section1/RC List/Sheet1_Sheet.{Column4,3}","Section1/RC List/Sheet1_Sheet.{Column5,4}"],"RelationshipInfo":[]}
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

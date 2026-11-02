@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "a77494bb90ab5a5aa48b",
+  "position": {
+    "x": 735,
+    "y": 2,
+    "z": 6000,
+    "height": 50,
+    "width": 515.76001402401607,
+    "tabOrder": 7000
+  },
+  "visualGroup": {
+    "displayName": "FAM Legend",
+    "groupMode": "ScaleMode"
+  }
+}

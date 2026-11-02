@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Cash Position Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9d0b4d1c-0520-4ba7-aa80-1b5c6017d27b"
+  }
+}

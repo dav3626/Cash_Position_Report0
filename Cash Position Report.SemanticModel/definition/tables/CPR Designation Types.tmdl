@@ -1,0 +1,38 @@
+table 'CPR Designation Types'
+	lineageTag: a61cbd50-1587-4795-a03c-d4d091eb5ecd
+
+	column cpr_designation_name
+		dataType: string
+		lineageTag: 90f67136-7369-4f27-9e67-0c4287cb9ba4
+		summarizeBy: none
+		sourceColumn: cpr_designation_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column cpr_designation_wid
+		dataType: int64
+		formatString: 0
+		lineageTag: c7a13f8f-c05f-4419-97b3-8b670de5d630
+		summarizeBy: none
+		sourceColumn: cpr_designation_wid
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'CPR Designation Types-2244e7fc-7741-4a47-b263-90ea61ce1036' = m
+		mode: import
+		queryGroup: 'NS Financial Tables'
+		source =
+				let
+				    Source = PowerBI.Dataflows(null),
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f2428caf-744e-4521-96e8-ae5960f9d52b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f2428caf-744e-4521-96e8-ae5960f9d52b"]}[Data],
+				    #"CPR Designations1" = #"f2428caf-744e-4521-96e8-ae5960f9d52b"{[entity="CPR Designations"]}[Data]
+				in
+				    #"CPR Designations1"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

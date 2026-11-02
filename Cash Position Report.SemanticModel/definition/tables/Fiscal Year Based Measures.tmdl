@@ -1,0 +1,946 @@
+table 'Fiscal Year Based Measures'
+	lineageTag: 79e35cac-2f82-49d2-953c-6e812c22e647
+
+	measure 'FY Avg Ministry Exp Adj 12Month LC' = ```
+			
+			VAR vLP = [Latest Period]  // Gets the latest Account Period ID, based on the current context & the main entity for each country. //
+			RETURN
+			
+			VAR vMaxMonth =
+			    CALCULATE ( 
+			        MAX ( 'Fiscal Period Table'[Month Cal Year Date] ),
+			        'Fiscal Period Table'[Account Period ID] = vLP
+			    )
+			RETURN
+			
+			VAR vMinMonth = EDATE ( vMaxMonth, -11 )
+			RETURN
+			
+			CALCULATE (
+			    [Ministry Expenses Adjusted],
+			    REMOVEFILTERS ( 'Fiscal Period Table' ),  // Removes any date related filters. //
+			    'Fiscal Period Table'[Month Cal Year Date] >= vMinMonth
+			        && 'Fiscal Period Table'[Month Cal Year Date] <= vMaxMonth
+			) / 12
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: fc0516c0-d619-4a20-a57a-7fb7e68075c9
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Payables & Current Liabilities Running Total' =
+			
+			VAR vMaxFY = [Max Trans FY]
+			RETURN
+			
+			CALCULATE (
+			    [Payables & Current Liabilities] - [LC Total 2239],
+			    FILTER (
+			        ALL ( 'Fiscal Period Table'[Fiscal Year] ),
+			        'Fiscal Period Table'[Fiscal Year] <= vMaxFY
+			    )
+			)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: ffc67346-565d-4a40-aeab-b7073ea919e9
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Short-Term Collectibles & Receivables Running Total' =
+			
+			VAR vMaxFY = [Max Trans FY]
+			RETURN
+			
+			CALCULATE (
+			    [Short-Term Collectibles & Receivables] - [LC Total 1239],
+			    FILTER (
+			        ALL ( 'Fiscal Period Table'[Fiscal Year] ),
+			        'Fiscal Period Table'[Fiscal Year] <= vMaxFY
+			    )
+			)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 29d1af93-2d32-484f-9ca6-2c056f68f621
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Short-Term Receivables & Payables' = ```
+			
+			      [FY Short-Term Collectibles & Receivables Running Total Condensed]
+			    - [FY Payables & Current Liabilities Running Total]
+			```
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: c31fb897-4ddb-4b1a-8103-81653b227a54
+
+	measure 'FY Short-Term Collectibles & Receivables Running Total Condensed' = ```
+			
+			    [FY Short-Term Collectibles & Receivables Running Total] - [FY ITContra]
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 8a1e60d7-f509-4f53-9441-0d30290565b4
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Total Bank & Cash' =
+			
+			VAR vMaxPeriod = [Latest Period] // Gets the latest Account Period ID, based on the current context & the main entity for each country. //
+			RETURN
+			CALCULATE (
+			    [Bank, Cash, & Credit Card],
+			    REMOVEFILTERS ( 'Fiscal Period Table' ),  // Removes any date related filters. //
+			    'Fiscal Period Table'[Account Period ID] <= vMaxPeriod  // Filters out any Account Periods greater than the current context. //
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: 810e2c14-4dc8-419b-bc9f-5afcaf6c0c12
+
+	measure 'FY Transmittal Cash Clearing' =
+			
+			VAR vMaxPeriod = [Latest Period] // Gets the latest Account Period ID, based on the current context & the main entity for each country. //
+			RETURN
+			CALCULATE (
+			    [Transmittal Cash Clearing],
+			    REMOVEFILTERS ( 'Fiscal Period Table' ),  // Removes any date related filters. //
+			    'Fiscal Period Table'[Account Period ID] <= vMaxPeriod  // Filters out any Account Periods greater than the current context. //
+			)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 0 Cash Measures
+		lineageTag: efb8a767-dffe-4156-a1d4-4e869f51d3f9
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FYTD Average Ministry Expenses Measure' = ```
+			
+			CALCULATE (
+			    [Ministry Expenses],
+			    ALLEXCEPT (
+			        'NS Transactions 4 CPR',
+			        'NS Transactions 4 CPR'[entity_wid],
+			        'NS Transactions 4 CPR'[fiscal_year]
+			    ),
+			    FILTER ( 
+			        ALL ( 'Fiscal Period Table'[Month Cal Year Date] ), 
+			        'Fiscal Period Table'[Month Cal Year Date] <= MAX ( 'Fiscal Period Table'[Month Cal Year Date] )
+				)
+			)   
+			    / DISTINCTCOUNT ( 'Fiscal Period Table'[Month Cal Year Date] )
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 3905394b-5b30-45e6-ba4c-9eee9d161d78
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Total Cash Balance LC' = ```
+			
+			    [FY Total Bank & Cash] + [FY Money at Regional Bank Accounts] + [FY Transmittal Cash Clearing]
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 0 Cash Measures
+		lineageTag: ada9aa4a-09a7-4883-8813-6536baccfed3
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	/// The unrestricted fund balance divided by the 12 month average of the ministry expenses.
+	measure 'FY Financial Agility Measure Adjusted' = ```
+			
+			    DIVIDE (
+			        [FY Unrestricted Fund Balance Dynamic],
+			        [FY Avg Ministry Exp Adj 12Month Dynamic],
+			        BLANK ()
+			    )
+			```
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 1f2792aa-bc35-440d-b72d-abebab34b7b3
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY Financial Agility Measure after Internal Restrictions Adjusted' = ```
+			
+			    DIVIDE ( [Unrestricted Fund Balance after Internal Restrictions],
+			            [FY Avg Ministry Exp Adj 12Month LC],
+			            BLANK()
+			            )
+			```
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 6cbb9d50-7a04-4dae-80f2-455b141acac2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// The total cash balance plus short-term receivables minus payables & liabilities, donor restricted funds, and ITContra.
+	measure 'FY Unrestricted Fund Balance LC' = ```
+			
+			      [FY Total Cash Balance LC] 
+			    - [FY Donor Designated Funds LC] 
+			    + [FY Short-Term Receivables & Liabilities LC]
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: a7f6f0ae-e1b7-4b6a-9a46-c3da01d6720b
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Unrestricted Fund Balance after Internal Restrictions' = ```
+			
+			    [FY Unrestricted Fund Balance LC] - [Internal Restricted Sum]
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: d0400ab2-baac-486f-9907-e2b59c931e9c
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Unrestricted Fund Balance Condensed' = ```
+			
+			      [FY Total Cash Balance LC]
+			    + [FY Short-Term Receivables & Payables]
+			    - [LC Donor All]
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: f5b5f7bb-ffb4-48f9-baf4-af4cb4387b7f
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'Multiple Fiscal Calendars Warning' =
+			
+			IF ( DISTINCTCOUNT ( 'Entity Profile'[Fiscal Calendar ID] ) > 1,
+			    "Entities are on Multiple Fiscal Calendars",
+			    "" )
+		displayFolder: 9 Other Measures
+		lineageTag: 3bce7edc-4b2b-4038-982b-ffe11d7df645
+
+	measure 'FY Discretionary Funds Balance' = ```
+			
+			VAR Cal_ID = [FY Cal ID per Country]
+			RETURN
+			
+			VAR MaxFY = 
+			    CALCULATE (
+			        MAX ( 'Fiscal Period Table'[Fiscal Year] ),
+			        'Fiscal Period Table'[Fiscal Calendar ID] = Cal_ID
+			    )
+			RETURN
+			
+			CALCULATE (
+			    VAR DiscretionaryAmount =
+			        CALCULATE (
+			            SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			            'CPR Designation Types'[cpr_designation_name] = "Discretionary Funds",
+			            'RC List'[RC Code] <> "ITCONTRA-System",
+			            'GL Accounts NS'[GL Type] = "Income"
+			                || 'GL Accounts NS'[GL Type] = "Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Income"
+			        )
+			    RETURN
+			
+			    DiscretionaryAmount,
+			    'NS Transactions 4 CPR'[rc_wid],
+			    FILTER (
+			        ALL ( 'Fiscal Period Table'[Fiscal Year] ),
+			    'Fiscal Period Table'[Fiscal Year] <= MaxFY
+			    )
+			)
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 8 RC Measures
+		lineageTag: 50acb669-02d2-4165-9d20-e0efc26f10bd
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Donor Funds Balance' = ```
+			
+			VAR Cal_ID = [FY Cal ID per Country]
+			RETURN
+			
+			VAR MaxFY = 
+			    CALCULATE (
+			        MAX ( 'Fiscal Period Table'[Fiscal Year] ),
+			        'Fiscal Period Table'[Fiscal Calendar ID] = Cal_ID
+			    )
+			RETURN
+			
+			CALCULATE (
+			    VAR DonorAmount =
+			        CALCULATE (
+			            SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			            'CPR Designation Types'[cpr_designation_name] = "Donor Funds",
+			            'RC List'[RC Code] <> "ITCONTRA-System",
+			            'GL Accounts NS'[GL Type] = "Income"
+			                || 'GL Accounts NS'[GL Type] = "Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Income"
+			        )
+			    RETURN
+			
+			    DonorAmount,
+			    'NS Transactions 4 CPR'[rc_wid],
+			    FILTER (
+			        ALL ( 'Fiscal Period Table'[Fiscal Year] ),
+			    'Fiscal Period Table'[Fiscal Year] <= MaxFY
+			    )
+			)
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 8 RC Measures
+		lineageTag: a3915d17-e954-4a07-ab07-c84103731ea5
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Internal Funds Balance' = ```
+			
+			VAR Cal_ID = [FY Cal ID per Country]
+			RETURN
+			
+			VAR MaxFY = 
+			    CALCULATE (
+			        MAX ( 'Fiscal Period Table'[Fiscal Year] ),
+			        'Fiscal Period Table'[Fiscal Calendar ID] = Cal_ID
+			    )
+			RETURN
+			
+			CALCULATE (
+			    VAR InternalAmount =
+			        CALCULATE (
+			            SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			            'CPR Designation Types'[cpr_designation_name] = "Internal Funds",
+			            'RC List'[RC Code] <> "ITCONTRA-System",
+			            'GL Accounts NS'[GL Type] = "Income"
+			                || 'GL Accounts NS'[GL Type] = "Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Income"
+			        )
+			    RETURN
+			
+			    InternalAmount,
+			    FILTER (
+			        ALL ( 'Fiscal Period Table'[Fiscal Year] ),
+			    'Fiscal Period Table'[Fiscal Year] <= MaxFY
+			    )
+			)
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 8 RC Measures
+		lineageTag: 7ea267de-9bb1-4dd6-924d-15ed24375be5
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY None Balance Measure' = ```
+			
+			VAR vMaxFY = [Max Trans FY]
+			RETURN
+			
+			CALCULATE (
+			    VAR NoneAmount =
+			        CALCULATE (
+			            SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			            'CPR Designation Types'[cpr_designation_name] = "None",
+			            'RC List'[RC Code] <> "ITCONTRA-System",
+			            'GL Accounts NS'[GL Type] = "Income"
+			                || 'GL Accounts NS'[GL Type] = "Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Expense"
+			                || 'GL Accounts NS'[GL Type] = "Other Income"
+			        )
+			    RETURN
+			    
+			    NoneAmount,
+			    'NS Transactions 4 CPR'[rc_wid],
+			    FILTER (
+			        ALL ( 'Fiscal Period Table'[Fiscal Year] ),
+			        'Fiscal Period Table'[Fiscal Year] <= vMaxFY
+			    )
+			)
+			```
+		displayFolder: 8 RC Measures
+		lineageTag: e9918287-b7bf-4d80-9e25-7cd27a90433c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY RC Balance Measure' =
+			
+			VAR vMaxFY = [Max Trans FY]
+			RETURN
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'GL Accounts NS'[GL Type] IN { "Income", "Expense", "Other Income", "Other Expense", "Equity" },
+			    FILTER (
+			        ALL ( 'NS Transactions 4 CPR'[fiscal_year] ),
+			        'NS Transactions 4 CPR'[fiscal_year] <= vMaxFY
+			    )
+			)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 8 RC Measures
+		lineageTag: aba98e4d-2474-4138-b917-c7f3e6c7e69f
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Internal Total' = ```
+			
+			VAR Cal_ID = [FY Cal ID per Country]
+			RETURN
+			
+			VAR MaxPeriod =
+			    CALCULATE (
+			        MAX ( 'Fiscal Period Table'[Account Period ID] ),
+			        'Fiscal Period Table'[Fiscal Calendar ID] = Cal_ID
+			    )
+			RETURN
+			
+			CALCULATE ( 
+			    SUM ( 'RC Balances'[Internal Local] ),
+			    'RC Balances'[Account Period ID] = MaxPeriod
+			)
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 8 RC Measures
+		lineageTag: 2bf02bfe-19f2-40c1-8f4e-790cc0606602
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Donor Designated Funds LC' = ```
+			
+			VAR MaxPeriod = [Latest Period] // Gets the latest Account Period ID, based on the current context & the main entity for each country. //
+			RETURN
+			
+			CALCULATE ( 
+			    SUM ( 'RC Balances'[Donor Local] ),
+			    REMOVEFILTERS ( 'Fiscal Period Table'[Fiscal Year] ),  // Removes any date related filters. //
+			    'RC Balances'[Account Period ID] = MaxPeriod  // Filters out all Account Periods other than the MaxPeriod. //
+			)
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 20fae46a-1deb-45e1-b8f1-5797231d11e4
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Minus: ITContra' =
+			
+			CALCULATE (
+			    [FY RC Balance Measure],
+			    FILTER ( 'RC List', 'RC List'[RC Code] = "ITCONTRA-SYSTEM" )
+			)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 8 RC Measures
+		lineageTag: 102f3508-b4a4-414f-b5dd-8a28b42b84bf
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Avg Ministry Exp Adj' = ```
+			
+			VAR Cal_ID = [FY Cal ID per Country]
+			RETURN
+			
+			VAR NumMonths =
+			    CALCULATE (
+			        DISTINCTCOUNT ( 'Fiscal Period Table'[Account Period ID] ),
+			        'Fiscal Period Table'[Fiscal Calendar ID] = Cal_ID
+			    ) 
+			RETURN
+			VAR MaxPeriod =
+			    CALCULATE (
+			        MAX ( 'Fiscal Period Table'[Account Period ID] ),
+			        'Fiscal Period Table'[Fiscal Calendar ID] = Cal_ID
+			    )
+			RETURN
+			VAR MinPeriod =
+			    CALCULATE ( 
+			        MIN ( 'Fiscal Period Table'[Account Period ID] ),
+			        'Fiscal Period Table'[Fiscal Calendar ID] = Cal_ID
+			    )
+			RETURN
+			
+			CALCULATE (
+			    [Ministry Expenses Adjusted],
+			    'Fiscal Period Table'[Account Period ID] >= MinPeriod
+			        && 'Fiscal Period Table'[Account Period ID] <= MaxPeriod
+			) * -1 / NumMonths
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 40e2ea4e-086a-4a30-8bd6-4e14805b4936
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY NegBal Staff LC' = ```
+			
+			VAR vMaxPeriod = [Latest Period]
+			RETURN
+			
+			CALCULATE ( 
+			    SUM ( 'RC Balances'[Negative Local] ),
+			    'RC Balances'[Account Period ID] = vMaxPeriod,
+			    FILTER ( 'RC List', 'RC List'[Financial Account Is Staff] = "Y" ),
+			    REMOVEFILTERS ( 'Fiscal Period Table'[Fiscal Year] )
+			)
+			```
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: bf8a6d99-46d8-4c51-bf50-1696ce50264d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY NegBal Ministry LC' = ```
+			
+			VAR vMaxPeriod = [Latest Period]
+			RETURN
+			
+			CALCULATE ( 
+			    SUM ( 'RC Balances'[Negative Local] ),
+			    'RC Balances'[Account Period ID] = vMaxPeriod,
+			    FILTER ( 'RC List', 'RC List'[Financial Account Is Staff] = "N" ),
+			    REMOVEFILTERS ( 'Fiscal Period Table'[Fiscal Year] )
+			)
+			```
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: dc772451-f0d1-428e-aa60-2afbafb3248a
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'FY Cal ID per Country' =
+			
+			CALCULATE (
+			    MAX ( 'Entity Profile'[Fiscal Calendar ID] ),
+			    'Entity Profile'[Entity Alpha Code] IN VALUES ( 'ISO3'[Netsuite Alpha ID] ),
+			    LEN ( 'Entity Profile'[Entity Alpha Code] ) = 3
+			)
+		formatString: 0
+		displayFolder: 9 Other Measures
+		lineageTag: e2bce061-793c-47ab-8b94-197ceef92d3d
+
+	measure 'FY NegBal Staff Dynamic' =
+			
+			VAR vCurrency = SELECTEDVALUE ( 'Currency Options'[Currency Type] )
+			VAR vNegBal = [FY NegBal Staff LC]
+			VAR vRate =
+			    SWITCH ( vCurrency,
+			        "Local", 1,
+			        "USD",   [FY xRate USDperLC],
+			        "Euro",  [FY xRate EUROperLC],
+			        BLANK ()   -- unrecognized / no currency selected
+			    )
+			RETURN
+			
+			IF ( HASONEVALUE ( 'ISO3'[Country] ), -- True if filtered to one country.
+			    vNegBal * vRate
+			)
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 687daa9c-6420-484c-88d3-7db42b38a780
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Max Trans FY' =
+			
+			VAR vCal_ID = [FY Cal ID per Country]
+			RETURN
+			
+			CALCULATE (
+			    MAX ( 'Fiscal Period Table'[Fiscal Year] ),
+			    'Fiscal Period Table'[Fiscal Calendar ID] = vCal_ID,
+			    'Fiscal Period Table'[Fiscal Year] = MAX ( 'NS Transactions 4 CPR'[fiscal_year] )
+			)
+		formatString: 0
+		displayFolder: 9 Other Measures
+		lineageTag: 58c0e9e5-f74a-4f7a-861c-c32dbe7ca886
+
+	measure 'FY Money at Regional Bank Accounts' =
+			
+			VAR vMaxPeriod = [Latest Period] // Gets the latest Account Period ID, based on the current context & the main entity for each country. //
+			RETURN
+			CALCULATE (
+			    [Money at Regional Bank Accounts],
+			    REMOVEFILTERS ( 'Fiscal Period Table' ),  // Removes any date related filters. //
+			    'Fiscal Period Table'[Account Period ID] <= vMaxPeriod  // Filters out any Account Periods greater than the current context. //
+			)
+		displayFolder: 0 Cash Measures
+		lineageTag: 5cf43ac5-c198-4b39-8a4f-e893e7720b30
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Sum of all ITContra transactions up through the current selected fiscal year.
+	measure 'FY ITContra' = ```
+			
+			VAR vMaxFY = [Max Trans FY]
+			RETURN
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    FILTER ( 'GL Accounts NS',
+			           'GL Accounts NS'[GL Type] IN { "Income", "Expense", "Other Income", "Other Expense", "Equity" } ),
+			    FILTER ( 'RC List', 
+			           'RC List'[RC Code] = "ITCONTRA-System" ),
+			    FILTER (
+			        ALL ( 'NS Transactions 4 CPR'[fiscal_year] ),
+			        'NS Transactions 4 CPR'[fiscal_year] <= vMaxFY )
+			) * ( -1 )
+			```
+		displayFolder: 0 Cash Measures
+		lineageTag: 291a6b8a-bdf7-481f-ae57-b5dd5925c24d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY Total Cash Balance Dynamic' =
+			
+			VAR vCurrency = SELECTEDVALUE ( 'Currency Options'[Currency Type] )
+			VAR vRate =
+			    SWITCH ( vCurrency,
+			        "Local", 1,
+			        "USD", [FY xRate USDperLC],
+			        "EUR", [FY xRate EUROperLC],
+			        BLANK ()   -- unrecognized / no currency selected
+			    ) * ( -1 )
+			RETURN
+			
+			IF ( HASONEVALUE ( 'ISO3'[Country] ), -- True if filtered to one country.
+			    [FY Total Cash Balance LC] * vRate
+			)
+		displayFolder: 0 Cash Measures
+		lineageTag: 3df11f31-4143-4d64-a11a-5d5be43dc1ff
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY Short-Term Receivables & Liabilities LC' = ```
+			
+			VAR vMaxPeriod = [Latest Period] // Gets the latest Account Period ID, based on the current context & the main entity for each country. //
+			RETURN
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    FILTER ( 'GL Accounts NS',
+			        VAR GLCode4 = IFERROR ( VALUE ( LEFT ( 'GL Accounts NS'[GL Acct Code], 4 ) ), BLANK() )
+			        VAR GLCode3 = LEFT ( 'GL Accounts NS'[GL Acct Code], 3 )
+			        RETURN
+			// Short-Term Collectibles & Receivables
+			            ( 'GL Accounts NS'[Parent GL Acct] = 12
+			                && ( GLCode4 < 1239 || GLCode4 >= 1249 ) )
+			         || ( 'GL Accounts NS'[Parent GL Acct] = 15
+			                && GLCode3 <> "155" )
+			// Payables & Current Liabilities
+			         || 'GL Accounts NS'[Parent GL Acct] = 21
+				     || ('GL Accounts NS'[Parent GL Acct] = 22 
+			                && GLCode4 <> 2239 )
+				     || ( 'GL Accounts NS'[Parent GL Acct] = 26 
+			                && GLCode3 <> "261" )
+				     || GLCode4 = 2619
+			    ),
+			    REMOVEFILTERS ( 'Fiscal Period Table' ),  // Removes any date related filters. //
+			    'Fiscal Period Table'[Account Period ID] <= vMaxPeriod
+			)
+			```
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 923e4ab7-df0d-46b9-bfd4-d284c264318d
+
+	measure 'FY Short-Term Receivables & Liabilities Dynamic' =
+			
+			VAR vSTRL =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [FY Short-Term Receivables & Liabilities LC],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [FY Short-Term Receivables & Liabilities LC] * [FY xRate USDperLC],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [FY Short-Term Receivables & Liabilities LC] * [FY xRate EUROperLC],
+			    ""
+			) * ( -1 )
+			RETURN
+			
+			IF ( vSTRL = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, vSTRL )
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 818ffb38-b405-45c4-acce-a9485853bc06
+
+	measure 'FY Donor All Dynamic OLD' =
+			
+			VAR vDDDT =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [LC Donor All] * [FY xRate USDperLC],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [LC Donor All] * [FY xRate EUROperLC],
+			    ""
+			)
+			RETURN
+			
+			IF ( vDDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, vDDDT )
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: ae475fb6-f835-46a1-a617-793ddd43b96e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY Max AcctPeriod' =
+			
+			VAR vCal_ID = [FY Cal ID per Country]
+			RETURN
+			
+			CALCULATE (
+			    MAX ( 'Fiscal Period Table'[Account Period ID] ),
+			    'Fiscal Period Table'[Fiscal Calendar ID] = vCal_ID,
+			    'Fiscal Period Table'[Fiscal Year] = MAX ( 'NS Transactions 4 CPR'[fiscal_year] )
+			)
+		formatString: 0
+		displayFolder: 9 Other Measures
+		lineageTag: f11acb88-c3a2-4fc5-af07-abeb041d502e
+
+	measure 'FY Donor Restrictions' = ```
+			
+			VAR vMaxAP = [FY Max AcctPeriod]
+			VAR vMaxFY = [Max Trans FY]
+			RETURN
+			
+			CALCULATE ( 
+			    SUM ( 'RC Balances'[Donor Local] ),
+			    'RC Balances'[Account Period ID] = vMaxAP,
+			    FILTER (
+			        ALL ( 'NS Transactions 4 CPR'[fiscal_year] ),
+			        'NS Transactions 4 CPR'[fiscal_year] <= vMaxFY
+			    )
+			)
+			```
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: c68257f4-ee02-4758-bcf8-03553c8a005a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY xRate USDperLC' =
+			
+			VAR vLP = [Latest Period]
+			RETURN
+			
+			VAR vMaxMonth =
+			    CALCULATE (
+			        MAX ( 'Fiscal Period Table'[Month Cal Year Date] ),
+			        'Fiscal Period Table'[Account Period ID] = vLP
+			    )
+			RETURN
+			
+			CALCULATE (
+			    MAX ( 'Exchange Rate Table'[Exchange_Rate] ),
+			    'Exchange Rate Table'[Base_Currency] = "USD",
+			    'Exchange Rate Table'[MonthYearDate] = vMaxMonth
+			)
+		formatString: 0.00
+		displayFolder: 0 Cash Measures
+		lineageTag: 9716706f-4c8b-4da8-8a3c-1c65cc23ac30
+
+	measure 'FY xRate LCperUSD' =
+			
+			DIVIDE ( 1, [FY xRate USDperLC] )
+		formatString: 0.00
+		displayFolder: 0 Cash Measures
+		lineageTag: 6533915d-bd77-48bf-a1fd-0f3d6e007f43
+
+	measure 'FY NegBal Ministry Dynamic' =
+			
+			VAR vCurrency = SELECTEDVALUE ( 'Currency Options'[Currency Type] )
+			VAR vNegBal = [FY NegBal Ministry LC]
+			VAR vRate =
+			    SWITCH ( vCurrency,
+			        "Local", 1,
+			        "USD",   [FY xRate USDperLC],
+			        "Euro",  [FY xRate EUROperLC],
+			        BLANK ()   -- unrecognized / no currency selected
+			    )
+			RETURN
+			
+			IF ( HASONEVALUE ( 'ISO3'[Country] ), -- True if filtered to one country.
+			    vNegBal * vRate
+			)
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: b35e9d25-7c2d-4053-8d48-0104f025bcd1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY xRate EUROperLC' =
+			
+			VAR vLP = [Latest Period]
+			RETURN
+			
+			VAR vMaxMonth =
+			    CALCULATE (
+			        MAX ( 'Fiscal Period Table'[Month Cal Year Date] ),
+			        'Fiscal Period Table'[Account Period ID] = vLP
+			    )
+			RETURN
+			
+			CALCULATE (
+			    MAX ( 'Exchange Rate Table'[Exchange_Rate] ),
+			    'Exchange Rate Table'[Base_Currency] = "EUR",
+			    'Exchange Rate Table'[MonthYearDate] = vMaxMonth
+			)
+		formatString: 0.00
+		displayFolder: 0 Cash Measures
+		lineageTag: f54bbc25-048f-4a43-8b2f-1109dae0001b
+
+	measure 'FY xRate LCperEURO' =
+			
+			DIVIDE ( 1, [FY xRate EUROperLC] )
+		displayFolder: 0 Cash Measures
+		lineageTag: 396fb87d-4271-44b3-8fb3-8119e70276e8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY Donor All Dynamic' = ```
+			
+			VAR vCurrency = SELECTEDVALUE ( 'Currency Options'[Currency Type] )
+			VAR vMaxPeriod = [Latest Period]
+			VAR vDonor = 
+			    CALCULATE ( 
+			        SUM ( 'RC Balances'[Donor Local] ),
+			        'RC Balances'[Account Period ID] = vMaxPeriod
+			    )
+			VAR vRate =
+			    SWITCH ( vCurrency,
+			        "Local", 1,
+			        "USD",   [FY xRate USDperLC],
+			        "Euro",  [FY xRate EUROperLC],
+			        BLANK ()   -- unrecognized / no currency selected
+			    )
+			RETURN
+			
+			IF ( HASONEVALUE ( 'ISO3'[Country] ), -- True if filtered to one country.
+			    vDonor * vRate
+			)
+			```
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 956c8807-0a53-4974-bf30-2d00de4abf25
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY Unrestricted Fund Balance Dynamic' = ```
+			
+			      [FY Total Cash Balance Dynamic] 
+			    - [FY Donor Designated Funds Dynamic] 
+			    + [FY Short-Term Receivables & Liabilities Dynamic]
+			```
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 34f06a6a-a360-4f58-a0f8-b563772c6bab
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FY Avg Ministry Exp Adj 12Month Dynamic' =
+			
+			VAR vCurrency = SELECTEDVALUE ( 'Currency Options'[Currency Type] )
+			VAR vRate =
+			    SWITCH ( vCurrency,
+			        "Local", 1,
+			        "USD",   [FY xRate USDperLC],
+			        "Euro",  [FY xRate EUROperLC],
+			        BLANK ()   -- unrecognized / no currency selected
+			    )
+			RETURN
+			
+			IF ( HASONEVALUE ( 'ISO3'[Country] ),
+			    [FY Avg Ministry Exp Adj 12Month LC] * vRate * (-1)
+			)
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 3024a1de-a431-4a12-963d-9a2f8d21c178
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Currency Warning 1' =
+			
+			IF ( SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    [tMultiple Currencies Warning 1],
+			    "")
+		displayFolder: 9 Other Measures
+		lineageTag: 6656f561-9a07-4ba2-8377-785994947f7c
+
+	measure 'KFB Chart Axis Max' = ```
+			
+			VAR CurrentDates = ALLSELECTED('Date Table'[MonthYearDate])
+			VAR MaxHeight = 
+			    MAXX(
+			        CurrentDates,
+			        VAR StackedBarPositives = 
+			            MAX(0, [Dynamic Donor All]) 
+			            + MAX(0, [Dynamic Internal All]) 
+			            + MAX(0, [Dynamic UFB after Internal Restrictions])
+			        
+			        VAR AreaPositives = 
+			            MAX(0, [Dynamic Total Cash Balance Including R&L])
+			            
+			        RETURN MAX(StackedBarPositives, AreaPositives)
+			    )
+			RETURN
+			IF(
+			    ISBLANK(MaxHeight) || MaxHeight <= 0,
+			    100,
+			    MaxHeight * 1.15
+			)
+			```
+		formatString: #,0
+		displayFolder: 9 Other Measures
+		lineageTag: 2db7ec0e-612c-4379-97be-1aacf67f8873
+
+	measure 'KFB Chart Axis Min' = ```
+			
+			VAR CurrentDates = ALLSELECTED('Date Table'[MonthYearDate])
+			VAR LowestVal = 
+			    MINX(
+			        CurrentDates,
+			        -- Isolates negative components for the Stacked Bar Chart
+			        VAR NegBarComponents = 
+			            MIN(0, [Dynamic Donor All]) 
+			            + MIN(0, [Dynamic Internal All]) 
+			            + MIN(0, [Dynamic UFB after Internal Restrictions])
+			
+			        -- Negative component for the Area Chart (now a single series)
+			        VAR NegAreaComponents = 
+			            MIN(0, [Dynamic Total Cash Balance Including R&L])
+			
+			        RETURN MIN(NegBarComponents, NegAreaComponents)
+			    )
+			RETURN
+			IF(
+			    ISBLANK(LowestVal) || LowestVal >= 0,
+			    0,
+			    LowestVal * 1.15 
+			)
+			```
+		displayFolder: 9 Other Measures
+		lineageTag: 307fb126-c208-466a-975d-1c7ddda7b2ad
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Currency Warning 2' =
+			
+			IF ( SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    [tMultiple Currencies Warning 2],
+			    "")
+		displayFolder: 9 Other Measures
+		lineageTag: a97fc0bd-13bb-4499-a6ed-7403911b6769
+
+	measure 'FY Donor Designated Funds Dynamic' =
+			
+			VAR vCurrency = SELECTEDVALUE ( 'Currency Options'[Currency Type] )
+			VAR vDDF = [FY Donor Designated Funds LC]
+			VAR vRate =
+			    SWITCH ( vCurrency,
+			        "Local", 1,
+			        "USD",   [FY xRate USDperLC],
+			        "Euro",  [FY xRate EUROperLC],
+			        BLANK ()   -- unrecognized / no currency selected
+			    )
+			RETURN
+			
+			IF ( HASONEVALUE ( 'ISO3'[Country] ), -- True if filtered to one country.
+			    vDDF * vRate
+			)
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 8dc681a7-d7cf-44ec-8599-2b5f849fdc88
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Fiscal Year Based Measures' = m
+		mode: import
+		queryGroup: 'Measure Tables'
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

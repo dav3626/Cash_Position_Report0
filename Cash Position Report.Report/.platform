@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Cash Position Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7132ce1c-0b80-48f1-bacb-9516826cf2ec"
+  }
+}

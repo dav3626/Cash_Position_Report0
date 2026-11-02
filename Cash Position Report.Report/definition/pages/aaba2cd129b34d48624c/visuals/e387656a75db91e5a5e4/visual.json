@@ -1,0 +1,358 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "e387656a75db91e5a5e4",
+  "position": {
+    "x": 310.4318936877076,
+    "y": 0,
+    "z": 11000,
+    "height": 719.73421926910294,
+    "width": 969.56810631229234,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RC List"
+                    }
+                  },
+                  "Property": "RC Code"
+                }
+              },
+              "queryRef": "RC List.RC Code",
+              "nativeQueryRef": "RC Code"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Date Table"
+                    }
+                  },
+                  "Property": "MonthYearDate"
+                }
+              },
+              "queryRef": "Date Table.MonthYearDate",
+              "nativeQueryRef": "MonthYearDate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RC Measures"
+                    }
+                  },
+                  "Property": "RC Bal Discretionary LC"
+                }
+              },
+              "queryRef": "RC Measures.Discretionary Funds Balance",
+              "nativeQueryRef": "RC Bal Discretionary LC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RC Measures"
+                    }
+                  },
+                  "Property": "RC Bal Donor LC"
+                }
+              },
+              "queryRef": "RC Measures.Donor Funds Balance",
+              "nativeQueryRef": "RC Bal Donor LC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RC Measures"
+                    }
+                  },
+                  "Property": "RC Bal Internal LC"
+                }
+              },
+              "queryRef": "RC Measures.Internal Funds Balance",
+              "nativeQueryRef": "RC Bal Internal LC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RC Measures"
+                    }
+                  },
+                  "Property": "RC Bal None LC"
+                }
+              },
+              "queryRef": "RC Measures.None Balance Measure",
+              "nativeQueryRef": "RC Bal None LC"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "RC Measures"
+                    }
+                  },
+                  "Property": "RC Bal Total LC"
+                }
+              },
+              "queryRef": "RC Measures.RC Balance Measure",
+              "nativeQueryRef": "RC Bal Total LC"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "118.51997684104106D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "RC Measures.Discretionary Funds Balance"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "122.72736206983488D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "RC Measures.Donor Funds Balance"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "113.814842338259D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "RC Measures.Internal Funds Balance"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "116.48200838882681D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "RC Measures.None Balance Measure"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "106.85475278128783D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "RC Measures.RC Balance Measure"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e9ed65cb0621526a18d9",
+        "ordinal": 0,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RC List"
+              }
+            },
+            "Property": "RC Code"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e64d9dd98039b6802e80",
+        "ordinal": 1,
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "Calendar Month Name and Year"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User"
+      },
+      {
+        "name": "ae0de7388a6858e248b0",
+        "ordinal": 2,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RC Measures"
+              }
+            },
+            "Property": "RC Bal Discretionary LC"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7d52a944e876cb35d870",
+        "ordinal": 3,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RC Measures"
+              }
+            },
+            "Property": "RC Bal Donor LC"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "93145a6e3a9a8da47de2",
+        "ordinal": 4,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RC Measures"
+              }
+            },
+            "Property": "RC Bal Internal LC"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "59454304b571d6e0d7a7",
+        "ordinal": 5,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RC Measures"
+              }
+            },
+            "Property": "RC Bal None LC"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f6cc3e1ba3b893299d78",
+        "ordinal": 6,
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "RC Measures"
+              }
+            },
+            "Property": "RC Bal Total LC"
+          }
+        },
+        "type": "Advanced"
+      }
+    ],
+    "filterSortOrder": "Custom"
+  }
+}

@@ -1,0 +1,693 @@
+table 'Temporary Measures'
+	lineageTag: c47942ca-f5ec-4e19-82dc-76957973129e
+
+	measure 'Current Month' = Max ('Date Table'[MonthYearDate])
+		formatString: General Date
+		lineageTag: 28e8cc5c-e0bf-4d8a-98a5-40508e306b8c
+
+	measure 'Last 12 Months' =
+			
+			CALCULATE (
+			            MIN ( 'Date Table'[MonthYearDate] ),
+			            DATESINPERIOD (
+			                'Date Table'[MonthYearDate],
+			                MAX ( 'Date Table'[MonthYearDate] ),
+			                -12,
+			                MONTH ) )
+		formatString: General Date
+		lineageTag: 7c5e2248-d624-4e0d-af68-8da24d37fe85
+
+	measure 'Date Table Max Month' = MAX ( 'Date Table'[MonthYearDate] )
+		formatString: General Date
+		lineageTag: a6d90ad9-d9ae-4c99-97ed-6b9b51308d79
+
+	measure 'Fiscal Period Table Max Month' = MAX ( 'Fiscal Period Table'[Month Cal Year Date] )
+		formatString: General Date
+		lineageTag: f5dc0b02-8c33-496f-9f94-3aa757f505a9
+
+	measure 'NumMonths FisPerTable' = DISTINCTCOUNT( 'Fiscal Period Table'[Month Cal Year Date] )
+		formatString: 0
+		lineageTag: 7066844b-381d-4921-a4d6-6a1771acf9db
+
+	measure 'Selected Country' = SELECTEDVALUE( ISO3[Display Name] )
+		lineageTag: 94c99708-42d9-4483-8ae8-94aa4eee1b6e
+
+	measure MaxPeriod =
+			
+			VAR vCal_ID = [Cal_ID]
+			RETURN
+			
+			CALCULATE (
+			    MAX ( 'Fiscal Period Table'[Account Period ID] ),
+			    'Fiscal Period Table'[Fiscal Calendar ID] = vCal_ID
+			)
+		formatString: 0
+		lineageTag: c4cbce16-8a31-4d9b-9d21-2a05f5346969
+
+	measure 'Dynamic Total Cash Balance Test' = ```
+			
+			VAR DTCB =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Total Cash Balance],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Total Cash Balance],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Total Cash Balance],
+			    ""
+			)
+			RETURN
+			
+			IF ( 
+			    DTCB = BLANK() 
+			    && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 
+			    0, DTCB 
+			)
+			```
+		formatString: 0
+		lineageTag: e4180082-1bc9-43d2-8ca2-98e453d9df10
+
+	measure 'Selected Regions' =
+			
+			SELECTEDVALUE (  ISO3[Region] )
+		lineageTag: 40a28eab-0eb0-4e04-8ed3-ea29f14a2255
+
+	measure 'Displayed Currency Slicer Matrix2' = ```
+			
+			IF ( COUNT ( 'Entity Profile'[Entity Alpha Code] ) <> 1, 
+			    BLANK(),
+			    SWITCH ( TRUE,
+			        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", "EUR",
+			        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", "USD",
+			        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", 
+			            IF ( HASONEVALUE ( 'Entity Profile'[Base Currency Name] ),
+			                VALUES ( 'Entity Profile'[Base Currency Name] ),
+			                "Multiple Currencies"
+			            ),
+			        "No Currency Selected"
+			    ) 
+			)
+			```
+		lineageTag: f1052da0-31fd-4cce-b68e-c81d18537541
+
+	measure 'CurrencyUSDRate Test' = ```
+			
+			    IF (
+			        CALCULATE (
+			            MAX ( 'Exchange Rate Table'[Exchange_Rate] ),
+			            'Exchange Rate Table'[Base_Currency] = "USD"
+			        ) <> 0,
+			        CALCULATE (
+			            MAX ( 'Exchange Rate Table'[Exchange_Rate] ),
+			            'Exchange Rate Table'[Base_Currency] = "USD"
+			        ), 
+			        "Not Working"
+			    )
+			
+			```
+		lineageTag: 00537390-7012-4566-ab4c-3398ec3a216c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '1239 Date Filtered' =
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE (
+			    [LC Total 1239],
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= vMaxDate
+			    )
+			)
+		formatString: #,0
+		lineageTag: 2c0f04d3-456b-4dd8-91fc-d995fdb3a3b1
+
+	measure '2239 Date Filtered' = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE (
+			    [LC Total 2239],
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= vMaxDate 
+			    )
+			)
+			```
+		formatString: #,0
+		lineageTag: b9573680-c0cd-4c81-b357-954d8e6103ca
+
+	measure 'Unrestricted Fund Balance Test' = ```
+			
+			      [Total Cash Balance]
+			    - [LC Donor All]
+			    + [Short-Term Receivables & Liabilities RunT]
+			```
+		formatString: #,0
+		lineageTag: 9b9fe6ef-d9ee-4909-92c9-35a8db16165f
+
+	measure 'None RC Measure' =
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'CPR Designation Types'[cpr_designation_name] = "None",
+			        'GL Accounts NS'[GL Type] = "Income"
+			            || 'GL Accounts NS'[GL Type] = "Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Income",
+			    'RC List'[RC Code] <> "ITCONTRA-System",
+			    'RC List'[RC Name] = "None",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: fc28a945-db47-4844-a268-84568208c6a7
+
+	measure 'None Balance Measure TEST CPR_Des_None' =
+			
+			/* All Time up through context month; Only CPR None Designations; */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'CPR Designation Types'[cpr_designation_name] = "None",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: e57a7932-6c7d-4f36-92b3-f395d37c2335
+
+	measure 'None Balance Measure TEST CPR_Des_None Current_Month' =
+			
+			/* Only Context Month; Only CPR None Designations */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'CPR Designation Types'[cpr_designation_name] = "None"
+			)
+		formatString: #,0
+		lineageTag: c9f4a9f8-d6bf-4942-866b-1e4257e302d2
+
+	measure 'None Balance Measure TEST CPR_Des_None None_RC' =
+			
+			/* All Time up through context month; Only CPR None Designations; Only from None RC */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'CPR Designation Types'[cpr_designation_name] = "None",
+			    'RC List'[RC Name] = "None",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: 441401b7-8573-43fb-89a7-9d80be2aecb5
+
+	measure 'None Balance Measure TEST CPR_Des_None Not_None_RC' = ```
+			
+			/* All Time up through context month; Only CPR None Designations; Not from None RC */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'CPR Designation Types'[cpr_designation_name] = "None",
+			    'RC List'[RC Code] <> "None",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+			
+			```
+		formatString: #,0
+		lineageTag: 1a86f056-967a-48d6-83fe-1bc1adb223f7
+
+	measure 'None Balance Measure TEST None_RC' =
+			
+			/* All Time up through context month; Only from None RC */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'RC List'[RC Name] = "None",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: bfb28ed7-64ca-4439-abda-bd24d470f274
+
+	measure 'None Balance Measure TEST Not_None_RC' =
+			
+			/* All Time up through context month; Not from None RC */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'RC List'[RC Code] <> "None",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: 732396c9-7b6b-45ee-99e7-9673be6ccbd2
+
+	measure 'None Balance Measure TEST' =
+			
+			/* All Time up through context month */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: 4e2f69b9-75d2-462b-a619-a1e52e570d7c
+
+	measure 'None Balance Measure TEST No_Contra' =
+			
+			/* All Time up through context month; No ITContra */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'RC List'[RC Code] <> "ITCONTRA-System",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: 1faa08a5-6fe5-46b7-bdb0-0c1861c95cc0
+
+	measure 'None Balance Measure TEST CPR_Des_None Inc&Exp' =
+			
+			/* All Time up through context month; Only CPR None Designations; Income & Expense GL Account Types */
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'CPR Designation Types'[cpr_designation_name] = "None",
+			        'GL Accounts NS'[GL Type] = "Income"
+			            || 'GL Accounts NS'[GL Type] = "Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Income",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: 28d188ba-e697-450b-931b-0a36f1237eaa
+
+	measure 'None Balance Measure TEST ITContra' =
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'CPR Designation Types'[cpr_designation_name] = "None",
+			        'GL Accounts NS'[GL Type] = "Income"
+			            || 'GL Accounts NS'[GL Type] = "Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Income",
+			    'RC List'[RC Code] = "ITCONTRA-System",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 7c637c26-76ad-4d5d-acb2-26244430a521
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	measure 'None Balance Measure TEST2' =
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'NS Transactions 4 CPR'[cpr_designation_wid] <> 1
+			    || 'NS Transactions 4 CPR'[cpr_designation_wid] <> 2
+			    || 'NS Transactions 4 CPR'[cpr_designation_wid] <> 3,
+			        'GL Accounts NS'[GL Type] = "Income"
+			            || 'GL Accounts NS'[GL Type] = "Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Expense"
+			            || 'GL Accounts NS'[GL Type] = "Other Income",
+			    'RC List'[RC Code] <> "None",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: #,0
+		lineageTag: c8a407b4-53e9-480b-8b3e-f2fe7c21c19d
+
+	measure 'Internal NotStaff' = ```
+			
+			    CALCULATE (
+			        [Internal Restricted Sum],
+			        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" )
+			    )
+			```
+		formatString: #,0
+		lineageTag: 0c8f19f3-306e-409f-8e28-28d15a3cec0d
+
+	measure 'Internal NotStaff NotStrategies' = ```
+			
+			    CALCULATE (
+			        [Internal Restricted Sum],
+			        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+			        FILTER ( 'MCC', 
+			            'MCC'[MCC Parent Name] <> "SLM" 
+			            && 'MCC'[MCC Parent Name] <> "Digital Strategies"
+			            && 'MCC'[MCC Parent Name] <> "LeaderImpact"
+			            && 'MCC'[MCC Parent Name] <> "Fund Development"
+			            && 'MCC'[MCC Parent Name]  <> "GCM"
+			            && 'MCC'[Displayed MCC] <> "Resource Ministries -JF"
+			            && 'MCC'[MCC Parent Name]  <> "Resource Ministries"
+			            && 'MCC'[MCC Parent Name]  <> "LDHR"
+			            && 'MCC'[MCC Parent Name] <> "National Leadership"
+			            && 'MCC'[MCC Parent Name] <> "Operations"
+			            && 'MCC'[MCC Parent Name] <> "Other"
+			        )
+			    )
+			```
+		formatString: #,0
+		lineageTag: c94dba96-d5d3-490f-9900-f611d63d34b2
+
+	measure LatestDateofMonth = ```
+			
+			    CALCULATE (
+			        MAX ( 'Exchange Rate Table'[MonthYearDate] ),
+			        ALLEXCEPT (
+			            'Exchange Rate Table',
+			            'Exchange Rate Table'[MonthYearDate],
+			            'Exchange Rate Table'[Local_Currency],
+			            'Exchange Rate Table'[Base_Currency]
+			        )
+			    )
+			```
+		formatString: General Date
+		lineageTag: 4d516e2f-5caf-40e7-9f55-bc1e18f7868b
+
+	measure 'Min Date NS' = MIN('NS Transactions 4 CPR'[account_period_id])
+		formatString: 0
+		lineageTag: be00d18d-5e7a-42a2-ba65-8a774d7b96b9
+
+	measure 'Min Date GL' = MIN('NS Transactions 4 CPR'[account_period_id])
+		formatString: 0
+		lineageTag: d32b2e52-de01-4b6b-9b0b-39576ebd0765
+
+	measure 'Pos Donor Staff on the Fly' = ```
+			
+			    CALCULATE (
+			        [Donor Restricted New on the Fly],
+			        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "Y" )
+			    )
+			```
+		formatString: #,0
+		lineageTag: 616e8b44-75eb-4733-8dcb-493039c31e9a
+
+	measure 'Pos Donor Staff New' = ```
+			
+			CALCULATE ( 
+			    SUM ( 'RC Balances'[Donor Local] ),
+			    FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "Y" )
+			)
+			```
+		formatString: #,0
+		lineageTag: f23e0619-987f-4cfd-9aed-f6adff0a9460
+
+	measure 'Donor Restricted New on the Fly' = ```
+			
+			
+			VAR vDonor = 
+			    MAX ( ROUND ( [RC Bal Donor LC], 2 ), 0 )
+			VAR vInternal = 
+			    MIN ( ROUND ( [RC Bal Internal LC], 2 ), 0 )
+			VAR vDiscretionary = 
+			    MIN ( ROUND ( [RC Bal Discretionary LC], 2 ), 0 )
+			VAR vNone = 
+			    MIN ( ROUND ( [RC Bal None LC], 2 ), 0 )
+			RETURN
+			
+			MAX ( ROUND ( ( vDonor + vInternal + vDiscretionary + vNone ), 0 ),  0 )
+			```
+		lineageTag: aea35da0-a11f-41d1-90ca-92554b346707
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'RC Bal Total LC ITCONTRA-System' = ```
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ) * (-1),
+			    FILTER ( 'GL Accounts NS',
+			           'GL Accounts NS'[GL Type] IN { "Income", "Expense", "Other Income", "Other Expense", "Equity" } ),
+			    FILTER ( 'RC List', 
+			           'RC List'[RC Code] = "ITCONTRA-System"
+			        && 'RC List'[RC Code] <> "None" ),
+			    FILTER ( ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] ) )
+			)
+			```
+		formatString: #,0
+		lineageTag: 074827c5-fd89-493e-ae75-1701c879931d
+
+	measure tSelectSameCurrencyWarning = ```
+			
+			CALCULATE (
+			    VALUES ( Language2[Term Translated] ), 
+			    Language2[Term] = "Please select only one country or countries with the same currency."
+			    )
+			```
+		lineageTag: a4c65eae-a01d-4bfc-aeab-f3b0eb32c5a6
+
+	measure MaxDateTest1 =
+			
+			CALCULATE ( MAX ('Date Table'[MonthYearDate] ),
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= MAX ( 'Date Table'[MonthYearDate] )
+			    )
+			)
+		formatString: General Date
+		lineageTag: aea84651-1db9-4f5d-8877-6b7ec05afd71
+
+	measure MaxDateTest2 = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE ( MAX ('Date Table'[MonthYearDate] ),
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= vMaxDate 
+			    )
+			)
+			```
+		formatString: General Date
+		lineageTag: 1cfc59ef-de74-4f96-b619-ebb4b79e4275
+
+	measure '15xx GL Totals' = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE ( SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    FILTER ( 'GL Accounts NS',
+			        'GL Accounts NS'[Parent GL Acct] = 15 ),
+				FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ), 
+			        'Date Table'[MonthYearDate] <= vMaxDate
+				)
+			)
+			```
+		formatString: #,0
+		lineageTag: e6128e54-fa41-4f1f-86b1-cf82e3755a1b
+
+	measure '1511-SYSTEM GL Totals' = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE ( SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'NS Transactions 4 CPR'[gl_account_wid] = 112,
+				FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ), 
+			        'Date Table'[MonthYearDate] <= vMaxDate
+				)
+			)
+			```
+		formatString: #,0
+		lineageTag: 9d2a3c3a-e433-470d-9cf0-1b505396c4aa
+
+	measure '12xx GL Totals' = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE ( SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    FILTER ( 'GL Accounts NS',
+			        'GL Accounts NS'[Parent GL Acct] = 12 ),
+				FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ), 
+			        'Date Table'[MonthYearDate] <= vMaxDate
+				)
+			)
+			```
+		formatString: #,0
+		lineageTag: 2301821f-d4b4-4174-b0ac-90ffcca88d36
+
+	measure '1291-ALB GL Totals' = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'NS Transactions 4 CPR'[gl_account_wid] = 11251,
+				FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ), 
+			        'Date Table'[MonthYearDate] <= vMaxDate
+				)
+			)
+			```
+		formatString: #,0
+		lineageTag: 33fdad7d-6c3c-44ca-a899-054d006141fe
+
+	measure 'TEST EntityFC' = MAX ( 'Entity Profile'[Fiscal Calendar ID] )
+		formatString: 0
+		lineageTag: 219db022-7567-4c3a-a196-4d43ca5c1150
+
+	measure 'TEST AcctPer' = MAX ( 'Date Table'[Account Period ID] )
+		formatString: 0
+		lineageTag: ff3cb888-8557-4f8a-99ce-771bdfdb8c94
+
+	measure 'FY Debug OrphanCount' =
+			
+			COUNTROWS (
+			    FILTER (
+			        'NS Transactions 4 CPR',
+			        RELATED ( 'GL Accounts NS'[GL Type] ) IN { "Bank", "Credit Card" }
+			            && ISBLANK ( RELATED ( 'Fiscal Period Table'[Account Period ID] ) )
+			    )
+			)
+		formatString: 0
+		lineageTag: 3f805a9c-64ca-47f9-a648-77bc7ae562d1
+
+	measure Connection = "YES"
+		lineageTag: e3b02c14-7d34-468c-a0d5-4b1b41d88774
+
+	measure 'Component Value' =
+			
+			SWITCH(
+			    SELECTEDVALUE(Chart_Structure[Category]),
+			    "Donor/Designated Funds", [Dynamic Donor All],
+			    "UFB after Internal Restrictions", [Dynamic UFB after Internal Restrictions],
+			    "Internal Restrictions", [Dynamic Internal All],
+			    "Liabilities", [Dynamic Payables & Current Liabilities],
+			    "Total Cash Balance", [Dynamic Total Cash Balance],
+			    "Short-Term Receivables", [Dynamic Short-Term Receivables],
+			    BLANK()
+			)
+		lineageTag: 6288c467-8c3e-47e6-b50c-4a61156e1620
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Selected_Component_Value = ```
+			
+			VAR SelectedView = SELECTEDVALUE(Slicer_Toggle[View_Type], "Left Column (Components)")
+			RETURN
+			SWITCH(
+			    SelectedView,
+			    "Left Column (Components)", 
+			        CALCULATE(
+			            [Component Value], 
+			            Chart_Structure[Bar_Group] = "Left Column"
+			        ),
+			    "Right Column (Cash & Receivables)", 
+			        CALCULATE(
+			            [Component Value], 
+			            Chart_Structure[Bar_Group] = "Right Column"
+			        ),
+			    BLANK()
+			)
+			```
+		lineageTag: b25a0bb2-0657-4dca-a351-1504b4b06245
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'FAM Debug' =
+			
+			CONCATENATEX (
+			    ALLSELECTED ( 'Date Table'[MonthYearDate] ),
+			    FORMAT ( 'Date Table'[MonthYearDate], "mmm yyyy" )
+			        & " | UFB " & FORMAT ( [Unrestricted Fund Balance], "#,0" )
+			        & " | Donor " & FORMAT ( [LC Donor All], "#,0" )
+			        & " | AvgExp " & FORMAT ( [12 Month Avg Min Exp Adjusted], "#,0" )
+			        & " | FAM " & FORMAT ( [FAM 4 MinMax], "0.00" ),
+			    UNICHAR ( 10 ),
+			    'Date Table'[MonthYearDate], ASC
+			)
+		lineageTag: cf6a8ff6-8e81-4098-a67b-cdac0f30423c
+
+	measure 'TEST Total Amount' = SUM ( 'NS Transactions 4 CPR'[total_local_amount] )
+		lineageTag: c786cff8-b7af-4067-87da-fff53130c9af
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Money Regional Date Filtered' = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ), 
+			    'GL Accounts NS'[GL Acct Base] IN { 1239, 2239, 5399, 6399 },
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= vMaxDate
+			    )
+			)
+			```
+		formatString: #,0
+		lineageTag: 4d34e010-5094-4eb9-8597-7f6b1527d1e1
+
+	measure 'LC ITContra Date Filtered' =
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			    'GL Accounts NS'[GL Type] IN { "Income", "Expense", "Other Income", "Other Expense", "Equity" },
+			    'RC List'[RC Code] = "ITCONTRA-System",
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= vMaxDate
+			    )
+			)
+		formatString: #,0
+		lineageTag: 64e74c7b-ea19-4632-9e73-38925616d631
+
+	measure 'ITContra Date Filtered 2' = ```
+			
+			VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+			RETURN
+			
+			CALCULATE (
+			    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ), 
+			    'GL Accounts NS'[GL Acct Base] IN { 5399, 6399 },
+			    FILTER (
+			        ALL ( 'Date Table'[MonthYearDate] ),
+			        'Date Table'[MonthYearDate] <= vMaxDate
+			    )
+			)
+			```
+		formatString: #,0
+		lineageTag: cba0768f-1fc6-4cd1-a8aa-94133040bfde
+
+	partition 'Temporary Measures-d86e0678-9d80-4331-8d13-eb327f660bcb' = m
+		mode: import
+		queryGroup: 'Measure Tables'
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,94 @@
+table 'Entity Profile'
+	lineageTag: 6658dbca-ed18-41fb-b70e-b4a7aeccfd43
+
+	column 'Row Wid'
+		dataType: int64
+		formatString: 0
+		lineageTag: c6254e9a-b029-474b-8118-e2b8b08bfed3
+		summarizeBy: none
+		sourceColumn: Row Wid
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Entity Code.1.1'
+		dataType: string
+		lineageTag: 0119a485-c7ff-4433-842d-34e7bc89b03f
+		summarizeBy: none
+		sourceColumn: Entity Code.1.1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Entity Name'
+		dataType: string
+		lineageTag: 6f0e4e37-7b84-436d-80ab-eef3afb7e7bd
+		summarizeBy: none
+		sourceColumn: Entity Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fiscal Calendar ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: bdaff54a-b46e-4ea7-8582-e084d343c82d
+		summarizeBy: count
+		sourceColumn: Fiscal Calendar ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Base Currency Name'
+		dataType: string
+		lineageTag: 960f90e5-3df9-4ab1-a18b-74fb5bc58f02
+		summarizeBy: none
+		sourceColumn: Base Currency Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Entity Alpha Code'
+		dataType: string
+		lineageTag: ed146b70-c7f0-47ae-8ef1-d6d9407d02e0
+		summarizeBy: none
+		sourceColumn: Entity Alpha Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IFM ISO 3 Code'
+		dataType: string
+		lineageTag: 4f8a5cbd-04b0-4b93-a56e-c1e45c74989f
+		summarizeBy: none
+		sourceColumn: IFM ISO 3 Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Last Closed Month'
+		dataType: string
+		lineageTag: 61942ad3-0985-40e5-83c4-1861eca4b4e4
+		summarizeBy: none
+		sourceColumn: Last Closed Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Entity Name & LCM'
+		dataType: string
+		lineageTag: eeecf045-0190-48be-a3ef-0cfb18bbc7b5
+		summarizeBy: none
+		sourceColumn: Entity Name & LCM
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Entity Profile' = m
+		mode: import
+		queryGroup: 'Country/Entity Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+				    #"Entity List 4 CPR_" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Entity List 4 CPR",version=""]}[Data]
+				in
+				    #"Entity List 4 CPR_"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

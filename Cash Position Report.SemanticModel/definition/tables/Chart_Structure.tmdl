@@ -1,0 +1,38 @@
+table Chart_Structure
+	lineageTag: 311d335c-64d6-4b17-951e-38f0b322f301
+
+	column Category
+		lineageTag: b92dd7d6-f4e1-4d13-8df3-ea22ba7d59a1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Category]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bar_Group
+		lineageTag: b262ab00-9be9-415f-8063-7e55e8d24453
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Bar_Group]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Chart_Structure = calculated
+		mode: import
+		source =
+				
+				DATATABLE(
+				    "Category", STRING,
+				    "Bar_Group", STRING,
+				    {
+				        { "Donor/Designated Funds", "Left Column" },
+				        { "UFB after Internal Restrictions", "Left Column" },
+				        { "Internal Restrictions", "Left Column" },
+				        { "Liabilities", "Left Column" },
+				        { "Total Cash Balance", "Right Column" },
+				        { "Short-Term Receivables", "Right Column" }
+				    }
+				)
+
+	annotation PBI_Id = df90aa12da1e4a77b5177ae34e1f5536
+

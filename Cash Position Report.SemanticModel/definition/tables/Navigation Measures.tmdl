@@ -1,0 +1,66 @@
+table 'Navigation Measures'
+	isHidden
+	lineageTag: 8a54ff79-9eea-4099-9aa7-4f42dfd0633f
+
+	measure 'Report Name' = "NetSuite CPR"
+		isHidden
+		lineageTag: 2267df4e-04d9-4b36-8d95-3de1ab029f5c
+
+		changedProperty = IsHidden
+
+	measure 'Pixel Flow URL' = MAX('Pixel Flow URL'[URL])
+		isHidden
+		lineageTag: 2db63b4f-55be-46eb-aadf-cc04c0f23ff9
+
+		changedProperty = IsHidden
+
+	measure 'Selected Page' = SELECTEDVALUE('Page Tracking'[Page])
+		isHidden
+		lineageTag: dd80c440-4962-475b-95d5-c1d5fde2e419
+
+		changedProperty = IsHidden
+
+	measure 'Pixel URL' = ```
+			
+			SUBSTITUTE (
+			   	[Pixel Flow URL],
+			   	"{data}",
+			   	[Report Name] 
+			        & "," & [Selected Page] 
+			        & "," & [Report Version] 
+			        & "," & [Selected Language] 
+			        & "," & USERNAME ()  
+			        & "," & USERCULTURE ()
+			)
+			```
+		isHidden
+		lineageTag: fd07e99a-84aa-4a1d-b38a-14ed9b55d249
+		dataCategory: ImageUrl
+
+		changedProperty = DataCategory
+
+		changedProperty = IsHidden
+
+	measure 'Report Version' = "2.2.261008"
+		isHidden
+		lineageTag: 6acd82b7-1dd3-423f-a543-65317687cf09
+
+		changedProperty = IsHidden
+
+	measure 'Selected Language' = SELECTEDVALUE('Language2-master'[Language Name])
+		lineageTag: 1777e0a1-2005-4f33-84a6-d5baf4aa7e8e
+
+	partition 'Navigation Measures-c2d79ce4-bf5f-43f2-9c8c-8ccac18f2b00' = m
+		mode: import
+		queryGroup: 'Measure Tables'
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+				in
+				    #"Removed Columns"
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+

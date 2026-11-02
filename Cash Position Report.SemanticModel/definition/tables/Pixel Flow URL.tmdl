@@ -1,0 +1,34 @@
+table 'Pixel Flow URL'
+	isHidden
+	lineageTag: ff93004e-d4b8-494f-ac90-9ed750bcb382
+
+	column URL
+		dataType: string
+		isHidden
+		lineageTag: 05aa4557-7a66-430d-a58f-1831c6498bb8
+		summarizeBy: none
+		sourceColumn: URL
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Pixel Flow URL' = m
+		mode: import
+		queryGroup: 'Report Usage Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"30e8067c-ebf4-4ac2-a2f6-de8721b7a667" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="30e8067c-ebf4-4ac2-a2f6-de8721b7a667"]}[Data],
+				    #"Pixel Flow URL_" = #"30e8067c-ebf4-4ac2-a2f6-de8721b7a667"{[entity="Pixel Flow URL",version=""]}[Data]
+				in
+				    #"Pixel Flow URL_"
+
+	changedProperty = IsHidden
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

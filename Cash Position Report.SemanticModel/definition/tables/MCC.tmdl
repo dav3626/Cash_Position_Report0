@@ -1,0 +1,54 @@
+table MCC
+	lineageTag: 286e3afc-f56b-4c64-849d-9fbaae08c80f
+
+	column 'MCC Name'
+		dataType: string
+		lineageTag: 96a99a07-b5ee-44f8-87a2-37bd4a1f8cec
+		summarizeBy: none
+		sourceColumn: MCC Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MCC WID'
+		dataType: string
+		lineageTag: 2d695011-1ff1-48b9-bfa4-0df7ebabfc77
+		summarizeBy: none
+		sourceColumn: MCC WID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MCC Parent Name'
+		dataType: string
+		lineageTag: 6f34f21c-5dda-4fe5-925d-980a27084632
+		summarizeBy: none
+		sourceColumn: MCC Parent Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Displayed MCC'
+		dataType: string
+		lineageTag: b99f2c7b-fcf3-4af3-a321-91fe29bd1b57
+		summarizeBy: none
+		sourceColumn: Displayed MCC
+
+		annotation SummarizationSetBy = Automatic
+
+	partition MCC-9e1184d1-8ccf-465d-b8bc-ad438eb76587 = m
+		mode: import
+		queryGroup: 'NS Financial Tables'
+		source =
+				let
+				    Source = PowerBI.Dataflows(null),
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"64e57574-4094-4b89-9af9-b7f0eb205bd0" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+				    #"MCC Table1" = #"64e57574-4094-4b89-9af9-b7f0eb205bd0"{[entity="MCC Table"]}[Data],
+				    #"Renamed Columns" = Table.RenameColumns(#"MCC Table1",{{"Parent Name", "MCC Parent Name"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_QueryRelationships = {"columnCount":5,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":["Section1/MCC/Sheet1_Sheet.{Column1,0}","Section1/MCC/Sheet1_Sheet.{Column2,1}","Section1/MCC/Sheet1_Sheet.{Column3,2}","Section1/MCC/Sheet1_Sheet.{Column4,3}","Section1/MCC/Sheet1_Sheet.{Column5,4}"],"ColumnCount":5,"KeyColumnNames":[],"ColumnIdentities":["Section1/MCC/Sheet1_Sheet.{Column1,0}","Section1/MCC/Sheet1_Sheet.{Column2,1}","Section1/MCC/Sheet1_Sheet.{Column3,2}","Section1/MCC/Sheet1_Sheet.{Column4,3}","Section1/MCC/Sheet1_Sheet.{Column5,4}"],"RelationshipInfo":[]}
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

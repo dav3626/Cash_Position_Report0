@@ -1,0 +1,117 @@
+table 'UCT New'
+	lineageTag: f9af1645-830b-4a53-ba85-1ef0c896d4db
+
+	column FnF
+		dataType: string
+		lineageTag: c6f8ec38-a57d-4055-b736-42fe1a9fe1a0
+		summarizeBy: none
+		sourceColumn: FnF
+
+		annotation SummarizationSetBy = Automatic
+
+	column Scope
+		dataType: string
+		lineageTag: 9b70134a-aeea-4784-8c34-d7aef3263067
+		summarizeBy: none
+		sourceColumn: Scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column MRS
+		dataType: string
+		lineageTag: 84aa48a0-48e1-4a6b-b92f-ee015b2680d7
+		summarizeBy: none
+		sourceColumn: MRS
+
+		annotation SummarizationSetBy = Automatic
+
+	column UserPrincipalName
+		dataType: string
+		lineageTag: 6b50c4e2-df12-40e8-8c4f-0779a45fcdf6
+		summarizeBy: none
+		sourceColumn: UserPrincipalName
+
+		annotation SummarizationSetBy = Automatic
+
+	column groupName
+		dataType: string
+		lineageTag: 2355d238-c1aa-43b2-aeb1-0d3114ae039a
+		summarizeBy: none
+		sourceColumn: groupName
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: 5f1c1ef5-55c3-4d35-80a0-d480c6885105
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column NSEntityCode
+		dataType: string
+		lineageTag: d144e32b-4fc6-4b3c-89b8-afe6f287aea0
+		summarizeBy: none
+		sourceColumn: NSEntityCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column is4LetterEntity
+		dataType: int64
+		formatString: 0
+		lineageTag: 453ff4d8-4414-4f4e-9b65-b017c6b58d24
+		summarizeBy: count
+		sourceColumn: is4LetterEntity
+
+		annotation SummarizationSetBy = User
+
+	column RegionID
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b9d5a34-c777-45a1-afeb-d54724017f27
+		summarizeBy: count
+		sourceColumn: RegionID
+
+		annotation SummarizationSetBy = Automatic
+
+	column RSP
+		dataType: string
+		lineageTag: 1ac70f39-ad68-4159-84a0-7015425ecb5d
+		summarizeBy: none
+		sourceColumn: RSP
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ministry Code'
+		dataType: string
+		lineageTag: 9724ea98-36c2-48c0-987e-39ebc2dbeb28
+		summarizeBy: none
+		sourceColumn: Ministry Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Index
+		dataType: string
+		lineageTag: cda8f387-9887-4ae3-8752-ea5d8d3f16bf
+		summarizeBy: none
+		sourceColumn: Index
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'UCT New-eece6180-123e-4b2d-ab9c-2ad36cf02a6d' = m
+		mode: import
+		queryGroup: 'Report Usage Tables'
+		source =
+				let
+				    Source = PowerBI.Dataflows(null),
+				    #"4dbca5b8-ffd8-4ce7-8855-8dab22b176ed" = Source{[workspaceId="4dbca5b8-ffd8-4ce7-8855-8dab22b176ed"]}[Data],
+				    #"2637e848-4d21-4ab0-8b20-04b0461e5ef3" = #"4dbca5b8-ffd8-4ce7-8855-8dab22b176ed"{[dataflowId="2637e848-4d21-4ab0-8b20-04b0461e5ef3"]}[Data],
+				    #"RLS table" = #"2637e848-4d21-4ab0-8b20-04b0461e5ef3"{[entity="RLS table"]}[Data]
+				in
+				    #"RLS table"
+
+	annotation PBI_ResultType = Exception
+
+	annotation PBI_NavigationStepName = Navigation
+

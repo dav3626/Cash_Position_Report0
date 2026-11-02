@@ -1,0 +1,21 @@
+role 'Dynamic RLS'
+	modelPermission: read
+
+	tablePermission ISO3 =
+			CONTAINS (
+			    'UCT New',
+			    'UCT New'[UserPrincipalName], USERPRINCIPALNAME (),
+			    'UCT New'[Scope], "Regional",
+			    'UCT New'[RegionID], [Region ID]
+			)
+			    || CONTAINS (
+			        'UCT New',
+			        'UCT New'[UserPrincipalName], USERPRINCIPALNAME (),
+			        'UCT New'[Scope], "National",
+			        'UCT New'[groupName], [Geo Country]
+			    )
+
+	tablePermission 'UCT New' = 'UCT New'[UserPrincipalName] = USERPRINCIPALNAME()
+
+	annotation PBI_Id = f6d59c0ffd3b4f87b4312bea5f638261
+

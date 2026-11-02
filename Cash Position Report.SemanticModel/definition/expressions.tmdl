@@ -1,0 +1,266 @@
+expression 'Month Table' =
+		let
+		    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45W8krMK00sqlTSUTJUitWJVnJLTSqCChiBBXwTi5IzgDxjMM+xoCgzB8gzgcqB1JmC2V6lealAjhmUkwOSMYfoKU0vLS4Bci3A3ODUgpLU3KTUIqCIJVjEP7kkH8I3NAAL+OWXwVQYQpzlkpoMFwG6KxYA", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Calendar Month" = _t, #"Calendar Period" = _t]),
+		    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Calendar Month", type text}, {"Calendar Period", Int64.Type}})
+		in
+		    #"Changed Type"
+	lineageTag: f49eef22-fa91-4431-9f87-3ac19ae51daf
+	queryGroup: 'Date Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Date Table (2)' =
+		let
+		    Source = #"Date Table",
+		    #"Removed Other Columns" = Table.SelectColumns(Source,{"Calendar Month Name and Year - Text"}),
+		    #"Duplicated Column" = Table.DuplicateColumn(#"Removed Other Columns", "Calendar Month Name and Year - Text", "Calendar Month and Year"),
+		    #"Split Column by Delimiter" = Table.SplitColumn(#"Duplicated Column", "Calendar Month Name and Year - Text", Splitter.SplitTextByDelimiter(" ", QuoteStyle.Csv), {"Calendar Month", "Calendar Year"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Split Column by Delimiter",{{"Calendar Month", type text}, {"Calendar Year", Int64.Type}})
+		in
+		    #"Changed Type"
+	lineageTag: 92df85c5-3437-4f1f-898f-5367732a4ab5
+	queryGroup: 'Date Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Exchange Rate Table -I&E' =
+		let
+		    Source = PowerBI.Dataflows(null),
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+		    #"Exchange Rate Table -I&E1" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Exchange Rate Table -I&E"]}[Data]
+		in
+		    #"Exchange Rate Table -I&E1"
+	lineageTag: 116afe32-107d-45f6-b321-431ed2b0a698
+	queryGroup: 'Currency & Exchange Rate Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Exception
+
+expression 'GL Accounts - CPR' =
+		let
+		    Source = PowerBI.Dataflows(null),
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"f2428caf-744e-4521-96e8-ae5960f9d52b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f2428caf-744e-4521-96e8-ae5960f9d52b"]}[Data],
+		    #"GL Accounts - CPR1" = #"f2428caf-744e-4521-96e8-ae5960f9d52b"{[entity="GL Accounts - CPR"]}[Data]
+		in
+		    #"GL Accounts - CPR1"
+	lineageTag: eba491f6-63b4-4279-9e57-e7d93c5762b0
+	queryGroup: 'NS Financial Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Measure Table (2)' =
+		let
+		    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+		    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+		in
+		    #"Removed Columns"
+	lineageTag: ef2b8e2d-e6e1-4440-bc06-d6aa604d6adf
+	queryGroup: 'Measure Tables'
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+
+expression 'RC Balances OLD' =
+		let
+		    Source = PowerBI.Dataflows(null),
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+		    #"Date Table NS1" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Date Table NS"]}[Data],
+		    #"Removed Columns" = Table.RemoveColumns(#"Date Table NS1",{"Calendar Month Name and Year - Text", "Calendar Month Name and Year"}),
+		    #"Added Custom" = Table.AddColumn(#"Removed Columns", "Custom", each #"RC List"),
+		    #"Expanded Custom1" = Table.ExpandTableColumn(#"Added Custom", "Custom", {"entity_wid", "Entity Wid - Fin Acct Wid"}, {"entity_wid", "Entity Wid - Fin Acct Wid"}),
+		    #"Changed Type1" = Table.TransformColumnTypes(#"Expanded Custom1",{{"Account Period ID", Int64.Type}, {"entity_wid", Int64.Type}, {"Entity Wid - Fin Acct Wid", type text}}),
+		    #"Filtered Rows" = Table.SelectRows(#"Changed Type1", each ([entity_wid] <> null))
+		in
+		    #"Filtered Rows"
+	lineageTag: 6ca7c4cc-6810-4a82-a6f2-b0b942c3cc78
+	queryGroup: 'NS Financial Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Entity Profile OLD' = ```
+		let
+		    Source = PowerBI.Dataflows(null),
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+		    #"Entity List1" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Entity List"]}[Data],
+		    #"Merged Queries" = Table.NestedJoin(#"Entity List1", {"Entity Alpha Code"}, #"Last Closed Month", {"Entity Code"}, "Last Closed Month", JoinKind.LeftOuter),
+		    #"Expanded Last Closed Month" = Table.ExpandTableColumn(#"Merged Queries", "Last Closed Month", {"Period"}, {"Last Closed Month"}),
+		    #"Replaced Value" = Table.ReplaceValue(#"Expanded Last Closed Month",null,"No Recorded Closed Month",Replacer.ReplaceValue,{"Last Closed Month"}),
+		    #"Inserted Merged Column" = Table.AddColumn(#"Replaced Value", "Entity Name & LCM", each if [Last Closed Month] = "No Recorded Closed Month" 
+		then Text.Combine ( {[Entity Name], " (No Recorded Closed Month)"} ) 
+		else Text.Combine({[Entity Name], " (Last Closed Month: ", [Last Closed Month], ")"}))
+		in
+		    #"Inserted Merged Column"
+		```
+	lineageTag: 1ee5b516-bb0b-4064-9e9b-93be6e8b252c
+	queryGroup: 'Country/Entity Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Last Closed Month' =
+		let
+		    Source = PowerPlatform.Dataflows(null),
+		    Workspaces = Source{[Id="Workspaces"]}[Data],
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"6f99c895-ab37-4bef-8ba2-631f1f42dac7" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="6f99c895-ab37-4bef-8ba2-631f1f42dac7"]}[Data],
+		    #"Last Closed Month_" = #"6f99c895-ab37-4bef-8ba2-631f1f42dac7"{[entity="Last Closed Month",version=""]}[Data]
+		in
+		    #"Last Closed Month_"
+	lineageTag: 3caaac47-9027-4e51-b875-e466f1af931a
+	queryGroup: 'NS Financial Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Latest CPR Trans Date' =
+		let
+		    Source = #"NS Transactions 4 CPR",
+		    #"Removed Other Columns" = Table.SelectColumns(Source,{"account_period_id"}),
+		    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns"),
+		    #"Sorted Rows" = Table.Sort(#"Removed Duplicates",{{"account_period_id", Order.Descending}}),
+		    #"Merged Queries" = Table.NestedJoin(#"Sorted Rows", {"account_period_id"}, #"Date Table", {"Account Period ID"}, "Date Table", JoinKind.LeftOuter),
+		    #"Expanded Date Table" = Table.ExpandTableColumn(#"Merged Queries", "Date Table", {"Calendar Month Name and Year"}, {"Date Table.Calendar Month Name and Year"}),
+		    #"Removed Blank Rows" = Table.SelectRows(#"Expanded Date Table", each not List.IsEmpty(List.RemoveMatchingItems(Record.FieldValues(_), {"", null}))),
+		    #"Filtered Rows" = Table.SelectRows(#"Removed Blank Rows", each ([Date Table.Calendar Month Name and Year] <> null)),
+		    #"Kept First Rows" = Table.FirstN(#"Filtered Rows",1),
+		    #"Renamed Columns" = Table.RenameColumns(#"Kept First Rows",{{"Date Table.Calendar Month Name and Year", "Latest Month-Year"}})
+		in
+		    #"Renamed Columns"
+	lineageTag: 360ade87-65e9-4214-810d-52f1982c3280
+	queryGroup: 'Measure Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'RC Balances Acct Periods' =
+		let
+		    Source = PowerBI.Dataflows(null),
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+		    #"Date Table NS1" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Date Table NS"]}[Data],
+		    #"Removed Columns" = Table.RemoveColumns(#"Date Table NS1",{"Calendar Month Name and Year - Text", "Calendar Month Name and Year"}),
+		    #"Sorted Rows" = Table.Sort(#"Removed Columns",{{"Account Period ID", Order.Ascending}})
+		in
+		    #"Sorted Rows"
+	lineageTag: d4a7d916-6c8c-4efa-9393-e923d1876702
+	queryGroup: 'NS Financial Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'RC Balances Not In Entity Profile' =
+		let
+		    Source = PowerPlatform.Dataflows(null),
+		    Workspaces = Source{[Id="Workspaces"]}[Data],
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"f2428caf-744e-4521-96e8-ae5960f9d52b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f2428caf-744e-4521-96e8-ae5960f9d52b"]}[Data],
+		    #"RC Balance Base NoFY_" = #"f2428caf-744e-4521-96e8-ae5960f9d52b"{[entity="RC Balance Base (v2)",version=""]}[Data],
+		    #"Merged Queries" = Table.NestedJoin(#"RC Balance Base NoFY_", {"Entity WID"}, #"Entity Profile OLD", {"Row Wid"}, "Entity Profile", JoinKind.LeftAnti),
+		    #"Sorted Rows" = Table.Sort(#"Merged Queries",{{"Entity WID", Order.Ascending}}),
+		    #"Removed Columns" = Table.RemoveColumns(#"Sorted Rows",{"Entity Profile"})
+		in
+		    #"Removed Columns"
+	lineageTag: 3f052cab-1dfe-4b3f-971d-0a50d2ebb4d1
+	queryGroup: 'NS Financial Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Exchange Rate Table OLD' =
+		let
+		    Source = PowerBI.Dataflows(null),
+		    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+		    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+		    #"Exchange Rate Table -I&E1" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Monthly Exchange Rates 4 I&E"]}[Data],
+		    #"Renamed Columns" = Table.RenameColumns(#"Exchange Rate Table -I&E1",{{"Currency Rate Date", "Currency Rate Datetime"}}),
+		    #"Filtered Rows" = Table.SelectRows(#"Renamed Columns", each not  ([MonthYearDate] = "June 2021" and [Currency Code] = "BOB" and [Currency Rate] = 6.85) ),
+		    #"Filtered Rows2" = Table.SelectRows(#"Filtered Rows", each not ( [Currency Code] = "ILS" and [Currency Rate] > 3)),
+		    #"Sorted Rows" = Table.Sort(#"Filtered Rows2",{{"Currency Rate Datetime", Order.Descending}}),
+		    #"Filtered Rows1" = Table.SelectRows(#"Sorted Rows", each not  ([MonthYearDate] = "June 2023" and [Currency Code] = "EUR" and [Currency Rate] = 1.076) ),
+		    #"Removed Duplicates" = Table.Distinct(#"Filtered Rows1")
+		in
+		    #"Removed Duplicates"
+	lineageTag: b7389d6b-a9dd-4444-8dfc-80994e387404
+	queryGroup: 'Currency & Exchange Rate Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Exchange Rate Table3 OLD' =
+		let
+		    Source = #"Exchange Rate Table OLD",
+		    #"Filtered Rows" = Table.SelectRows(Source, each [Currency Rate Datetime] < Date.From(DateTime.LocalNow())),
+		    #"Removed Duplicates" = Table.Distinct(#"Filtered Rows")
+		in
+		    #"Removed Duplicates"
+	lineageTag: 68619a78-3d2a-4ce4-bf96-d7f5c654b331
+	queryGroup: 'Currency & Exchange Rate Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression USD =
+		let
+		    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WCg12UYqNBQA=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+		    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+		    #"Renamed Columns" = Table.RenameColumns(#"Changed Type",{{"Column1", "Global Currency"}})
+		in
+		    #"Renamed Columns"
+	lineageTag: 3841bed0-76aa-4216-9f47-7108e286701d
+	queryGroup: 'Currency & Exchange Rate Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Currency Options OLD' =
+		let
+		    Source = #"A-Currency Table",
+		    #"Removed Other Columns" = Table.SelectColumns(Source,{"Transaction Currency"}),
+		    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns"),
+		    #"Added Custom" = Table.AddColumn(#"Removed Duplicates", "Currency Options", each if [Transaction Currency] = "USD" then "USD" else if [Transaction Currency] = "EUR" then "EUR" else "Local")
+		in
+		    #"Added Custom"
+	lineageTag: 19e74676-262e-49a7-97bf-55d1a4524636
+	queryGroup: 'Currency & Exchange Rate Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'A-Currency Table' =
+		let
+		    Source = #"Entity Profile OLD",
+		    #"Removed Other Columns" = Table.SelectColumns(Source,{"Row Wid", "Base Currency Name"}),
+		    #"Renamed Columns" = Table.RenameColumns(#"Removed Other Columns",{{"Base Currency Name", "Transaction Currency"}}),
+		    #"Sorted Rows" = Table.Sort(#"Renamed Columns",{{"Row Wid", Order.Ascending}})
+		in
+		    #"Sorted Rows"
+	lineageTag: 6a812ed0-0f45-4835-bbc5-15dec7cf5fb8
+	queryGroup: 'Currency & Exchange Rate Tables'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,31 @@
+table 'Page Tracking'
+	isHidden
+	lineageTag: 6a8ee3e9-ba18-42b7-8bf5-3901e0c83e53
+
+	column Page
+		dataType: string
+		isHidden
+		isAvailableInMdx: false
+		lineageTag: 83e50826-879b-44d5-94b2-690a16604bc3
+		summarizeBy: none
+		sourceColumn: Page
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Page Tracking-5a1569f7-cfbf-44e0-b909-a9396185d61e' = m
+		mode: import
+		queryGroup: 'Report Usage Tables'
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45Wcs7PS0nNK05NUXAOCFKK1YlWcq0oSASKIQSc83OTMvOQBEKKUvNSFBzzEnMqizOLlWJjAQ==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Page = _t])
+				in
+				    Source
+
+	changedProperty = IsHidden
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

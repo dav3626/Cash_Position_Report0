@@ -1,0 +1,883 @@
+table 'CPR Euro Measures'
+	lineageTag: 4c895efc-a294-4005-a9de-1f9702e90e01
+
+	measure 'Euro Total Cash Balance' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Total Cash Balance] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Total Cash Balance] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: 4c5d9749-da66-4596-8dc9-5b0ddde8078e
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Unrestricted Fund Balance after Internal Restrictions' = ```
+			
+			    [Euro Unrestricted Fund Balance] + [Euro Internal All]
+			```
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 3d8dd81f-f357-4441-a95b-314a0e363432
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Unrestricted Fund Balance' = ```
+			
+			      [Euro Total Cash Balance] 
+			    + [Euro Donor All]
+			    + [Euro Other Restrictions Running Total]
+			```
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 7349378a-8ed7-4b82-87b7-7a16e5b6c3ce
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Short-Term Receivables' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term C&R RunT - 1239] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term C&R RunT - 1239] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: c4e7a799-5e17-44fc-8ec1-45ec555426c1
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Payables & Current Liabilities' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Payables & CurLiab RunT Minus 2239] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Payables & CurLiab RunT Minus 2239] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: d4408c4b-da32-43db-b6c3-7a67da60f295
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal Staff' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Staff] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Staff] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 1a5727d0-6628-45b9-bbf8-1d36b2b76de6
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal SLM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal SLM] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal SLM] * [xRate EUROperLC]
+			    )
+			)
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 803f2136-aeec-440e-951c-f77e9a162a2b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Euro NegBal Resource Mins Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Resource Mins Other] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Resource Mins Other] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 9a1ee3bd-8a65-4c14-8117-ab6cd4d146b9
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Other] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Other] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: e87b7868-35a3-471f-894c-1ebb62cee0c0
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal Ops' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Ops] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Ops] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: bca306f5-1d7f-4c7b-a12e-237e5c8c836c
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal Nat Leadership' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal Nat Leadership] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal Nat Leadership] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 0fb61cf6-0486-4fb1-99fe-5188ec110036
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal LDHR' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal LDHR] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal LDHR] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 5e8a36e0-225d-4157-bdb2-70ad881c7eb2
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal LS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal LS] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal LS] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 665aaccb-7192-4cd9-b0c2-fd6e59de8836
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal FD' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal FD] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal FD] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 2b6326c7-b177-40cc-9e95-1af7aa58f77d
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal JF' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal JF] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal JF] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 4c38245b-6a2e-40c5-b35b-b31492cd9d0d
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal GCM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal GCM] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal GCM] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 9bd090a1-3ec8-4cf5-afb5-4eb86061e298
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro NegBal DS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal DS] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal DS] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: da820123-cab6-491e-b1ef-e4b6a3f5e305
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal Staff' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Staff] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Staff] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: ab34dba1-c58b-48d3-89e4-c9a77e85cdf3
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal SLM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal SLM] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal SLM] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: d747e07d-2500-412b-bb4e-707c60785c71
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal Ops' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Ops] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Ops] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: eb51de80-0c5d-49b3-9dfb-e8da3b389149
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Other] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Other] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 9ce0180a-76c9-4f02-bc38-28d1071207e1
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal Resource Mins Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Resource Mins Other] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Resource Mins Other] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 684fdb02-2b39-4c11-af4c-9923322c2d46
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal Nat Leadership' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal Nat Leadership] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal Nat Leadership] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: fc7f0db7-a4dd-495d-bb5b-46fbfbbd0cc2
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal LS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal LS] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal LS] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 36ee2692-5359-4931-906e-4152785b2468
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal LDHR' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal LDHR] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal LDHR] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 4f47553c-ae13-4fe1-b5a4-35118a253b21
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal JF' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal JF] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal JF] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 7ec7d9dd-61e9-4985-be10-fd0e19777088
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal GCM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal GCM] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal GCM] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 1932bdf8-d775-4eb3-8375-6b4d1f53157c
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal FD' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal FD] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal FD] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 881e0d5f-2c97-4abc-a72d-1695422d5dc4
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal DS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Internal DS] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Internal DS] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: b641e907-db20-47c4-890a-ffabba36bdae
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor Resource Min Other' = ```
+			
+			    [Euro Donor Resource Min] - [Euro Donor JF]
+			```
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 2cc126b0-07ae-482d-9f62-50b00913fabc
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor SLM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor SLM] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor SLM] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: cb884566-4a74-4519-b6fd-27041b7ce1cf
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor Other' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Other] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Other] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 915eddcf-7036-4e2a-97d5-952d6f660010
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor Ops' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Operations] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Operations] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: fd7f1aa9-65c5-4555-a1be-7b39c5d41e3e
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor DS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor DS] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor DS] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 50669b3d-6f96-4980-a96d-290c7c858e04
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor Nat Leadership' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Nat Leadership] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Nat Leadership] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: c4add071-d52b-4c8b-99d7-1c6e3eaddd45
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor LDHR' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor LDHR] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor LDHR] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 89b6d37a-2aac-48f7-88f3-abb139f5586f
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor GCM' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor GCM] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor GCM] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: db36c257-8ccc-40e8-a24c-0e6f57c8a52e
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor JF' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor JF] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor JF] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: dad9c53e-1d3d-45f3-9ffa-680496f129bf
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor LS' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor LS] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor LS] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: a48aa043-3dea-4f11-b848-e5ddb821ca89
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor FD' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor FD] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor FD] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: e8e7fb10-fafe-48ca-97f2-4deac88792c3
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor All' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor All] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor All] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 770e96ab-d3ac-47b7-a078-004a1212928e
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Donor Staff' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Staff] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Staff] * [xRate EUROperLC]
+			    )
+			)
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 44c4c495-b326-42b9-987c-bdc876395617
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Euro Average Expenses Monthly' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [12 Month Avg Min Exp] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [12 Month Avg Min Exp] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 1e2fe57d-c987-4f4c-839d-3c3a29810872
+
+		changedProperty = FormatString
+
+	measure 'Euro Total Balance' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [RC Bal Total LC] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [RC Bal Total LC] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		lineageTag: fe604998-8f2a-4040-90dd-420aca31981f
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Internal All' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Internal Restricted Sum] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Internal Restricted Sum] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 32b690d1-0637-456b-9e88-6341bc23bdcd
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'xRate EUROperLC' =
+			
+			CALCULATE (
+			    SELECTEDVALUE ( 'Exchange Rate Table'[Exchange_Rate] ),
+			    'Exchange Rate Table'[Base_Currency] = "EUR"
+			)
+			//This is intended to be used in a Matrix where the context will limit Local Currency & the MonthYear each to a single value.
+		formatString: #,0.00
+		displayFolder: 0 Cash Measures
+		lineageTag: 472cdd40-66db-4659-b688-85cce1cd3538
+
+	measure 'Euro NegBal All' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC NegBal All] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC NegBal All] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 14e143ba-6b3c-4d6c-b416-5469ee234076
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Money at Regional Bank Accounts' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Money at Regional Bank Accounts] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Money at Regional Bank Accounts] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: eb6530fb-cf78-42a8-8519-dfa6c59e4c77
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Short-Term Collectibles-Condensed' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term Collectibles & Receivables Running Total] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term Collectibles & Receivables Running Total] * [xRate EUROperLC]
+			    )
+			) + [Euro Money at Regional Bank Accounts]
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 02b6c8db-bba1-47cc-89f4-518869af984b
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Transmittal Cash Clearing' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Transmittal Cash Clearing] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Transmittal Cash Clearing] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: 7d0313c3-772b-45cc-8d3f-efa6f93b7fc6
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Bank & Cash' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Total Bank & Cash] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Total Bank & Cash] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: 4d9806ce-72ec-46eb-8657-72a542377221
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Short-Term Receivables & Payables' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term Receivables & Payables] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term Receivables & Payables] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 0bdfede7-ab34-40f2-a35f-cf21a27dc40c
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Euro Average Expenses Monthly Adjusted' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [12 Month Avg Min Exp Adjusted] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [12 Month Avg Min Exp Adjusted] * [xRate EUROperLC] )
+			    )
+		formatString: #,0
+		displayFolder: 4 Avg/FAM/UFB Measures
+		lineageTag: 4768a3ba-4cdb-4f95-86eb-7568c77d3b95
+
+	measure 'xRate LCperEURO' =
+			
+			DIVIDE ( 1, [xRate EUROperLC], BLANK() )
+		displayFolder: 0 Cash Measures
+		lineageTag: b65063e1-1330-4c71-8737-2ece3ab11d42
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure CurrencyCode = ```
+			
+			    SELECTEDVALUE ( 'Exchange Rate Table'[Local_Currency] )
+			```
+		displayFolder: 0 Cash Measures
+		lineageTag: d152eaaf-877b-49ea-b4d4-939f3a2f5e90
+
+	measure 'Euro Other Restrictions Running Total' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [Short-Term Receivables & Liabilities RunT] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [Short-Term Receivables & Liabilities RunT] * [xRate EUROperLC]
+			    )
+			)
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: 768e2b33-3776-4edb-a2ce-e1a493ddb9be
+
+	measure 'Euro Donor Resource Min' =
+			
+			IF (
+			    HASONEVALUE ( 'Entity Profile'[Entity Name] ),
+			    [LC Donor Resource Min] * [xRate EUROperLC],
+			    SUMX (
+			        VALUES ( 'Entity Profile'[Entity Name] ),
+			        [LC Donor Resource Min] * [xRate EUROperLC]
+			    )
+			)
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 2bcaf128-82db-45ec-9a0f-a3e584a34e0a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'CPR Euro Measures-8f162f7e-1043-4ab0-9150-67698f6ea495' = m
+		mode: import
+		queryGroup: 'Measure Tables'
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_QueryRelationships = {"columnCount":0,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":[],"ColumnCount":0,"KeyColumnNames":[],"ColumnIdentities":[],"RelationshipInfo":[]}
+
+	annotation PBI_ResultType = Table
+

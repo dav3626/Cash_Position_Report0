@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "566db866b68ab6429ca9",
+  "displayName": "KFB Tooltip",
+  "displayOption": "ActualSize",
+  "height": 280,
+  "width": 235,
+  "visibility": "HiddenInViewMode",
+  "type": "Tooltip"
+}

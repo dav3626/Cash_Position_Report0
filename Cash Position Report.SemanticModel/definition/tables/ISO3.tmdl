@@ -1,0 +1,178 @@
+table ISO3
+	lineageTag: a7bd45c1-4d37-4f67-b039-625e3594533f
+
+	column 'IFM ISO 3 Code'
+		dataType: string
+		lineageTag: 7c7acde7-57e4-4341-af8a-be66d551e2b6
+		summarizeBy: none
+		sourceColumn: IFM ISO 3 Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column ISO3
+		dataType: string
+		lineageTag: a36b8a6e-cfbf-49dc-a22d-bd6594b20c1b
+		summarizeBy: none
+		sourceColumn: ISO3
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: 03595620-8db4-4c2c-a292-f2d402808791
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country-Long
+		dataType: string
+		lineageTag: 70d539ff-103c-4ad9-8238-f982a6763a27
+		summarizeBy: none
+		sourceColumn: Country-Long
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ISO Type'
+		dataType: string
+		lineageTag: 016b290c-e52e-4520-adf2-c720f7374c76
+		summarizeBy: none
+		sourceColumn: ISO Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IFM Country Name'
+		dataType: string
+		lineageTag: f0b126c8-28ef-4c6b-8c78-bf977bc49b44
+		summarizeBy: none
+		sourceColumn: IFM Country Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column MPDX
+		dataType: string
+		lineageTag: a6a2cbef-abce-459e-8d79-ffd9f2b11439
+		summarizeBy: none
+		sourceColumn: MPDX
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GEO Country'
+		dataType: string
+		lineageTag: 0fad2318-0581-4bf7-8702-f332b9dfc04c
+		summarizeBy: none
+		sourceColumn: GEO Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ministry Results System'
+		dataType: string
+		lineageTag: 2f528f77-7085-486c-bd31-5485975fb2be
+		summarizeBy: none
+		sourceColumn: Ministry Results System
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Netsuite Alpha ID'
+		dataType: string
+		lineageTag: 0fe43e65-46c6-42d2-b780-7d2cca3067ac
+		summarizeBy: none
+		sourceColumn: Netsuite Alpha ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Region ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a7e38f7-5201-4e38-8139-65a80fe76d73
+		summarizeBy: none
+		sourceColumn: Region ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: dfce7be0-9f23-43a9-b82f-ceb9918713ae
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Display Name'
+		dataType: string
+		lineageTag: 1b64ec63-3129-43c3-a290-a47b92fe9be9
+		summarizeBy: none
+		sourceColumn: Display Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Netsuite Entity Code'
+		dataType: string
+		lineageTag: a8832260-6cdf-4eeb-a9db-d9d4d3a28038
+		summarizeBy: none
+		sourceColumn: Netsuite Entity Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Netsuite Numerical ID'
+		dataType: string
+		lineageTag: e5601500-a2b1-43dd-9fa2-7da29f8135a7
+		summarizeBy: none
+		sourceColumn: Netsuite Numerical ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column isActive
+		dataType: int64
+		lineageTag: 9e4c3053-f74f-4824-a4f2-50cd5a89156b
+		summarizeBy: none
+		sourceColumn: isActive
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Finance Only'
+		dataType: string
+		lineageTag: 1ac49c25-6a71-4b5e-bd50-4f6f619afb3f
+		summarizeBy: none
+		sourceColumn: Finance Only
+
+		annotation SummarizationSetBy = Automatic
+
+	column Stage
+		dataType: int64
+		formatString: 0
+		lineageTag: 308f8618-b237-4972-894d-9ecf34200de5
+		summarizeBy: none
+		sourceColumn: Stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ministry Code GTT'
+		dataType: string
+		lineageTag: ccd70b96-74ec-4542-bb04-a396aebd2510
+		summarizeBy: none
+		sourceColumn: Ministry Code GTT
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ISO3-40372a6b-88bf-4612-a450-0d48c7e61fb7 = m
+		mode: import
+		queryGroup: 'Country/Entity Tables'
+		source =
+				let
+				    Source = PowerBI.Dataflows(null),
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Source{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f6fa3441-390c-4847-b8f8-9c3e9f94aa0d" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6fa3441-390c-4847-b8f8-9c3e9f94aa0d"]}[Data],
+				    #"ISO3 - CPR1" = #"f6fa3441-390c-4847-b8f8-9c3e9f94aa0d"{[entity="ISO3 - CPR"]}[Data]
+				in
+				    #"ISO3 - CPR1"
+
+	annotation PBI_QueryRelationships = {"columnCount":12,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":["Section1/ISO3/Table1_Table.{Area Name,0}","Section1/ISO3/Table1_Table.{IFM ISO 3 Code,1}","Section1/ISO3/Table1_Table.{ISO3,2}","Section1/ISO3/Table1_Table.{Country,4}","Section1/ISO3/Table1_Table.{GEO Country,5}","Section1/ISO3/Table1_Table.{Country-Long,10}","Section1/ISO3/Table1_Table.{ISO Type,16}","Section1/ISO3/Table1_Table.{Netsuite Entity Wid,15}","Section1/ISO3/Table1_Table.{IFM Country Name,17}","Section1/ISO3/Table1_Table.{MPDX,18}","Section1/ISO3/Split Column by Position.{Netsuite Entity Code - Copy.1,12}","Section1/ISO3/Split Column by Position.{Netsuite Entity Code - Copy.2,13}"],"ColumnCount":12,"KeyColumnNames":[],"ColumnIdentities":["Section1/ISO3/Table1_Table.{Area Name,0}","Section1/ISO3/Table1_Table.{IFM ISO 3 Code,1}","Section1/ISO3/Table1_Table.{ISO3,2}","Section1/ISO3/Table1_Table.{Country,4}","Section1/ISO3/Table1_Table.{GEO Country,5}","Section1/ISO3/Table1_Table.{Country-Long,10}","Section1/ISO3/Table1_Table.{ISO Type,16}","Section1/ISO3/Table1_Table.{Netsuite Entity Wid,15}","Section1/ISO3/Table1_Table.{IFM Country Name,17}","Section1/ISO3/Table1_Table.{MPDX,18}","Section1/ISO3/Split Column by Position.{Netsuite Entity Code - Copy.1,12}","Section1/ISO3/Split Column by Position.{Netsuite Entity Code - Copy.2,13}"],"RelationshipInfo":[]}
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

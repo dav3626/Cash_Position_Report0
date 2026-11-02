@@ -1,0 +1,189 @@
+table 'NS Transactions 4 CPR'
+	lineageTag: 70d17ee0-1082-40b3-995b-5488fe236a3e
+
+	column total_local_amount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 45868e58-102b-4585-a42d-cfdf106872aa
+		summarizeBy: sum
+		sourceColumn: total_local_amount
+
+		annotation SummarizationSetBy = Automatic
+
+	column local_currency
+		dataType: string
+		lineageTag: 2e85fa4c-a0ea-4109-a706-e132bc125cbf
+		summarizeBy: none
+		sourceColumn: local_currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_foreign_amount
+		dataType: double
+		lineageTag: aa6b0ed5-5465-4d2f-aab9-db4057fb0ddc
+		summarizeBy: sum
+		sourceColumn: total_foreign_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column foreign_currency
+		dataType: string
+		lineageTag: ae93187e-b744-43ff-8274-7765f9b9038b
+		summarizeBy: none
+		sourceColumn: foreign_currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column gl_account_wid
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f8120c3-45db-4cb2-99e8-b8b2dac11e85
+		summarizeBy: none
+		sourceColumn: gl_account_wid
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_type
+		dataType: string
+		lineageTag: 27369004-1839-4e91-a017-050611edd780
+		summarizeBy: none
+		sourceColumn: transaction_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_wid
+		dataType: int64
+		formatString: 0
+		lineageTag: 99b99d27-5d86-4dae-9b0f-e24f69f24d98
+		summarizeBy: none
+		sourceColumn: entity_wid
+
+		annotation SummarizationSetBy = Automatic
+
+	column cpr_designation_wid
+		dataType: double
+		formatString: 0
+		lineageTag: 10b8dc38-dde6-48c1-8a47-dfa07b37042c
+		summarizeBy: none
+		sourceColumn: cpr_designation_wid
+
+		annotation SummarizationSetBy = Automatic
+
+	column rc_wid
+		dataType: int64
+		formatString: 0
+		lineageTag: a13a19d2-4e92-4ba4-9acd-2b0fd9e74e44
+		summarizeBy: none
+		sourceColumn: rc_wid
+
+		annotation SummarizationSetBy = User
+
+	column mcc_wid
+		dataType: int64
+		formatString: 0
+		lineageTag: cdb81562-da3b-492b-8125-9cceacc215da
+		summarizeBy: none
+		sourceColumn: mcc_wid
+
+		annotation SummarizationSetBy = User
+
+	column account_period_id
+		dataType: int64
+		formatString: 0
+		lineageTag: e65271f9-cd46-4c6b-8e99-194ad4f19831
+		summarizeBy: none
+		sourceColumn: account_period_id
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_calendar_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 85c0e9ac-bbe1-4582-a810-a9ffc40431cf
+		summarizeBy: none
+		sourceColumn: fiscal_calendar_id
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 0875e3f1-a5b9-42eb-b485-e14478c39c61
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+		annotation SummarizationSetBy = User
+
+	column fiscal_period
+		dataType: int64
+		formatString: 0
+		lineageTag: 872042d2-33b0-42dc-9685-72a18bb4ad65
+		summarizeBy: none
+		sourceColumn: fiscal_period
+
+		annotation SummarizationSetBy = User
+
+	column month_year
+		dataType: string
+		lineageTag: 0eea1159-1450-48ef-af3e-e20fe338b916
+		summarizeBy: none
+		sourceColumn: month_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsStaffAcct
+		dataType: string
+		lineageTag: 81ed3f3e-7be3-4961-b2f3-9f2943595871
+		summarizeBy: none
+		sourceColumn: IsStaffAcct
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Entity-RC WID'
+		dataType: string
+		lineageTag: cb5ff4ef-3194-447a-b98d-6dd7e0de8733
+		summarizeBy: none
+		sourceColumn: Entity-RC WID
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthYearDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 90f11599-269a-4281-ab01-6d6c39f17dff
+		summarizeBy: none
+		sourceColumn: MonthYearDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'AcctPerID.FisCalID'
+		dataType: double
+		lineageTag: 27cd1156-f1a5-4ec3-a6c2-32e96a5ecea5
+		summarizeBy: none
+		sourceColumn: AcctPerID.FisCalID
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'NS Transactions 4 CPR' = m
+		mode: import
+		queryGroup: 'NS Financial Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f2428caf-744e-4521-96e8-ae5960f9d52b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f2428caf-744e-4521-96e8-ae5960f9d52b"]}[Data],
+				    #"NS Transactions 4 CPR_" = #"f2428caf-744e-4521-96e8-ae5960f9d52b"{[entity="NS Transactions 4 CPR (2)",version=""]}[Data]
+				in
+				    #"NS Transactions 4 CPR_"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

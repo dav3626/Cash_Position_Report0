@@ -1,0 +1,7 @@
+role Admin
+	modelPermission: read
+
+	tablePermission 'UCT New' = 'UCT New'[UserPrincipalName] = USERPRINCIPALNAME()
+
+	annotation PBI_Id = 571ea97599e54592bfeb84dd7d376ed2
+

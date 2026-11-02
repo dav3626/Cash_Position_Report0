@@ -1,0 +1,134 @@
+table 'RC Measures'
+	lineageTag: 64c27146-7f34-4393-9d8a-4013036f628a
+
+	measure 'RC Bal Discretionary LC' = ```
+			
+			VAR vAP =
+			    MAX ( 'Date Table'[Account Period ID] )
+			RETURN
+			ROUND ( 
+			    CALCULATE (
+			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			        'CPR Designation Types'[cpr_designation_name] = "Discretionary Funds",
+			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
+			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        FILTER ( ALL ( 'Fiscal Period Table' ),
+			            'Fiscal Period Table'[Account Period ID] <= vAP
+			        )
+			    ), 2
+			)
+			```
+		formatString: #,0
+		lineageTag: 49f3f817-b342-468d-8f63-58e537f50ac2
+
+	measure 'RC Bal Donor LC' =
+			
+			VAR vAP =
+			    MAX ( 'Fiscal Period Table'[Account Period ID] )
+			RETURN
+			ROUND (
+			    CALCULATE (
+			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			        REMOVEFILTERS ( 'NS Transactions 4 CPR' ),
+			        'CPR Designation Types'[cpr_designation_name] = "Donor Funds",
+			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
+			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        FILTER ( ALL ( 'Fiscal Period Table' ),
+			            'Fiscal Period Table'[Account Period ID] <= vAP
+			        )
+			    ), 2
+			)
+		lineageTag: 38e677c4-9791-40f6-93b3-6563fa291529
+
+		changedProperty = FormatString
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Internal Restricted Sum' = ```
+			
+			    SUM ( 'RC Balances'[Internal Local] )
+			```
+		formatString: #,0
+		lineageTag: 70538bd2-09a6-4d4d-a71b-71cc64672e31
+
+		changedProperty = FormatString
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Donor Restricted Sum' = ```
+			
+			    SUM ( 'RC Balances'[Donor Local] )
+			```
+		formatString: 0
+		lineageTag: f504478d-798e-4ed3-9b6a-7038a65d8728
+
+	measure 'RC Bal Internal LC' =
+			
+			VAR vAP =
+			    MAX ( 'Fiscal Period Table'[Account Period ID] )
+			RETURN
+			ROUND (
+			    CALCULATE (
+			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			        'CPR Designation Types'[cpr_designation_name] = "Internal Funds",
+			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
+			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        FILTER ( ALL ( 'Fiscal Period Table' ),
+			            'Fiscal Period Table'[Account Period ID] <= vAP
+			        )
+			    ), 2
+			)
+		lineageTag: e1403414-1b16-416c-9f97-8b205059f440
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'RC Bal None LC' =
+			
+			VAR vAP =
+			    MAX ( 'Fiscal Period Table'[Account Period ID])
+			RETURN
+			ROUND (
+			    CALCULATE (
+			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			        'CPR Designation Types'[cpr_designation_name] = "None",
+			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
+			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        FILTER ( ALL ( 'Fiscal Period Table' ),
+			                'Fiscal Period Table'[Account Period ID] <= vAP
+			            )
+			    ), 2
+			)
+		lineageTag: d4c0c9d0-a5a4-4b41-b4aa-bc288a7c784a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'RC Bal Total LC' =
+			
+			VAR vAP =
+			    MAX ( 'Fiscal Period Table'[Account Period ID] )
+			RETURN
+			ROUND (
+			    CALCULATE (
+			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
+			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        FILTER ( ALL ( 'Fiscal Period Table' ),
+			                'Fiscal Period Table'[Account Period ID] <= vAP
+			            )
+			    ), 0
+			)
+		formatString: #,0
+		lineageTag: 51e44515-378a-4bcf-ac71-1fcd75acecc9
+
+	partition 'RC Measures-80eb0e2a-9e99-4d9b-8c90-e215846184f7' = m
+		mode: import
+		queryGroup: 'Measure Tables'
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"RC Balance" = _t]),
+				    #"Removed Columns" = Table.RemoveColumns(Source,{"RC Balance"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,65 @@
+table 'Exchange Rate Table'
+	lineageTag: e21e757e-d9a6-4150-b2a0-d782f70c8ea7
+
+	column MonthYearDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: bb85627b-3c81-4efb-bead-e86088d5c0f0
+		summarizeBy: none
+		sourceColumn: MonthYearDate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column MonthYearText
+		dataType: string
+		lineageTag: 19e03b75-9c48-4493-a585-2f135f9b91b7
+		summarizeBy: none
+		sourceColumn: MonthYearText
+
+		annotation SummarizationSetBy = Automatic
+
+	column Local_Currency
+		dataType: string
+		lineageTag: 56eed167-4624-4e0e-a083-d8285ee6ad90
+		summarizeBy: none
+		sourceColumn: Local_Currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column Base_Currency
+		dataType: string
+		lineageTag: 761fa352-26d6-488c-a568-c9ad987493a0
+		summarizeBy: none
+		sourceColumn: Base_Currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column Exchange_Rate
+		dataType: double
+		lineageTag: 922d3413-6a4f-42bf-8c92-74de28e5218a
+		summarizeBy: sum
+		sourceColumn: Exchange_Rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Exchange Rate Table' = m
+		mode: import
+		queryGroup: 'Currency & Exchange Rate Tables'
+		source =
+				let
+				    Source = PowerPlatform.Dataflows(null),
+				    Workspaces = Source{[Id="Workspaces"]}[Data],
+				    #"7a6a2837-3289-4427-a526-f4c2d61b14c0" = Workspaces{[workspaceId="7a6a2837-3289-4427-a526-f4c2d61b14c0"]}[Data],
+				    #"f6bf7cad-213c-4580-aa54-1619cdfd108b" = #"7a6a2837-3289-4427-a526-f4c2d61b14c0"{[dataflowId="f6bf7cad-213c-4580-aa54-1619cdfd108b"]}[Data],
+				    #"Monthly Exchange Rates 4 CPR_" = #"f6bf7cad-213c-4580-aa54-1619cdfd108b"{[entity="Monthly Exchange Rates 4 CPR",version=""]}[Data]
+				in
+				    #"Monthly Exchange Rates 4 CPR_"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
