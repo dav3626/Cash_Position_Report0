@@ -1,4 +1,9 @@
 cultureInfo en-US
+	translations
+		model Model
+			table 'Measure Table'
+				measure 'Displayed Currency Slicer Matrix'
+					caption: Currency in:
 
 	linguisticMetadata =
 			{

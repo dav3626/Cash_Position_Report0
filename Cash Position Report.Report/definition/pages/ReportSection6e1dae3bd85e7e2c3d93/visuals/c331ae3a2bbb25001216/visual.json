@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "c331ae3a2bbb25001216",
   "position": {
     "x": 319.70177073625348,
@@ -66,8 +66,7 @@
                 }
               },
               "queryRef": "Measure Table.Displayed Currency Slicer Matrix",
-              "nativeQueryRef": "Currency in:",
-              "displayName": "Currency in:"
+              "nativeQueryRef": "Displayed Currency Slicer Matrix"
             },
             {
               "field": {
@@ -2157,20 +2156,6 @@
           "selector": {
             "metadata": "Measure Table.Band Black"
           }
-        },
-        {
-          "properties": {
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Right'"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Measure Table.Displayed Currency Slicer Matrix"
-          }
         }
       ],
       "rowTotal": [
@@ -2400,20 +2385,6 @@
         "type": "Categorical"
       },
       {
-        "name": "e99db496b0aad051e55d",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Measure Table"
-              }
-            },
-            "Property": "Displayed Currency Slicer Matrix"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "b1755b29404bc5e5e641",
         "field": {
           "Measure": {
@@ -2577,6 +2548,20 @@
               }
             },
             "Property": "Band Black"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8e86b437d990e0c09080",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Displayed Currency Slicer Matrix"
           }
         },
         "type": "Advanced"
