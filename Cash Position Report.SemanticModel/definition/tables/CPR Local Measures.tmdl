@@ -12,6 +12,7 @@ table 'CPR Local Measures'
 		displayFolder: 4 Avg/FAM/UFB Measures
 		lineageTag: 5c5abb0b-b6b5-48a9-a69f-d82a184c273b
 
+	/// [en-US]: "Financial Agility Measure"
 	measure 'Financial Agility Measure Adjusted' = ```
 			
 			IF ( 

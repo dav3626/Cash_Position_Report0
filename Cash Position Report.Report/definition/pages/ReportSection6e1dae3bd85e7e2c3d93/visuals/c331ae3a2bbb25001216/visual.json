@@ -80,8 +80,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Exchange Rate",
-              "nativeQueryRef": "Exchange Rate (Local ÷ Selected)",
-              "displayName": "Exchange Rate (Local ÷ Selected)"
+              "nativeQueryRef": "Dynamic Exchange Rate"
             },
             {
               "field": {
@@ -95,8 +94,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Total Cash Balance",
-              "nativeQueryRef": "Total Cash Balance",
-              "displayName": "Total Cash Balance"
+              "nativeQueryRef": "Dynamic Total Cash Balance"
             },
             {
               "field": {
@@ -109,9 +107,8 @@
                   "Property": "Dynamic Donor All"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic Donor Designated",
-              "nativeQueryRef": "Donor/Designated Funds ⟿",
-              "displayName": "Donor/Designated Funds ⟿"
+              "queryRef": "CPR Dynamic Measures.Dynamic Donor All",
+              "nativeQueryRef": "Dynamic Donor All"
             },
             {
               "field": {
@@ -124,9 +121,8 @@
                   "Property": "Dynamic Short-Term R&L Running Total"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic Other Restrictions Running Total",
-              "nativeQueryRef": "Short-Term Receivables & Liabilities",
-              "displayName": "Short-Term Receivables & Liabilities"
+              "queryRef": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total",
+              "nativeQueryRef": "Dynamic Short-Term R&L Running Total"
             },
             {
               "field": {
@@ -140,8 +136,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic UFB",
-              "nativeQueryRef": "Unrestricted Fund Balance",
-              "displayName": "Unrestricted Fund Balance"
+              "nativeQueryRef": "Dynamic UFB"
             },
             {
               "field": {
@@ -154,9 +149,8 @@
                   "Property": "Dynamic 12 Month Avg Min Exp Adjusted"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic 12 Month Avg Min Exp",
-              "nativeQueryRef": "12 Month Average Ministry Exps1",
-              "displayName": "12 Month Average Ministry Exps"
+              "queryRef": "CPR Dynamic Measures.Dynamic 12 Month Avg Min Exp Adjusted",
+              "nativeQueryRef": "Dynamic 12 Month Avg Min Exp Adjusted"
             },
             {
               "field": {
@@ -169,9 +163,8 @@
                   "Property": "Financial Agility Measure Adjusted"
                 }
               },
-              "queryRef": "Measure Table.Financial Agility Measure Adjusted",
-              "nativeQueryRef": "Financial Agility Measure",
-              "displayName": "Financial Agility Measure"
+              "queryRef": "CPR Local Measures.Financial Agility Measure Adjusted",
+              "nativeQueryRef": "Financial Agility Measure Adjusted"
             },
             {
               "field": {
@@ -199,9 +192,8 @@
                   "Property": "Dynamic Internal All"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic Internal Total",
-              "nativeQueryRef": "Internal Restrictions ⟿",
-              "displayName": "Internal Restrictions ⟿"
+              "queryRef": "CPR Dynamic Measures.Dynamic Internal All",
+              "nativeQueryRef": "Dynamic Internal All"
             },
             {
               "field": {
@@ -215,8 +207,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic UFB after Internal Restrictions",
-              "nativeQueryRef": "Unrestricted Fund Balance after Internal Restrictions",
-              "displayName": "Unrestricted Fund Balance after Internal Restrictions"
+              "nativeQueryRef": "Dynamic UFB after Internal Restrictions"
             },
             {
               "field": {
@@ -245,8 +236,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal Total",
-              "nativeQueryRef": "Total of Negative RCs ⟿",
-              "displayName": "Total of Negative RCs ⟿"
+              "nativeQueryRef": "Dynamic NegBal Total"
             },
             {
               "field": {
@@ -473,856 +463,6 @@
                 }
               }
             }
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "-100000000D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#FF0014'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "2D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#F0F014'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "2D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 4,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "3D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#64FA64'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 1,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "3D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Local Measures"
-                                        }
-                                      },
-                                      "Property": "Financial Agility Measure Adjusted"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "100000000D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#0AC8F0'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "CPR Dynamic Measures"
-                        }
-                      },
-                      "Property": "Dynamic FAM ColorT"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "Measure Table.Financial Agility Measure Adjusted"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "CPR Dynamic Measures"
-                        }
-                      },
-                      "Property": "Dynamic UFB ColorBG"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "CPR Dynamic Measures"
-                        }
-                      },
-                      "Property": "Dynamic UFB ColorT"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic UFB"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "CPR Dynamic Measures"
-                        }
-                      },
-                      "Property": "Dynamic UFB ColorBG after IR"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "CPR Dynamic Measures"
-                        }
-                      },
-                      "Property": "Dynamic UFB ColorT after IR"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic UFB after Internal Restrictions"
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Total Cash Balance"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Total Cash Balance"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "999999999999D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#000000'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Total Cash Balance"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "-999999999999D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Total Cash Balance"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#FD625E'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance"
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Donor All"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Donor All"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "999999999999D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#000000'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Donor All"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "-999999999999D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Donor All"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#FD625E'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic Donor Designated"
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "999999999999D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#000000'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "-999999999999D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#FD625E'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic Other Restrictions Running Total"
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic NegBal Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic NegBal Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "999999999999D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#000000'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic NegBal Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "-999999999999D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic NegBal Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#FD625E'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic NegBal Total"
           }
         }
       ],
@@ -1608,490 +748,6 @@
         }
       ],
       "columnFormatting": [
-        {
-          "properties": {
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Measure Table.Financial Agility Measure Adjusted"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleTotal": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleTotal": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Donor Designated"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleTotal": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Other Restrictions Running Total"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic UFB"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic 12 Month Avg Min Exp"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Internal Total"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic UFB after Internal Restrictions"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": -0.1
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "styleTotal": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleValues": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "styleSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic NegBal Total"
-          }
-        },
         {
           "properties": {
             "styleHeader": {
@@ -2385,104 +1041,6 @@
         "type": "Categorical"
       },
       {
-        "name": "b1755b29404bc5e5e641",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic Exchange Rate"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "f49fabc64266231474ca",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic Total Cash Balance"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "e4c3021d34b466874897",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic Donor All"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "e7e4d7527a7336d97063",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic Short-Term R&L Running Total"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "0dbb3e0f20eba29632d1",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic UFB"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "abdbcd144c1334686b8d",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic 12 Month Avg Min Exp Adjusted"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "ad995d533d04277a2899",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Local Measures"
-              }
-            },
-            "Property": "Financial Agility Measure Adjusted"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "bf6515d6632d548c6011",
         "field": {
           "Measure": {
@@ -2492,48 +1050,6 @@
               }
             },
             "Property": "Band White"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "1639492e7cae222c1290",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic Internal All"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "e7cc0bf0b360c6ba33bc",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic UFB after Internal Restrictions"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "eb626d44e5a9d03814d4",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic NegBal Total"
           }
         },
         "type": "Advanced"
@@ -2562,6 +1078,146 @@
               }
             },
             "Property": "Displayed Currency Slicer Matrix"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "14fa252f2047a0868a61",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Exchange Rate"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1282aa3c52051a9c5340",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Total Cash Balance"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "efdcead13d596c98b05d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Donor All"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9a8699b128245b1a8002",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Short-Term R&L Running Total"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "8dc39993bb1979bcc7ec",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic UFB"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6db97fc0da5d0e0560c0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic 12 Month Avg Min Exp Adjusted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9ee88661921d47195c84",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Local Measures"
+              }
+            },
+            "Property": "Financial Agility Measure Adjusted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "982fa29075b17902ae16",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Internal All"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3c8e4c96b7dd29201226",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic UFB after Internal Restrictions"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "292d56602c46817abb60",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic NegBal Total"
           }
         },
         "type": "Advanced"

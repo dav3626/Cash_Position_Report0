@@ -22,6 +22,7 @@ table 'Measure Table'
 	measure 'Band Black'
 		lineageTag: ac18b94d-efd0-47d8-a24a-81337ebd66b4
 
+	/// [en-US]: "Currency in:"
 	measure 'Displayed Currency Slicer Matrix' = ```
 			
 			IF ( DISTINCTCOUNT ( 'Entity Profile'[Entity Alpha Code] ) <> 1, 

@@ -1,6 +1,7 @@
 table 'CPR Dynamic Measures'
 	lineageTag: a5190f81-6dd2-4d1a-9cb7-d3c31c3fa6ef
 
+	/// [en-US]:"Total Bank & Cash"
 	measure 'Dynamic Bank & Cash' =
 			
 			VAR BandC =
@@ -49,6 +50,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: 5f4628bb-23f1-4631-8180-72fe637ad942
 
+	///  [en-US]: "Total Cash Balance"
 	measure 'Dynamic Total Cash Balance' =
 			
 			VAR DTCB =
@@ -243,6 +245,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: f80b8d5f-d64c-42f5-9241-8e40200d0717
 
+	///  [en-US]: "Donor Designated Funds"
 	measure 'Dynamic Donor All' =
 			
 			VAR DDDT =
@@ -292,6 +295,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 2 Receivable & Liability Measures
 		lineageTag: 372b4409-e0f5-4838-ac91-fbda94c39475
 
+	/// [en-US]: "Short-Term Receivables & Liabilities"
 	measure 'Dynamic Short-Term R&L Running Total' =
 			
 			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
@@ -310,6 +314,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 2 Receivable & Liability Measures
 		lineageTag: ad52cb77-58ba-4f01-8bd2-9d3634ad7391
 
+	/// [en-US]: "Unrestricted Fund Balance"
 	measure 'Dynamic UFB' =
 			
 			VAR DUFB =
@@ -329,6 +334,7 @@ table 'CPR Dynamic Measures'
 		lineageTag: 3b1fbebe-9e1c-4cf2-bad1-91fb49849776
 
 	/// Total of the last 12 months of ministry expenses divided by 12.
+	/// [en-US]: "12 Month Average Ministry Expenses"
 	measure 'Dynamic 12 Month Avg Min Exp Adjusted' =
 			
 			VAR D12MA =
@@ -556,6 +562,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 522609d6-5095-40c1-98a3-0955e82b50ff
 
+	/// [en-US]: "Internal Restrictions"
 	measure 'Dynamic Internal All' =
 			
 			VAR DIA =
@@ -573,6 +580,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 44de5e9d-5656-4075-8ae8-e859f62481ff
 
+	/// [en-US]: "Unrestricted Fund Balance after Internal Restrictions"
 	measure 'Dynamic UFB after Internal Restrictions' =
 			
 			VAR DUFBaIR =
@@ -784,6 +792,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: a2766cf0-ebab-4c2f-91c2-7b4adc088ce7
 
+	/// [en-US]: "Total of Negative RCs"
 	measure 'Dynamic NegBal Total' =
 			
 			VAR DNT =
@@ -800,6 +809,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 818de837-8a00-44fe-a23a-d0a0f88c3354
 
+	///  [en-US]: "Exchange Rate (Local / Selected)"
 	measure 'Dynamic Exchange Rate' = ```
 			
 			IF ( DISTINCTCOUNT ( 'Entity Profile'[Entity Alpha Code] ) <> 1, 

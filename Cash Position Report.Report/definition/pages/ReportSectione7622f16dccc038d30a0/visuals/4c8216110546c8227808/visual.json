@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "4c8216110546c8227808",
   "position": {
     "x": 319.73355537052458,
@@ -66,8 +66,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Exchange Rate",
-              "nativeQueryRef": "Exchange Rate (Local ÷ Selected)",
-              "displayName": "Exchange Rate (Local ÷ Selected)"
+              "nativeQueryRef": "Dynamic Exchange Rate"
             },
             {
               "field": {
@@ -94,9 +93,8 @@
                   "Property": "Dynamic Bank & Cash"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic Total Bank & Cash",
-              "nativeQueryRef": "Total Bank & Cash",
-              "displayName": "Total Bank & Cash"
+              "queryRef": "CPR Dynamic Measures.Dynamic Bank & Cash",
+              "nativeQueryRef": "Dynamic Bank & Cash"
             },
             {
               "field": {
@@ -1920,134 +1918,6 @@
                                           "Entity": "CPR Dynamic Measures"
                                         }
                                       },
-                                      "Property": "Dynamic Bank & Cash"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Bank & Cash"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "999999999999D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#000000'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Bank & Cash"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "-999999999999D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Bank & Cash"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#FD625E'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic Total Bank & Cash"
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
                                       "Property": "Dynamic Money at Regional Bank Accounts"
                                     }
                                   },
@@ -3303,42 +3173,6 @@
           },
           "selector": {
             "metadata": "Measure Table.INTERNAL RESTRICTIONS"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#000000'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DCF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Total Bank & Cash"
           }
         },
         {
@@ -4756,32 +4590,6 @@
           },
           "selector": {
             "metadata": "Measure Table.Band Black"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Exchange Rate"
           }
         }
       ],
