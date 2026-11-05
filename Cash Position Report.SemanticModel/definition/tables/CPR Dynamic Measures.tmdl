@@ -1,7 +1,7 @@
 table 'CPR Dynamic Measures'
 	lineageTag: a5190f81-6dd2-4d1a-9cb7-d3c31c3fa6ef
 
-	/// [en-US]:"Total Bank & Cash"
+	/// [en-US]:"Total Bank and Cash"
 	measure 'Dynamic Bank & Cash' =
 			
 			VAR BandC =
@@ -50,7 +50,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: 5f4628bb-23f1-4631-8180-72fe637ad942
 
-	///  [en-US]: "Total Cash Balance"
+	/// [en-US]: "Total Cash Balance"
 	measure 'Dynamic Total Cash Balance' =
 			
 			VAR DTCB =
@@ -245,7 +245,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: f80b8d5f-d64c-42f5-9241-8e40200d0717
 
-	///  [en-US]: "Donor Designated Funds"
+	/// [en-US]: "Donor Designated Funds"
 	measure 'Dynamic Donor All' =
 			
 			VAR DDDT =
@@ -279,6 +279,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 2 Receivable & Liability Measures
 		lineageTag: 55a2f3cf-1dff-461a-bcfc-c958cf9e66bd
 
+	/// [en-US]:"Payables and Current Liabilities"
 	measure 'Dynamic Payables & Current Liabilities' =
 			
 			VAR DPCL =
@@ -809,7 +810,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 818de837-8a00-44fe-a23a-d0a0f88c3354
 
-	///  [en-US]: "Exchange Rate (Local / Selected)"
+	/// [en-US]: "Exchange Rate (Local ÷ Selected)"
 	measure 'Dynamic Exchange Rate' = ```
 			
 			IF ( DISTINCTCOUNT ( 'Entity Profile'[Entity Alpha Code] ) <> 1, 

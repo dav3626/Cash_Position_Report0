@@ -21189,16 +21189,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Short-Term Receivables & Liabilities": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "TOTAL OF RECEIVABLES & LIABILITIES": {
 			            "State": "Suggested",
 			            "Source": {
@@ -22047,16 +22037,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Internal Restrictions ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "TOTAL OF INTERNAL RESTRICTIONS ⟿": {
 			            "State": "Suggested",
 			            "Source": {
@@ -22781,7 +22761,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Total of Negative RCs ⟿": {
+			          "TOTAL OF NEGATIVE RCs ⟿": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -22933,7 +22913,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Exchange Rate (Local ÷ Selected)": {
+			          "Exchange Rate (Local ÷ Selected )": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -22943,7 +22923,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Exchange Rate (Local ÷ Selected )": {
+			          "Exchange Rate (Local ÷ Selected)": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
