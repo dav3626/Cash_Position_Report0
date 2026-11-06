@@ -1,0 +1,187 @@
+createOrReplace
+
+	cultureInfo th-TH
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "ยอดคงเหลือเงินสด"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "ข้อจำกัดภายใน"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "สมดุลศูนย์ความรับผิดชอบเชิงลบ"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "บวก/ลบ ข้อจำกัดอื่นๆ"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "สกุลเงินใน:"
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "การวัดความคล่องตัวทางการเงิน"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "การวัดความคล่องตัวทางการเงินหลังหักข้อจำกัดภายใน"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "บัญชีธนาคารและเงินสดทั้งหมด"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "การเคลียร์เงินสดผ่านการโอน"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "เงินในบัญชีธนาคารระดับภูมิภาค"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "ยอดคงเหลือเงินสดรวม"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "กลยุทธ์ดิจิทัล"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "ภาพยนตร์พระเยซู"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "พันธกิจด้านทรัพยากร"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "การพัฒนาเงินทุน"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "การดำเนินงาน"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "ผู้นำระดับชาติ"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "อื่นๆ"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "กองทุนที่ผู้บริจาคกำหนด"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "เจ้าหนี้การค้าและหนี้สินระยะสั้น"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "ลูกหนี้และหนี้สินระยะสั้น"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "ยอดเงินคงเหลือที่ไม่มีภาระผูกพัน"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "ค่าใช้จ่ายเฉลี่ยของกระทรวงในรอบ 12 เดือน"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "พนักงาน"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "พนักงาน"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "กลยุทธ์ดิจิทัล"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "ภาพยนตร์พระเยซู"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "พันธกิจด้านทรัพยากร"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "การพัฒนาเงินทุน"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "การดำเนินงาน"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "ผู้นำระดับชาติ"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "อื่นๆ"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "ข้อจำกัดภายใน"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "ยอดเงินคงเหลือที่ไม่มีภาระผูกพันหลังหักข้อจำกัดภายใน"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "พนักงาน"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "กลยุทธ์ดิจิทัล"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "ภาพยนตร์พระเยซู"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "พันธกิจด้านทรัพยากร"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "การพัฒนาเงินทุน"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "การดำเนินงาน"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "ผู้นำระดับชาติ"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "อื่นๆ"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "ผลรวมของ RC ที่เป็นลบ"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "อัตราแลกเปลี่ยน (ในประเทศ ÷ ที่เลือก)"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "ยอดคงเหลือรวม"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "ยอดคงเหลือเงินสดรวม รวมลูกหนี้และหนี้สิน"

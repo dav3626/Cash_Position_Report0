@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "bd71ba1ccabb6d60a800",
   "position": {
     "x": 315.51724137931035,
@@ -713,5 +713,51 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "15eba88fd81b059bd948",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "MonthYearDate"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "58eb3e993612a2049de6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic UFB"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "62df661030d80b5c793b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Local Measures"
+              }
+            },
+            "Property": "Financial Agility Measure Adjusted"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

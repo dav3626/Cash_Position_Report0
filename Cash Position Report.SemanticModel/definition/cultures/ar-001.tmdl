@@ -1,0 +1,187 @@
+createOrReplace
+
+	cultureInfo ar-001
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "الرصيد النقدي"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "القيود الداخلية"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "أرصدة مركز المسؤولية السلبية"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "بالإضافة إلى/ناقص قيود أخرى"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "العملة بـ:"
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "مقياس المرونة المالية"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "مقياس المرونة المالية بعد القيود الداخلية"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "إجمالي البنك والنقد"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "مقاصة التحويلات النقدية"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "الأموال في حسابات البنوك الإقليمية"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "إجمالي الرصيد النقدي"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "خدمة الـ SLM"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "الاستراتيجيات الرقمية"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "خدمة الكنيسة"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "فيلم يسوع"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "وزارات الموارد"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "تنمية الموارد"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "العمليات"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "القيادة الوطنية"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "أخرى"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "الأموال المخصصة من قبل المانحين"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "المستحقات والالتزامات المتداولة"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "الذمم المدينة والالتزامات قصيرة الأجل"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "رصيد الصندوق غير المقيد"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "متوسط ​​نفقات الوزارة على مدار 12 شهرًا"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "الخدام"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "خدمة الـ SLM"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "الخدام"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "الاستراتيجيات الرقمية"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "خدمة الكنيسة"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "فيلم يسوع"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "وزارات الموارد"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "تنمية الموارد"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "العمليات"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "القيادة الوطنية"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "أخرى"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "القيود الداخلية"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "رصيد الصندوق غير المقيد بعد القيود الداخلية"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "الخدام"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "خدمة الـ SLM"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "الاستراتيجيات الرقمية"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "خدمة الكنيسة"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "فيلم يسوع"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "وزارات الموارد"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "تنمية الموارد"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "العمليات"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "القيادة الوطنية"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "أخرى"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "إجمالي قيم RC السلبية"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "سعر الصرف (محلي ÷ مختار)"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "الرصيد الإجمالي"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "إجمالي الرصيد النقدي شاملاً الذمم المدينة والالتزامات"

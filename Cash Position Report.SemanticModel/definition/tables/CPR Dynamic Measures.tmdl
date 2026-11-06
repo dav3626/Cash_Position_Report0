@@ -296,7 +296,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 2 Receivable & Liability Measures
 		lineageTag: 372b4409-e0f5-4838-ac91-fbda94c39475
 
-	/// [en-US]: "Short-Term Receivables & Liabilities"
+	/// [en-US]: "Short-Term Receivables and Liabilities"
 	measure 'Dynamic Short-Term R&L Running Total' =
 			
 			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,

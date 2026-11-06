@@ -1,0 +1,187 @@
+createOrReplace
+
+	cultureInfo my-MM
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "ငွေသားလက်ကျန်"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "အတွင်းပိုင်းကန့်သတ်ချက်များ"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "အနုတ်လက္ခဏာတာဝန်ယူမှုစင်တာလက်ကျန်ငွေများ"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "အခြားကန့်သတ်ချက်များ အပေါင်း/အနုတ်"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "ငွေကြေး:"
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "ငွေကြေးဆိုင်ရာ သွက်လက်မှုတိုင်းတာမှု"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "ပြည်တွင်းကန့်သတ်ချက်များအပြီးတွင် ငွေကြေးဆိုင်ရာ သွက်လက်မှုတိုင်းတာမှု"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "စုစုပေါင်းဘဏ်နှင့်ငွေသား"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "ငွေသားလွှဲပြောင်းခြင်း"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "ဒေသဆိုင်ရာဘဏ်အကောင့်များရှိငွေများ"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "စုစုပေါင်းငွေသားလက်ကျန်"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "ဒစ်ဂျစ်တယ် မဟာဗျူဟာများ"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "Leader Impact"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "ဂျီစီအမ်"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "ယေရှုရုပ်ရှင်"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "အရင်းအမြစ်ဝန်ကြီးဌာနများ"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "ရန်ပုံငွေ ဖွံ့ဖြိုးတိုးတက်ရေး"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "လည်ပတ်မှုများ"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "အမျိုးသားခေါင်းဆောင်မှု"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "အခြား"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "အလှူရှင်သတ်မှတ်ထားသော ရန်ပုံငွေများ"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "ပေးချေရမည့်ငွေများနှင့် လက်ရှိပေးရန်တာဝန်များ"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "ရေတိုရရန်ရှိငွေများနှင့် ပေးရန်တာဝန်များ"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "အကန့်အသတ်မရှိ ရန်ပုံငွေလက်ကျန်"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "၁၂ လ ပျမ်းမျှ ဝန်ကြီးဌာန အသုံးစရိတ်များ"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "ဝန်ထမ်း"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "ဝန်ထမ်း"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "ဒစ်ဂျစ်တယ် မဟာဗျူဟာများ"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "Leader Impact"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "ဂျီစီအမ်"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "ယေရှုရုပ်ရှင်"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "အရင်းအမြစ်ဝန်ကြီးဌာနများ"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "ရန်ပုံငွေ ဖွံ့ဖြိုးတိုးတက်ရေး"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "လည်ပတ်မှုများ"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "အမျိုးသားခေါင်းဆောင်မှု"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "အခြား"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "အတွင်းပိုင်းကန့်သတ်ချက်များ"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "အတွင်းပိုင်းကန့်သတ်ချက်များပြီးနောက် အကန့်အသတ်မရှိ ရန်ပုံငွေလက်ကျန်"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "ဝန်ထမ်း"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "ဒစ်ဂျစ်တယ် မဟာဗျူဟာများ"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "Leader Impact"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "ဂျီစီအမ်"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "ယေရှုရုပ်ရှင်"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "အရင်းအမြစ်ဝန်ကြီးဌာနများ"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "ရန်ပုံငွေ ဖွံ့ဖြိုးတိုးတက်ရေး"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "လည်ပတ်မှုများ"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "အမျိုးသားခေါင်းဆောင်မှု"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "အခြား"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "အနုတ်လက္ခဏာ RC စုစုပေါင်း"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "ငွေလဲနှုန်း (ပြည်တွင်း ÷ ရွေးချယ်ထားသော)"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "စုစုပေါင်းလက်ကျန်ငွေ"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "ရရန်ရှိငွေများနှင့် ပေးရန်တာဝန်များ အပါအဝင် စုစုပေါင်းငွေသားလက်ကျန်"

@@ -1,0 +1,187 @@
+createOrReplace
+
+	cultureInfo en-GB
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "Cash Balance"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "INTERNAL RESTRICTIONS"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "NEGATIVE RESPONSIBILITY CENTRE BALANCES"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "Plus/Minus Other Restrictions"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "Currency in:"
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "Financial Agility Measure"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "Financial Agility Measure after Internal Restrictions"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "Total Bank and Cash"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "Transmittal Cash Clearing"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "Money at Regional Bank Accounts"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "Total Cash Balance"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "Digital Strategies"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "Jesus Film"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "Resource Ministries"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "Fund Development"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "Operations"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "National Leadership"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "Other"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "Donor Designated Funds"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "Payables and Current Liabilities"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "Short-Term Receivables and Liabilities"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "Unrestricted Fund Balance"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "12 Month Average Ministry Expenses"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "Staff"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "Staff"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "Digital Strategies"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "Jesus Film"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "Resource Ministries"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "Fund Development"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "Operations"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "National Leadership"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "Other"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "Internal Restrictions"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "Unrestricted Fund Balance after Internal Restrictions"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "Staff"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "Digital Strategies"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "Jesus Film"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "Resource Ministries"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "Fund Development"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "Operations"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "National Leadership"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "Other"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "Total of Negative Responsibility Centres"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "Exchange Rate (Local ÷ Selected)"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "Total Balance"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "Total Cash Balance Including Receivables and Liabilities"

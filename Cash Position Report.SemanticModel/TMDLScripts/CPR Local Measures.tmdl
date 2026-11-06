@@ -1,0 +1,1177 @@
+createOrReplace
+
+	table 'CPR Local Measures'
+		lineageTag: e21fcdf4-c4a4-4930-a213-744f8e247304
+
+		measure 'Financial Agility Measure' = ```
+				
+				    DIVIDE ( [Unrestricted Fund Balance], 
+				            [12 Month Avg Min Exp], 
+				            BLANK () 
+				            )
+				```
+			formatString: 0.0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 5c5abb0b-b6b5-48a9-a69f-d82a184c273b
+
+		/// [en-US]: "Financial Agility Measure"
+		measure 'Financial Agility Measure Adjusted' = ```
+				
+				IF ( 
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local" 
+				    && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				        BLANK(),
+				        DIVIDE ( 
+				            [Unrestricted Fund Balance],
+				            [12 Month Avg Min Exp Adjusted],
+				            BLANK ()
+				        )
+				)
+				```
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: b5666ca1-11ca-4814-91e2-4c488827d11a
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Financial Agility Measure after Internal Restrictions' = ```
+				
+				    DIVIDE( [Unrestricted Fund Balance after Internal Restrictions],
+				            [12 Month Avg Min Exp], 
+				            BLANK()
+				            )
+				```
+			formatString: #,0.0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 57e21625-7411-41a6-9be8-d3411ef51d81
+
+			changedProperty = FormatString
+
+		measure 'Financial Agility Measure after Internal Restrictions Adjusted' = ```
+				
+				    DIVIDE( [Unrestricted Fund Balance after Internal Restrictions],
+				            [12 Month Avg Min Exp Adjusted],
+				            BLANK()
+				            )
+				```
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 728f064d-6759-4629-a09c-00ef88fa8b6f
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'LC Internal DS' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Digital Strategies" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 9dbf862c-1fa1-474f-a169-1a313458a594
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Internal FD' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Fund Development" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 187c259c-48b5-4ce8-92fc-c36e435f1cd3
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Internal GCM' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "GCM" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 575f1d5a-5d26-44bb-aec1-7bc769c5dfbf
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Internal JF' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[Displayed MCC] = "Resource Ministries -JF" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: abffd7e8-4493-46e3-8a20-d696daaf8604
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Internal LDHR' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "LDHR" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: e4846a54-c824-410f-8c30-1470d47ec89e
+
+		measure 'LC Internal LS' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "LeaderImpact" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 82cc7947-1556-46b2-a201-bfdb34366cf2
+
+		measure 'LC Internal Nat Leadership' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "National Leadership" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 98541c7f-71de-4eb0-90c5-a2bc16dfc2db
+
+		measure 'LC Internal Ops' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Operations" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: a825c57e-2bde-405a-aea1-3455baf65bd9
+
+		measure 'LC Internal Other' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Other" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 59894952-80f0-4549-8c96-7d380b97d3e8
+
+		measure 'LC Internal Resource Mins' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Resource Ministries" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 3fe855bb-e4b8-4405-9024-8473d9a15395
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Internal Resource Mins Other' = ```
+				
+				    [LC Internal Resource Mins] - [LC Internal JF]
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 59d3aff3-df06-4b21-8f3c-2bf12a3e66c7
+
+		measure 'LC Internal SLM' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "SLM" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 7765f479-4642-4cf8-bbe2-fea844b5cbf9
+
+		measure 'LC Internal Staff' = ```
+				
+				    CALCULATE (
+				        [LC Internal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "Y" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: b3314088-cbf8-4d4a-aec2-2d4fef22fc1d
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal DS' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Digital Strategies" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: b5b2fc89-0748-4234-9c36-95df381e11f6
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal FD' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Fund Development" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 3f682b85-6d1f-4e80-9e14-6f789bee928f
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal GCM' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "GCM" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 0bf65cfc-d042-4312-b490-560cb8f22e5c
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal JF' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', LEFT ( 'MCC'[MCC Name], 2 ) = "JF" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 96eea995-92ae-4fff-a227-550a6bbb18ab
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal LDHR' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "LDHR" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 6f9a49d0-5323-4b03-947a-db25f62fb660
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal LS' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "LeaderImpact" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 18fe0459-6581-4c55-abd8-2104b04082fe
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal Nat Leadership' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "National Leadership" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: bba007cf-8e4d-47a4-9ad8-a8fa6ce7a0ea
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal Ops' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Operations" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: f884fe47-2631-4353-a669-75bafdbed4d0
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal Other' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC List', 'RC List'[Financial Account Is Staff] = "N" ),
+				        Filter ( 'MCC', 'MCC'[MCC Parent Name] = "Other" 
+				            || 'MCC'[MCC Parent Name] = "None"
+				            || 'MCC'[MCC Parent Name] = "Unassigned"
+				        )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: d785f746-5022-4437-a93f-1c33f4f78c8b
+
+			changedProperty = FormatString
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal Resource Mins Other' = ```
+				
+				    [LC NegBal Resource Mins] - [LC NegBal JF]
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 299706e9-8384-4e3a-a7c2-5623c92b79bd
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal SLM' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "SLM" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 8a70cd17-fc79-4fba-9b73-fd93e10c9d1c
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal Staff' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "Y" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 1c7f8149-4b25-4c3c-b54b-f266c252a28a
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal NotStaff' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: b2115bf1-cf8f-47d8-8385-88ef88388e01
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor FD' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Fund Development" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 40872ada-2f56-46e9-b1c3-bcaa64304831
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor JF' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', LEFT ( 'MCC'[MCC Name], 2 ) = "JF" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 4b07427f-8e84-4c09-bc7c-226be85e4872
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor LDHR' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "LDHR" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: f4ae79c2-6081-4b80-a291-5ca51eb07568
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor Nat Leadership' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "National Leadership" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: ac8b6a9a-5d4d-48c2-9d0c-6d686a0a3368
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor Operations' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Operations" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: fb09f256-0505-4ec9-b5da-608b6fb31049
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor Other' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Other" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: b0254e53-ebbf-4f8a-993b-409f27ac6011
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor Resource Min' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Resource Ministries" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 7b425ed7-a2ff-4c68-89f0-55af0f1cfc0d
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor SLM' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "SLM" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 22fa10d8-4049-4a79-8a2f-8b36c61ff3ad
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor Staff' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "Y" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: faa372d1-3566-453e-9747-2c3d0435246f
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor GCM' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "GCM" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: c60926f5-c04f-4499-9ad4-e5392a7a496f
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor LS' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "LeaderImpact" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: de273829-d4b3-4b14-b227-c0a6735d331c
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor Resource Mins Other' = ```
+				
+				    [LC Donor Resource Min] - [LC Donor JF]
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: effcbadd-7ed9-47e3-9d3b-506d5c5254ad
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Donor DS' = ```
+				
+				    CALCULATE (
+				        [LC Donor All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Digital Strategies" )
+				    )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 9bf5b6ca-5349-4ab4-9a20-7c38a9e8a4e0
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Selected Entity' =
+				
+				VAR vEntity =
+				    SELECTEDVALUE ( 'Entity Profile'[Entity Name] )
+				RETURN
+				
+				"Entity: " & IF ( ISBLANK ( vEntity ), "All", vEntity )
+			lineageTag: acbb52a5-d6eb-4690-b632-40792debe0db
+
+		measure 'Selected Month' =
+				
+				VAR vMonth =
+				    SELECTEDVALUE ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				"Month: " & IF ( ISBLANK ( vMonth ), "All", vMonth )
+			lineageTag: 01b48fa4-5cad-4c38-a7f4-bb314b46f6a5
+
+		measure 'Total Balance' = [RC Bal Total LC]
+			formatString: #,0
+			lineageTag: e7727d3f-8be6-48cc-b71c-a78ee5ea5527
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC NegBal All' = ```
+				
+				    SUM ( 'RC Balances'[Negative Local] )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 57d84b2a-d5a4-47bd-a790-77be4bf86455
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Unrestricted Fund Balance' = ```
+				
+				      [Total Cash Balance]
+				    + [LC Donor All]
+				    + [Short-Term Receivables & Liabilities RunT]
+				```
+			formatString: #,0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: b0bbfb06-6769-4273-af72-d9fb4c3eceba
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Unrestricted Fund Balance after Internal Restrictions' = ```
+				
+				      [Unrestricted Fund Balance]
+				    + [Internal Restricted Sum]
+				```
+			formatString: #,0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 5e8ac7c9-84fe-4c7d-b2b5-8a50434ec6da
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Unrestricted Fund Balance Condensed' = ```
+				
+				    [Total Cash Balance] - [LC Donor All] + [Short-Term Receivables & Payables]
+				```
+			formatString: #,0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 34dd331d-0d9f-4083-899b-c38b44d218c9
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Ministry Expenses' =
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    FILTER ( 'GL Accounts NS',
+				           LEFT ( 'GL Accounts NS'[Parent GL Acct], 1 ) = "7"
+				        || LEFT ( 'GL Accounts NS'[Parent GL Acct], 1 ) = "8" ),
+				    FILTER ( 'NS Transactions 4 CPR',
+				        'NS Transactions 4 CPR'[IsStaffAcct] = "N" ),
+				    FILTER ( 'RC List',
+				        'RC List'[RC Code] <> "None" )
+				)
+			formatString: #,0
+			lineageTag: bdea03f5-9037-45ea-b81b-3ffb45008dd2
+
+			changedProperty = FormatString
+
+		measure 'Ministry Expenses Adjusted' =
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    FILTER ( 'GL Accounts NS',
+				           LEFT ( 'GL Accounts NS'[Parent GL Acct], 1 ) = "7"
+				        || LEFT ( 'GL Accounts NS'[Parent GL Acct], 1 ) = "8" ),
+				    FILTER ( 'GL Accounts NS',
+				           LEFT ( 'GL Accounts NS'[GL Acct Code], 3 ) <> "893"
+				        && LEFT ( 'GL Accounts NS'[GL Acct Code], 3 ) <> "894"
+				        && 'GL Accounts NS'[GL Acct Code] <> "8999-SYSTEM" ),
+				    FILTER ( 'NS Transactions 4 CPR',
+				        'NS Transactions 4 CPR'[IsStaffAcct] = "N" ),
+				    FILTER ( 'RC List',
+				        'RC List'[RC Code] <> "None" )
+				)
+			formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+			lineageTag: e4f2dcdc-40b1-4174-bbe4-c5ab5d58c9dc
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+		measure 'LC ITContra' = ```
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    FILTER ( 'GL Accounts NS',
+				           'GL Accounts NS'[GL Type] IN { "Income", "Expense", "Other Income", "Other Expense", "Equity" } ),
+				    FILTER ( 'RC List', 
+				           'RC List'[RC Code] = "ITCONTRA-System" )
+				)
+				```
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 1aa7d6e9-e69d-4556-bc8a-6d619884b0d9
+
+		measure 'Amount-Accounts Payables' =
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    FILTER ( 'GL Accounts NS', 'GL Accounts NS'[Parent GL Acct] = 21 )
+				)
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: a87a71eb-4780-4aea-9fcd-9c363ff2f087
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Amount-Other Current Liabilities' = ```
+				
+				    CALCULATE (
+				        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				        FILTER (
+				            'GL Accounts NS',
+				            'GL Accounts NS'[Parent GL Acct] = 26
+				                && LEFT ( 'GL Accounts NS'[GL Acct Code], 3 ) <> "261"
+				        )
+				    )
+				    + CALCULATE (
+				        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				        LEFT ( 'GL Accounts NS'[GL Acct Code], 4 ) = "2619"
+				    )
+				```
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 0e38cd81-fd3c-4947-ba09-5daa7057e027
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Amount-Payroll Payable' =
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    FILTER ( 'GL Accounts NS', 'GL Accounts NS'[Parent GL Acct] = 22 )
+				)
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: a02d3882-42f2-4840-a85f-313e68a003fc
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Bank & Cash' =
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    'GL Accounts NS'[GL Type] = "Bank"
+				)
+			formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+			displayFolder: 0 Cash Measures
+			lineageTag: 41a37f06-a23e-4b5d-95ac-2b6c47298858
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+		measure 'Bank, Cash, & Credit Card' =
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    'GL Accounts NS'[GL Type] IN { "Bank", "Credit Card" }
+				)
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 17dd682e-bf7b-4688-a500-ea9d9356e530
+
+			changedProperty = FormatString
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Credit Card' = ```
+				
+				CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				    'GL Accounts NS'[GL Type] = "Credit Card" 
+				)
+				```
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 7bceceb2-4440-41cd-ae7b-898836865d56
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Payables & Current Liabilities' = ```
+				
+				       [Amount-Accounts Payables]
+				     + [Amount-Other Current Liabilities] 
+				     + [Amount-Payroll Payable]
+				```
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 0e40b139-78ce-42c9-bc6c-019c015ee1f2
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Short-Term Collectibles & Receivables' = ```
+				
+				( CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				        FILTER ( 'GL Accounts NS',
+				            'GL Accounts NS'[Parent GL Acct] = 12
+				                && LEFT ( 'GL Accounts NS'[GL Acct Code], 3 ) <> "124"
+				        )
+				    )
+				+ CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				        FILTER ( 'GL Accounts NS', 
+				            LEFT ( 'GL Accounts NS'[GL Acct Code], 4 ) = "1249"
+				        )
+				    )
+				+ CALCULATE (
+				    SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
+				        FILTER ( 'GL Accounts NS',
+				            'GL Accounts NS'[Parent GL Acct] = 15
+				                && LEFT ( 'GL Accounts NS'[GL Acct Code], 3 ) <> "155"
+				        )
+				    )
+				)
+				```
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 27a83eb4-b353-436c-9074-ff5595f03d6a
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'LC Total 1311' = ```
+				
+				    CALCULATE ( 
+				        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ), 
+				        LEFT ( 'GL Accounts NS'[GL Acct Code] , 4 ) = "1311"
+				    )
+				```
+			displayFolder: 0 Cash Measures
+			lineageTag: 15b38f62-597f-4420-afe0-4e7cb0306fdb
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'LC NegBal Resource Mins' = ```
+				
+				    CALCULATE (
+				        [LC NegBal All],
+				        FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				        FILTER ( 'MCC', 'MCC'[MCC Parent Name] = "Resource Ministries" )
+				    )
+				```
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 543ed1e8-38d1-4dd8-aa18-1f26697461fc
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Payables & Current Liabilities Running Total' =
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+				    [Payables & Current Liabilities],
+				    FILTER (
+				        ALL ( 'Date Table'[MonthYearDate] ),
+				        'Date Table'[MonthYearDate] <= vMaxDate
+				    )
+				)
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: b986710d-3f82-4dc8-8fe6-236bc7f84a81
+
+			extendedProperty MeasureTemplate =
+					{
+					  "version": 0,
+					  "daxTemplateName": "RunningTotal"
+					}
+
+		measure 'Short-Term Collectibles & Receivables Running Total' = ```
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+					[Short-Term Collectibles & Receivables],
+					FILTER ( 
+				        ALL ( 'Date Table'[MonthYearDate] ), 
+				        'Date Table'[MonthYearDate] <= vMaxDate
+					)
+				)
+				```
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 20c73263-a670-41e6-915b-0eb1e1ceb39b
+
+			extendedProperty MeasureTemplate =
+					{
+					  "version": 0,
+					  "daxTemplateName": "RunningTotal"
+					}
+
+		measure 'Short-Term Collectibles & Receivables Running Total Condensed' = ```
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+					[Short-Term Collectibles & Receivables] - [LC ITContra],
+					FILTER ( 
+				        ALL ( 'Date Table'[MonthYearDate] ), 
+				        'Date Table'[MonthYearDate] <= vMaxDate
+					)
+				)
+				```
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 8e21ddbd-e5c4-4d24-ac45-4c7718bae216
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Short-Term Receivables & Payables' = ```
+				
+				      [Short-Term Collectibles & Receivables Running Total Condensed]
+				    - [Payables & Current Liabilities Running Total]
+				```
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 4bfccc33-c627-4634-850c-56bcfa1011d5
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'Total Bank & Cash' =
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+				    [Bank, Cash, & Credit Card],
+				    FILTER (
+				        ALL ( 'Date Table'[MonthYearDate] ),
+				        'Date Table'[MonthYearDate] <= vMaxDate
+				    )
+				)
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: b8875705-08e9-4363-b06e-d6fa572fe5ea
+
+		measure 'Total Cash Balance' = ```
+				
+				    [Total Bank & Cash] + [Money at Regional Bank Accounts] + [Transmittal Cash Clearing]
+				```
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: dee261d0-661a-49e9-a114-74749accce2b
+
+			extendedProperty MeasureTemplate =
+					{
+					  "version": 0,
+					  "daxTemplateName": "RunningTotal"
+					}
+
+		measure 'Transmittal Cash Clearing' =
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+				    [LC Total 1311],
+				    FILTER (
+				        ALL ( 'Date Table'[MonthYearDate] ),
+				        'Date Table'[MonthYearDate] <= vMaxDate
+				    )
+				)
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 2a8d98fd-ba17-4fde-8e0c-3f050a185808
+
+			changedProperty = FormatString
+
+		measure '12 Month Avg Min Exp Adjusted' =
+				
+					CALCULATE (
+				        [Ministry Expenses Adjusted],
+				        DATESINPERIOD (
+				            'Date Table'[MonthYearDate],
+				            MAX ( 'Date Table'[MonthYearDate] ),
+				            -12,
+				            MONTH
+				        )
+				    ) / 12
+			formatString: #,0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 6ddf69aa-a1d5-4b40-aeb9-8c1cedcdaaef
+
+		measure '12 Month Avg Min Exp' = ```
+				
+				    CALCULATE (
+				        [Ministry Expenses],
+				        DATESINPERIOD (
+				            'Date Table'[MonthYearDate],
+				            MAX ( 'Date Table'[MonthYearDate] ),
+				            -12,
+				            MONTH
+				        )
+				    ) / 12
+				```
+			formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 7fd75d49-3e34-4f6d-8a59-400fff7008b6
+
+			changedProperty = FormatString
+
+			annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+		measure 'Other Restrictions Running Total' = ```
+				
+				    [Short-Term Collectibles & Receivables Running Total] - [Payables & Current Liabilities Running Total]
+				```
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: c1c37878-6f3a-4a80-b94b-29bdc428737c
+
+		measure 'LC Total 1239' = ```
+				
+				    CALCULATE ( 
+				        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ), 
+				        LEFT ( 'GL Accounts NS'[GL Acct Code] , 4 ) = "1239"
+				    )
+				```
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: d84c4e56-889b-4e3f-a563-3e8e2917144e
+
+		measure 'LC Total 2239' = ```
+				
+				    CALCULATE ( 
+				        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ), 
+				        LEFT ( 'GL Accounts NS'[GL Acct Code] , 4 ) = "2239"
+				    )
+				```
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 43f93c21-3c81-4093-a51c-5805880227d7
+
+		measure 'Money at Regional Bank Accounts' =
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+				    [LC ITContra] + [LC Total 1239] + [LC Total 2239],
+				    FILTER (
+				        ALL ( 'Date Table'[MonthYearDate] ),
+				        'Date Table'[MonthYearDate] <= vMaxDate
+				    )
+				)
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 98b36d88-ad19-4d96-816e-2c5a96363634
+
+		measure 'Short-Term C&R RunT Minus 1239' = ```
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+					[Short-Term Collectibles & Receivables] - [LC Total 1239],
+					FILTER ( 
+				        ALL ( 'Date Table'[MonthYearDate] ), 
+				        'Date Table'[MonthYearDate] <= vMaxDate
+					)
+				)
+				```
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 81d02f43-b59b-498d-a528-679daaee2f07
+
+		measure 'Short-Term C&R RunT - 1239' = ```
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+					[Short-Term Collectibles & Receivables] - [LC Total 1239],
+					FILTER ( 
+				        ALL ( 'Date Table'[MonthYearDate] ), 
+				        'Date Table'[MonthYearDate] <= vMaxDate
+					)
+				)
+				```
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 7b74e275-807f-48e6-8afc-e3ce2fa35fe6
+
+		measure 'Payables & CurLiab RunT Minus 2239' =
+				
+				VAR vMaxDate = MAX ( 'Date Table'[MonthYearDate] )
+				RETURN
+				
+				CALCULATE (
+				    [Payables & Current Liabilities] - [LC Total 2239],
+				    FILTER (
+				        ALL ( 'Date Table'[MonthYearDate] ),
+				        'Date Table'[MonthYearDate] <= vMaxDate
+				    )
+				)
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 29513664-934c-4b43-8a93-d4dcbb3e7005
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Short-Term Receivables & Liabilities RunT' = ```
+				
+				    [Short-Term C&R RunT Minus 1239] + [Payables & CurLiab RunT Minus 2239]
+				```
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 34e5a6b2-cdbe-4ba3-bd70-879a7d861521
+
+		measure 'LC Donor All' = ```
+				
+				    SUM ( 'RC Balances'[Donor Local] )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: be0aeed6-6270-4dfe-b799-fd19063e09e9
+
+			changedProperty = FormatString
+
+			annotation PBI_FormatHint = {"isDecimal":true}
+
+		measure 'LC Internal All' = ```
+				
+				    SUM ( 'RC Balances'[Internal Local] )
+				```
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 2f3fb5a7-fd61-4439-87b9-12bbcab93fa7
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'FAM Line 2' =
+				
+				IF (
+				    DISTINCTCOUNT( 'Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    2)
+			formatString: 0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: ed755426-9ba4-495a-8e72-b76c4aa7d4b2
+
+		measure 'FAM Line 3' =
+				
+				IF (
+				    DISTINCTCOUNT( 'Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    3)
+			formatString: 0
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: ed3bf300-5139-4c47-90ce-99b2f0b5d314
+
+		measure 'FAM 4 MinMax' = ```
+				
+				DIVIDE ( 
+				    [Unrestricted Fund Balance],
+				    [12 Month Avg Min Exp Adjusted],
+				    BLANK ()
+				)
+				```
+			displayFolder: 4 Avg/FAM/UFB Measures
+			lineageTag: 4945e119-e5f7-4fcf-86e6-a32809a8c52c
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		partition 'CPR Local Measures' = m
+			mode: import
+			queryGroup: 'Measure Tables'
+			source =
+					let
+					    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+					    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+					in
+					    #"Removed Columns"
+
+		changedProperty = IsHidden
+
+		annotation PBI_ResultType = Table
+

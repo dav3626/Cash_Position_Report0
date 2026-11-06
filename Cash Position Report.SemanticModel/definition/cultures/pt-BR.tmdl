@@ -1,0 +1,187 @@
+createOrReplace
+
+	cultureInfo pt-BR
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "Saldo em dinheiro"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "Restrições internas"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "Saldos negativos do Centro de Responsabilidade"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "Mais/Menos Outras Restrições"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "Moeda em:"
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "Medida de Agilidade Financeira"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "Medida de Agilidade Financeira após Restrições Internas"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "Total Bank e Cash"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "Transmissão de Compensação de Caixa"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "Dinheiro em contas bancárias regionais"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "Saldo total em dinheiro"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "Estratégias Digitais"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "Impacto de Líderes"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "Filme de Jesus"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "Ministérios de Recursos"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "Desenvolvimento de Fundos"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "Operações"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "Liderança Nacional"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "Outro"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "Fundos designados pelo doador"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "Contas a pagar e passivos circulantes"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "Contas a receber e passivos de curto prazo"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "Saldo irrestrito do fundo"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "Média das despesas do ministério nos últimos 12 meses"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "Funcionários"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "Funcionários"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "Estratégias Digitais"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "Impacto de Líderes"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "Filme de Jesus"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "Ministérios de Recursos"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "Desenvolvimento de Fundos"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "Operações"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "Liderança Nacional"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "Outro"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "Restrições internas"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "Saldo de Fundos Não Restritos após Restrições Internas"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "Funcionários"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "Estratégias Digitais"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "Impacto de Líderes"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "Filme de Jesus"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "Ministérios de Recursos"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "Desenvolvimento de Fundos"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "Operações"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "Liderança Nacional"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "Outro"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "Total de RC negativos"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "Taxa de câmbio (local÷selecionada)"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "Saldo total"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "Saldo total em dinheiro incluindo contas a receber e passivos"

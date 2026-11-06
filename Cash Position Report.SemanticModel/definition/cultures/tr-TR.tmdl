@@ -1,0 +1,187 @@
+createOrReplace
+
+	cultureInfo tr-TR
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "Nakit Bakiyesi"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "İç Kısıtlamalar"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "Negatif Sorumluluk Merkezi Bakiyeleri"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "Artı/Eksi Diğer Kısıtlamalar"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "Para birimi:"
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "Finansal Çeviklik Ölçütü"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "İç Kısıtlamalar Sonrası Finansal Çeviklik Ölçütü"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "Toplam Banka ve Nakit"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "Transfer Nakit Takası"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "Bölgesel Banka Hesaplarındaki Para"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "Toplam Nakit Bakiyesi"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "Dijital Stratejiler"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "İsa Filmi"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "Kaynak Hizmetleri"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "Fon Geliştirme"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "Operasyonlar"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "Ulusal Liderlik"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "Diğer"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "Bağışçı Tarafından Belirlenen Fonlar"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "Borçlar ve Kısa Vadeli Yükümlülükler"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "Kısa Vadeli Alacaklar ve Yükümlülükler"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "Kısıtlanmamış Fon Bakiyesi"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "12 Aylık Ortalama Bakanlık Giderleri"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "Kadrolar"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "Kadrolar"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "Dijital Stratejiler"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "İsa Filmi"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "Kaynak Hizmetleri"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "Fon Geliştirme"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "Operasyonlar"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "Ulusal Liderlik"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "Diğer"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "İç Kısıtlamalar"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "İç Kısıtlamalar Sonrası Kısıtlanmamış Fon Bakiyesi"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "Kadrolar"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "Dijital Stratejiler"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "İsa Filmi"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "Kaynak Hizmetleri"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "Fon Geliştirme"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "Operasyonlar"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "Ulusal Liderlik"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "Diğer"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "Negatif RC'lerin Toplamı"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "Döviz Kuru (Yerel ÷ Seçilen)"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "Toplam Bakiye"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "Alacaklar ve Yükümlülükler Dahil Toplam Nakit Bakiyesi"

@@ -1,0 +1,187 @@
+# createOrReplace
+
+	cultureInfo id-ID
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "Saldo Kas"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "Pembatasan Internal"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "Saldo Pusat Tanggung Jawab Negatif"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "Plus/Minus Pembatasan Lainnya"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "Mata uang dalam:"
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "Ukuran Ketangkasan Keuangan"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "Ukuran Ketangkasan Keuangan setelah Pembatasan Internal"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "Total Saldo Bank dan Tunai"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "Kliring Tunai Pengiriman"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "Uang di Rekening Bank Regional"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "Saldo Kas Total"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "Strategi Digital"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "Dampak Kepemimpinan"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "Film Yesus"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "Pelayanan Sumber Daya"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "Pengembangan Dana"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "Operasi"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "Kepemimpinan Nasional"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "Lain"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "Dana yang Ditentukan oleh Donor"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "Hutang dan Kewajiban Jangka Pendek"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "Piutang dan Kewajiban Jangka Pendek"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "Saldo Dana Tidak Terbatas"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "Rata-rata Pengeluaran Pelayanan Selama 12 Bulan"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "Staf"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "Staf"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "Strategi Digital"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "Dampak Kepemimpinan"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "Film Yesus"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "Pelayanan Sumber Daya"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "Pengembangan Dana"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "Operasi"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "Kepemimpinan Nasional"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "Lain"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "Pembatasan Internal"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "Saldo Dana Tidak Terbatas setelah Pembatasan Internal"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "Staf"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "SLM"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "Strategi Digital"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "Dampak Kepemimpinan"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "Film Yesus"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "Pelayanan Sumber Daya"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "Pengembangan Dana"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "Operasi"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "Kepemimpinan Nasional"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "Lain"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "Jumlah Total RC Negatif"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "Nilai Tukar (Lokal ÷ Terpilih)"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "Saldo Total"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "Saldo Kas Total termasuk Piutang dan Kewajiban"

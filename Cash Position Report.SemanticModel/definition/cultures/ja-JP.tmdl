@@ -1,0 +1,187 @@
+createOrReplace
+
+	cultureInfo ja-JP
+
+		translations
+
+			model Model
+
+				table 'Measure Table'
+
+					measure 'CASH BALANCE'
+						translatedCaption: "現金残高"
+
+					measure 'INTERNAL RESTRICTIONS'
+						translatedCaption: "内部制限"
+
+					measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+						translatedCaption: "負の責任センター残高"
+
+					measure 'Plus/Minus OTHER RESTRICTIONS'
+						translatedCaption: "プラス／マイナスその他の制限"
+
+					measure 'Displayed Currency Slicer Matrix'
+						translatedCaption: "通貨単位："
+
+				table 'CPR Local Measures'
+
+					measure 'Financial Agility Measure Adjusted'
+						translatedCaption: "財務機敏性指標"
+
+					measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+						translatedCaption: "内部制約後の財務機敏性指標"
+
+				table 'CPR Dynamic Measures'
+
+					measure 'Dynamic Bank & Cash'
+						translatedCaption: "銀行預金と現金合計"
+
+					measure 'Dynamic Transmittal Cash Clearing'
+						translatedCaption: "送金決済"
+
+					measure 'Dynamic Money at Regional Bank Accounts'
+						translatedCaption: "地方銀行口座の資金"
+
+					measure 'Dynamic Total Cash Balance'
+						translatedCaption: "現金残高合計"
+
+					measure 'Dynamic Donor SLM'
+						translatedCaption: "SLM/Student Impact"
+
+					measure 'Dynamic Donor DS'
+						translatedCaption: "デジタル戦略"
+
+					measure 'Dynamic Donor LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Donor GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Donor JF'
+						translatedCaption: "イエス・フィルム"
+
+					measure 'Dynamic Donor RM'
+						translatedCaption: "リソース省庁"
+
+					measure 'Dynamic Donor LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Donor FD'
+						translatedCaption: "資金調達"
+
+					measure 'Dynamic Donor Ops'
+						translatedCaption: "業務"
+
+					measure 'Dynamic Donor NL'
+						translatedCaption: "国家指導部"
+
+					measure 'Dynamic Donor Other'
+						translatedCaption: "その他"
+
+					measure 'Dynamic Donor All'
+						translatedCaption: "寄付者指定基金"
+
+					measure 'Dynamic Payables & Current Liabilities'
+						translatedCaption: "買掛金および流動負債"
+
+					measure 'Dynamic Short-Term R&L Running Total'
+						translatedCaption: "短期売掛金および負債"
+
+					measure 'Dynamic UFB'
+						translatedCaption: "制限のない資金残高"
+
+					measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+						translatedCaption: "過去12ヶ月間の平均省庁経費"
+
+					measure 'Dynamic Internal Staff'
+						translatedCaption: "スタッフ"
+
+					measure 'Dynamic Internal SLM'
+						translatedCaption: "SLM/Student Impact"
+
+					measure 'Dynamic Donor Staff'
+						translatedCaption: "スタッフ"
+
+					measure 'Dynamic Internal DS'
+						translatedCaption: "デジタル戦略"
+
+					measure 'Dynamic Internal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic Internal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic Internal JF'
+						translatedCaption: "イエス・フィルム"
+
+					measure 'Dynamic Internal RM'
+						translatedCaption: "リソース省庁"
+
+					measure 'Dynamic Internal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic Internal FD'
+						translatedCaption: "資金調達"
+
+					measure 'Dynamic Internal Ops'
+						translatedCaption: "業務"
+
+					measure 'Dynamic Internal NL'
+						translatedCaption: "国家指導部"
+
+					measure 'Dynamic Internal Other'
+						translatedCaption: "その他"
+
+					measure 'Dynamic Internal All'
+						translatedCaption: "内部制限"
+
+					measure 'Dynamic UFB after Internal Restrictions'
+						translatedCaption: "内部制限後の無制限資金残高"
+
+					measure 'Dynamic NegBal Staff'
+						translatedCaption: "スタッフ"
+
+					measure 'Dynamic NegBal SLM'
+						translatedCaption: "SLM/Student Impact"
+
+					measure 'Dynamic NegBal DS'
+						translatedCaption: "デジタル戦略"
+
+					measure 'Dynamic NegBal LS'
+						translatedCaption: "LeaderImpact"
+
+					measure 'Dynamic NegBal GCM'
+						translatedCaption: "GCM"
+
+					measure 'Dynamic NegBal JF'
+						translatedCaption: "イエス・フィルム"
+
+					measure 'Dynamic NegBal RM'
+						translatedCaption: "リソース省庁"
+
+					measure 'Dynamic NegBal LDHR'
+						translatedCaption: "LDHR"
+
+					measure 'Dynamic NegBal FD'
+						translatedCaption: "資金調達"
+
+					measure 'Dynamic NegBal Ops'
+						translatedCaption: "業務"
+
+					measure 'Dynamic NegBal NL'
+						translatedCaption: "国家指導部"
+
+					measure 'Dynamic NegBal Other'
+						translatedCaption: "その他"
+
+					measure 'Dynamic NegBal Total'
+						translatedCaption: "負のRCの合計"
+
+					measure 'Dynamic Exchange Rate'
+						translatedCaption: "為替レート（現地通貨÷選択通貨）"
+
+					measure 'Dynamic Total Balance'
+						translatedCaption: "残高合計"
+
+					measure 'Dynamic Total Cash Balance Including R&L'
+						translatedCaption: "現金残高合計（売掛金および負債を含む）"
