@@ -83,4 +83,7 @@ ref role 'Dynamic RLS'
 ref cultureInfo en-US
 ref cultureInfo es-419
 ref cultureInfo es
+ref cultureInfo ar-001
+ref cultureInfo en-GB
+ref cultureInfo fr-FR
 

@@ -1,186 +1,123 @@
 cultureInfo fr-FR
-
 	translations
-
 		model Model
-
 			table 'Measure Table'
-
 				measure 'CASH BALANCE'
-					caption: "Solde de trésorerie"
-
+					caption: Solde de trésorerie
 				measure 'INTERNAL RESTRICTIONS'
-					caption: "Restrictions internes"
-
+					caption: Restrictions internes
 				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
-					caption: "Soldes négatifs des centres de responsabilité"
-
+					caption: Soldes négatifs des centres de responsabilité
 				measure 'Plus/Minus OTHER RESTRICTIONS'
-					caption: "Plus/Moins autres restrictions"
-
+					caption: Plus/Moins autres restrictions
 				measure 'Displayed Currency Slicer Matrix'
-					caption: "Devise en :"
-
+					caption: Devise en :
 			table 'CPR Local Measures'
-
 				measure 'Financial Agility Measure Adjusted'
-					caption: "Mesure de l'agilité financière"
-
+					caption: Mesure de l'agilité financière
 				measure 'Financial Agility Measure after Internal Restrictions Adjusted'
-					caption: "Mesure d'agilité financière après restrictions internes"
-
+					caption: Mesure d'agilité financière après restrictions internes
 			table 'CPR Dynamic Measures'
-
 				measure 'Dynamic Bank & Cash'
-					caption: "Total des espèces et des fonds bancaires"
-
+					caption: Total des espèces et des fonds bancaires
 				measure 'Dynamic Transmittal Cash Clearing'
-					caption: "Compensation des espèces par transmission"
-
+					caption: Compensation des espèces par transmission
 				measure 'Dynamic Money at Regional Bank Accounts'
-					caption: "Argent sur les comptes bancaires régionaux"
-
+					caption: Argent sur les comptes bancaires régionaux
 				measure 'Dynamic Total Cash Balance'
-					caption: "Solde de trésorerie total"
-
+					caption: Solde de trésorerie total
 				measure 'Dynamic Donor SLM'
-					caption: "SLM"
-
+					caption: SLM
 				measure 'Dynamic Donor DS'
-					caption: "Stratégies numériques"
-
+					caption: Stratégies numériques
 				measure 'Dynamic Donor LS'
-					caption: "LeaderImpact"
-
+					caption: LeaderImpact
 				measure 'Dynamic Donor GCM'
-					caption: "GCM"
-
+					caption: GCM
 				measure 'Dynamic Donor JF'
-					caption: "Film Jésus"
-
+					caption: Film Jésus
 				measure 'Dynamic Donor RM'
-					caption: "Ministères des ressources"
-
+					caption: Ministères des ressources
 				measure 'Dynamic Donor LDHR'
-					caption: "LDHR"
-
+					caption: LDHR
 				measure 'Dynamic Donor FD'
-					caption: "Développement des fonds"
-
+					caption: Développement des fonds
 				measure 'Dynamic Donor Ops'
-					caption: "Opérations"
-
+					caption: Opérations
 				measure 'Dynamic Donor NL'
-					caption: "Direction nationale"
-
+					caption: Direction nationale
 				measure 'Dynamic Donor Other'
-					caption: "Autre"
-
+					caption: Autre
 				measure 'Dynamic Donor All'
-					caption: "Fonds désignés par les donateurs"
-
+					caption: Fonds désignés par les donateurs
 				measure 'Dynamic Payables & Current Liabilities'
-					caption: "Dettes fournisseurs et passifs courants"
-
+					caption: Dettes fournisseurs et passifs courants
 				measure 'Dynamic Short-Term R&L Running Total'
-					caption: "Créances et dettes à court terme"
-
+					caption: Créances et dettes à court terme
 				measure 'Dynamic UFB'
-					caption: "Solde des fonds non restreints"
-
+					caption: Solde des fonds non restreints
 				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
-					caption: "Dépenses moyennes du ministère sur 12 mois"
-
+					caption: Dépenses moyennes du ministère sur 12 mois
 				measure 'Dynamic Internal Staff'
-					caption: "Equipier"
-
+					caption: Equipier
 				measure 'Dynamic Internal SLM'
-					caption: "SLM"
-
+					caption: SLM
 				measure 'Dynamic Donor Staff'
-					caption: "Equipier"
-
+					caption: Equipier
 				measure 'Dynamic Internal DS'
-					caption: "Stratégies numériques"
-
+					caption: Stratégies numériques
 				measure 'Dynamic Internal LS'
-					caption: "LeaderImpact"
-
+					caption: LeaderImpact
 				measure 'Dynamic Internal GCM'
-					caption: "GCM"
-
+					caption: GCM
 				measure 'Dynamic Internal JF'
-					caption: "Film Jésus"
-
+					caption: Film Jésus
 				measure 'Dynamic Internal RM'
-					caption: "Ministères des ressources"
-
+					caption: Ministères des ressources
 				measure 'Dynamic Internal LDHR'
-					caption: "LDHR"
-
+					caption: LDHR
 				measure 'Dynamic Internal FD'
-					caption: "Développement des fonds"
-
+					caption: Développement des fonds
 				measure 'Dynamic Internal Ops'
-					caption: "Opérations"
-
+					caption: Opérations
 				measure 'Dynamic Internal NL'
-					caption: "Direction nationale"
-
+					caption: Direction nationale
 				measure 'Dynamic Internal Other'
-					caption: "Autre"
-
+					caption: Autre
 				measure 'Dynamic Internal All'
-					caption: "Restrictions internes"
-
+					caption: Restrictions internes
 				measure 'Dynamic UFB after Internal Restrictions'
-					caption: "Solde des fonds non affectés après restrictions internes"
-
+					caption: Solde des fonds non affectés après restrictions internes
 				measure 'Dynamic NegBal Staff'
-					caption: "Equipier"
-
+					caption: Equipier
 				measure 'Dynamic NegBal SLM'
-					caption: "SLM"
-
+					caption: SLM
 				measure 'Dynamic NegBal DS'
-					caption: "Stratégies numériques"
-
+					caption: Stratégies numériques
 				measure 'Dynamic NegBal LS'
-					caption: "LeaderImpact"
-
+					caption: LeaderImpact
 				measure 'Dynamic NegBal GCM'
-					caption: "GCM"
-
+					caption: GCM
 				measure 'Dynamic NegBal JF'
-					caption: "Film Jésus"
-
+					caption: Film Jésus
 				measure 'Dynamic NegBal RM'
-					caption: "Ministères des ressources"
-
+					caption: Ministères des ressources
 				measure 'Dynamic NegBal LDHR'
-					caption: "LDHR"
-
+					caption: LDHR
 				measure 'Dynamic NegBal FD'
-					caption: "Développement des fonds"
-
+					caption: Développement des fonds
 				measure 'Dynamic NegBal Ops'
-					caption: "Opérations"
-
+					caption: Opérations
 				measure 'Dynamic NegBal NL'
-					caption: "Direction nationale"
-
+					caption: Direction nationale
 				measure 'Dynamic NegBal Other'
-					caption: "Autre"
-
+					caption: Autre
 				measure 'Dynamic NegBal Total'
-					caption: "Total des RC négatifs"
-
+					caption: Total des RC négatifs
 				measure 'Dynamic Exchange Rate'
-					caption: "Taux de change (local ÷ sélectionné)"
-
+					caption: Taux de change (local ÷ sélectionné)
 				measure 'Dynamic Total Balance'
-					caption: "Solde total"
-
+					caption: Solde total
 				measure 'Dynamic Total Cash Balance Including R&L'
-					caption: "Solde de trésorerie total, créances et dettes comprises"
+					caption: Solde de trésorerie total, créances et dettes comprises
 
