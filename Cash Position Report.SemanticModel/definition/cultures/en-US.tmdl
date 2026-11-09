@@ -3,7 +3,7 @@ cultureInfo en-US
 		model Model
 			table 'Measure Table'
 				measure 'CASH BALANCE'
-					caption: Cash Balance
+					caption: CASH BALANCE
 				measure 'INTERNAL RESTRICTIONS'
 					caption: Internal Restrictions
 				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
