@@ -1,0 +1,123 @@
+cultureInfo es
+	translations
+		model Model
+			table 'Measure Table'
+				measure 'CASH BALANCE'
+					caption: Saldo de efectivo
+				measure 'INTERNAL RESTRICTIONS'
+					caption: Restricciones internas
+				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+					caption: Saldos negativos del centro de responsabilidad
+				measure 'Plus/Minus OTHER RESTRICTIONS'
+					caption: Más/menos otras restricciones
+				measure 'Displayed Currency Slicer Matrix'
+					caption: Moneda en:
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: Medida de agilidad financiera
+				measure 'Financial Agility Measure after Internal Restrictions Adjusted'
+					caption: Indicador de Agilidad Financiera después de Restricciones Internas
+			table 'CPR Dynamic Measures'
+				measure 'Dynamic Bank & Cash'
+					caption: Total de Bancos y Efectivo
+				measure 'Dynamic Transmittal Cash Clearing'
+					caption: Aclaración de dinero en transmisión
+				measure 'Dynamic Money at Regional Bank Accounts'
+					caption: Dinero en cuentas bancarias regionales
+				measure 'Dynamic Total Cash Balance'
+					caption: Saldo total de caja
+				measure 'Dynamic Donor SLM'
+					caption: MDE
+				measure 'Dynamic Donor DS'
+					caption: Estrategias digitales
+				measure 'Dynamic Donor LS'
+					caption: Leader Impact
+				measure 'Dynamic Donor GCM'
+					caption: MGI
+				measure 'Dynamic Donor JF'
+					caption: Película de Jesús
+				measure 'Dynamic Donor RM'
+					caption: Ministerios de Recursos
+				measure 'Dynamic Donor LDHR'
+					caption: DLRH
+				measure 'Dynamic Donor FD'
+					caption: Desarrollo de fondos
+				measure 'Dynamic Donor Ops'
+					caption: Operaciones
+				measure 'Dynamic Donor NL'
+					caption: Liderazgo nacional
+				measure 'Dynamic Donor Other'
+					caption: Otro
+				measure 'Dynamic Donor All'
+					caption: Fondos designados por el donante
+				measure 'Dynamic Payables & Current Liabilities'
+					caption: Cuentas por pagar y Pasivos Corrientes
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: Cuentas por cobrar y pasivos a corto plazo
+				measure 'Dynamic UFB'
+					caption: Saldo de fondos no restringidos
+				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+					caption: Gastos promedio del ministerio durante 12 meses
+				measure 'Dynamic Internal Staff'
+					caption: Coordinador
+				measure 'Dynamic Internal SLM'
+					caption: MDE
+				measure 'Dynamic Donor Staff'
+					caption: Coordinador
+				measure 'Dynamic Internal DS'
+					caption: Estrategias digitales
+				measure 'Dynamic Internal LS'
+					caption: Leader Impact
+				measure 'Dynamic Internal GCM'
+					caption: MGI
+				measure 'Dynamic Internal JF'
+					caption: Película de Jesús
+				measure 'Dynamic Internal RM'
+					caption: Ministerios de Recursos
+				measure 'Dynamic Internal LDHR'
+					caption: DLRH
+				measure 'Dynamic Internal FD'
+					caption: Desarrollo de fondos
+				measure 'Dynamic Internal Ops'
+					caption: Operaciones
+				measure 'Dynamic Internal NL'
+					caption: Liderazgo nacional
+				measure 'Dynamic Internal Other'
+					caption: Otro
+				measure 'Dynamic Internal All'
+					caption: Restricciones internas
+				measure 'Dynamic UFB after Internal Restrictions'
+					caption: Saldo de Fondos no restringidos después de Restricciones Internas
+				measure 'Dynamic NegBal Staff'
+					caption: Coordinador
+				measure 'Dynamic NegBal SLM'
+					caption: MDE
+				measure 'Dynamic NegBal DS'
+					caption: Estrategias digitales
+				measure 'Dynamic NegBal LS'
+					caption: Leader Impact
+				measure 'Dynamic NegBal GCM'
+					caption: MGI
+				measure 'Dynamic NegBal JF'
+					caption: Película de Jesús
+				measure 'Dynamic NegBal RM'
+					caption: Ministerios de Recursos
+				measure 'Dynamic NegBal LDHR'
+					caption: DLRH
+				measure 'Dynamic NegBal FD'
+					caption: Desarrollo de fondos
+				measure 'Dynamic NegBal Ops'
+					caption: Operaciones
+				measure 'Dynamic NegBal NL'
+					caption: Liderazgo nacional
+				measure 'Dynamic NegBal Other'
+					caption: Otro
+				measure 'Dynamic NegBal Total'
+					caption: Total de RC negativos
+				measure 'Dynamic Exchange Rate'
+					caption: Tipo de cambio (local÷seleccionado)
+				measure 'Dynamic Total Balance'
+					caption: Saldo total
+				measure 'Dynamic Total Cash Balance Including R&L'
+					caption: Saldo total de caja incluidas cuentas por cobrar y pasivos
+
