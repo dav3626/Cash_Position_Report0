@@ -81,4 +81,5 @@ ref role Admin
 ref role 'Dynamic RLS'
 
 ref cultureInfo en-US
+ref cultureInfo es-419
 
