@@ -1,186 +1,2240 @@
 cultureInfo en-US
-
 	translations
-
 		model Model
-
 			table 'Measure Table'
-
 				measure 'CASH BALANCE'
-					Caption: "Cash Balance"
-
+					caption: Cash Balance
 				measure 'INTERNAL RESTRICTIONS'
-					Caption: "Internal Restrictions"
-
+					caption: Internal Restrictions
 				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
-					Caption: "Negative Responsibility Center Balances"
-
+					caption: Negative Responsibility Center Balances
 				measure 'Plus/Minus OTHER RESTRICTIONS'
-					Caption: "Plus/Minus Other Restrictions"
-
+					caption: Plus/Minus Other Restrictions
 				measure 'Displayed Currency Slicer Matrix'
-					Caption: "Currency in:"
-
+					caption: Currency in:
 			table 'CPR Local Measures'
-
 				measure 'Financial Agility Measure Adjusted'
-					Caption: "Financial Agility Measure"
-
+					caption: Financial Agility Measure
 				measure 'Financial Agility Measure after Internal Restrictions Adjusted'
-					Caption: "Financial Agility Measure after Internal Restrictions"
-
+					caption: Financial Agility Measure after Internal Restrictions
 			table 'CPR Dynamic Measures'
-
 				measure 'Dynamic Bank & Cash'
-					Caption: "Total Bank and Cash"
-
+					caption: Total Bank and Cash
 				measure 'Dynamic Transmittal Cash Clearing'
-					Caption: "Transmittal Cash Clearing"
-
+					caption: Transmittal Cash Clearing
 				measure 'Dynamic Money at Regional Bank Accounts'
-					Caption: "Money at Regional Bank Accounts"
-
+					caption: Money at Regional Bank Accounts
 				measure 'Dynamic Total Cash Balance'
-					Caption: "Total Cash Balance"
-
+					caption: Total Cash Balance
 				measure 'Dynamic Donor SLM'
-					Caption: "SLM"
-
+					caption: SLM
 				measure 'Dynamic Donor DS'
-					Caption: "Digital Strategies"
-
+					caption: Digital Strategies
 				measure 'Dynamic Donor LS'
-					Caption: "LeaderImpact"
-
+					caption: LeaderImpact
 				measure 'Dynamic Donor GCM'
-					Caption: "GCM"
-
+					caption: GCM
 				measure 'Dynamic Donor JF'
-					Caption: "Jesus Film"
-
+					caption: Jesus Film
 				measure 'Dynamic Donor RM'
-					Caption: "Resource Ministries"
-
+					caption: Resource Ministries
 				measure 'Dynamic Donor LDHR'
-					Caption: "LDHR"
-
+					caption: LDHR
 				measure 'Dynamic Donor FD'
-					Caption: "Fund Development"
-
+					caption: Fund Development
 				measure 'Dynamic Donor Ops'
-					Caption: "Operations"
-
+					caption: Operations
 				measure 'Dynamic Donor NL'
-					Caption: "National Leadership"
-
+					caption: National Leadership
 				measure 'Dynamic Donor Other'
-					Caption: "Other"
-
+					caption: Other
 				measure 'Dynamic Donor All'
-					Caption: "Donor Designated Funds"
-
+					caption: Donor Designated Funds
 				measure 'Dynamic Payables & Current Liabilities'
-					Caption: "Payables and Current Liabilities"
-
+					caption: Payables and Current Liabilities
 				measure 'Dynamic Short-Term R&L Running Total'
-					Caption: "Short-Term Receivables and Liabilities"
-
+					caption: Short-Term Receivables and Liabilities
 				measure 'Dynamic UFB'
-					Caption: "Unrestricted Fund Balance"
-
+					caption: Unrestricted Fund Balance
 				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
-					Caption: "12 Month Average Ministry Expenses"
-
+					caption: 12 Month Average Ministry Expenses
 				measure 'Dynamic Internal Staff'
-					Caption: "Staff"
-
+					caption: Staff
 				measure 'Dynamic Internal SLM'
-					Caption: "SLM"
-
+					caption: SLM
 				measure 'Dynamic Donor Staff'
-					Caption: "Staff"
-
+					caption: Staff
 				measure 'Dynamic Internal DS'
-					Caption: "Digital Strategies"
-
+					caption: Digital Strategies
 				measure 'Dynamic Internal LS'
-					Caption: "LeaderImpact"
-
+					caption: LeaderImpact
 				measure 'Dynamic Internal GCM'
-					Caption: "GCM"
-
+					caption: GCM
 				measure 'Dynamic Internal JF'
-					Caption: "Jesus Film"
-
+					caption: Jesus Film
 				measure 'Dynamic Internal RM'
-					Caption: "Resource Ministries"
-
+					caption: Resource Ministries
 				measure 'Dynamic Internal LDHR'
-					Caption: "LDHR"
-
+					caption: LDHR
 				measure 'Dynamic Internal FD'
-					Caption: "Fund Development"
-
+					caption: Fund Development
 				measure 'Dynamic Internal Ops'
-					Caption: "Operations"
-
+					caption: Operations
 				measure 'Dynamic Internal NL'
-					Caption: "National Leadership"
-
+					caption: National Leadership
 				measure 'Dynamic Internal Other'
-					Caption: "Other"
-
+					caption: Other
 				measure 'Dynamic Internal All'
-					Caption: "Internal Restrictions"
-
+					caption: Internal Restrictions
 				measure 'Dynamic UFB after Internal Restrictions'
-					Caption: "Unrestricted Fund Balance after Internal Restrictions"
-
+					caption: Unrestricted Fund Balance after Internal Restrictions
 				measure 'Dynamic NegBal Staff'
-					Caption: "Staff"
-
+					caption: Staff
 				measure 'Dynamic NegBal SLM'
-					Caption: "SLM"
-
+					caption: SLM
 				measure 'Dynamic NegBal DS'
-					Caption: "Digital Strategies"
-
+					caption: Digital Strategies
 				measure 'Dynamic NegBal LS'
-					Caption: "LeaderImpact"
-
+					caption: LeaderImpact
 				measure 'Dynamic NegBal GCM'
-					Caption: "GCM"
-
+					caption: GCM
 				measure 'Dynamic NegBal JF'
-					Caption: "Jesus Film"
-
+					caption: Jesus Film
 				measure 'Dynamic NegBal RM'
-					Caption: "Resource Ministries"
-
+					caption: Resource Ministries
 				measure 'Dynamic NegBal LDHR'
-					Caption: "LDHR"
-
+					caption: LDHR
 				measure 'Dynamic NegBal FD'
-					Caption: "Fund Development"
-
+					caption: Fund Development
 				measure 'Dynamic NegBal Ops'
-					Caption: "Operations"
-
+					caption: Operations
 				measure 'Dynamic NegBal NL'
-					Caption: "National Leadership"
-
+					caption: National Leadership
 				measure 'Dynamic NegBal Other'
-					Caption: "Other"
-
+					caption: Other
 				measure 'Dynamic NegBal Total'
-					Caption: "Total of Negative RCs"
-
+					caption: Total of Negative RCs
 				measure 'Dynamic Exchange Rate'
-					Caption: "Exchange Rate (Local ÷ Selected)"
-
+					caption: Exchange Rate (Local ÷ Selected)
 				measure 'Dynamic Total Balance'
-					Caption: "Total Balance"
-
+					caption: Total Balance
 				measure 'Dynamic Total Cash Balance Including R&L'
-					Caption: "Total Cash Balance Including Receivables and Liabilities"
+					caption: Total Cash Balance Including Receivables and Liabilities
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "iso3.display_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ISO3",
+			          "ConceptualProperty": "Display Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Country": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity_profile.entity_name__lcm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Entity Profile",
+			          "ConceptualProperty": "Entity Name & LCM"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "entity_profile.entity_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Entity Profile",
+			          "ConceptualProperty": "Entity Name"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "measure_table.band_white": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measure Table",
+			          "ConceptualProperty": "Band White"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Band White": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measure_table.minus_designated_donor_funds": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measure Table",
+			          "ConceptualProperty": "Minus DESIGNATED DONOR FUNDS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Minus DONOR DESIGNATED FUNDS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measure_table.plus_minus_other_restrictions": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measure Table",
+			          "ConceptualProperty": "Plus/Minus OTHER RESTRICTIONS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Plus/Minus RECEIVABLES & LIABILITIES": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measure_table.internal_restrictions": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measure Table",
+			          "ConceptualProperty": "INTERNAL RESTRICTIONS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Minus INTERNAL RESTRICTIONS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_money_at_regional_bank_accounts": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Money at Regional Bank Accounts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Money at Regional Bank Accounts": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_transmittal_cash_clearing": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Transmittal Cash Clearing"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Transmittal Cash Clearing": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_total_cash_balance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Total Cash Balance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TOTAL CASH BALANCE": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_staff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor Staff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Staff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_slm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor SLM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Student Led Movements ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "SLM: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Student Led Movements": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_ds": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor DS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Digital Strategies ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Digital Strategies: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Digital Strategies": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_ls": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor LS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Leader Strategies ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Leader Strategies: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Leader Strategies": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_gcm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor GCM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Global Church Movements ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "GCM: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Global Church Movements": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_jf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor JF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Jesus Film ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jesus Film: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jesus Film": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_rm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor RM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Resource Ministries ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Resource Ministries: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Resource Ministries": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_ldhr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor LDHR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "LDHR ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "LDHR: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "LDHR": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_fd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor FD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Fund Development ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Fund Development: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Fund Development": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_ops": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor Ops"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Operations ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Operations: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Operations": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_nl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor NL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "National Leadership ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "National Leadership: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "National Leadership": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_other": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor Other"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Other ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Other: Donor/Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Other": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_donor_all": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Donor All"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TOTAL OF DONOR DESIGNATED FUNDS ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Donor Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Total Donor/Designated": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "TOTAL OF DONOR DESIGNATED FUNDS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_shortterm_receivables": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Short-Term Receivables"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Short-Term Receivables": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Plus: Short-Term Receivables": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_payables__current_liabilities": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Payables & Current Liabilities"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Payables & Current Liabilities": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Minus: Payables & Current Liabilities": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_shortterm_rl_running_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Short-Term R&L Running Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TOTAL OF RECEIVABLES & LIABILITIES": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "TOTAL OF OTHER RESTRICTIONS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_ufb": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic UFB"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Unrestricted Fund Balance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_12_month_avg_min_exp_adjusted": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic 12 Month Avg Min Exp Adjusted"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "12 Month Average Ministry Exps": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "12 Month Avg Expenses": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_staff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal Staff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Staff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_slm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal SLM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Student Led Movements ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "SLM: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Student Led Movements": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_ds": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal DS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Digital Strategies ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Digital Strategies: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Digital Strategies": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_ls": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal LS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Leader Strategies ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Leader Strategies: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Leader Strategies": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_gcm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal GCM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Global Church Movements ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "GCM: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Global Church Movements": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_jf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal JF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Jesus Film ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jesus Film: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jesus Film": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_rm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal RM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Resource Ministries ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Resource Ministries: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Resource Ministries": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_ldhr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal LDHR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "LDHR ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "LDHR: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "LDHR": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_fd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal FD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Fund Development ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Fund Development: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Fund Development": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_ops": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal Ops"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Operations ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Operations: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Operations": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_nl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal NL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "National Leadership ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "National Leadership: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "National Leadership": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_other": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal Other"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Other ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Other: Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Other": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_internal_all": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Internal All"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TOTAL OF INTERNAL RESTRICTIONS ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Internal Restrictions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Total Internal Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "TOTAL OF INTERNAL RESTRICTIONS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_ufb_after_internal_restrictions": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic UFB after Internal Restrictions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Unrestricted Fund Balance after Internal Restrictions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "UFB after Internal Restrictions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_staff": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal Staff"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Staff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_slm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal SLM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Student Led Movements ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "SLM: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Student Led Movements": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_ds": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal DS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Digital Strategies ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Digital Strategies: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Digital Strategies": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_ls": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal LS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Leader Strategies ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Leader Strategies: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Leader Strategies": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_gcm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal GCM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Global Church Movements ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "GCM: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Global Church Movements": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_jf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal JF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Jesus Film ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jesus Film: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Jesus Film": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_rm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal RM"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Resource Ministries ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Resource Ministries: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Resource Ministries": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_ldhr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal LDHR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "LDHR ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "LDHR: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "LDHR": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_fd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal FD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Fund Development ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Fund Development: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Fund Development": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_ops": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal Ops"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Operations ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Operations:                Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Operations": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_nl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal NL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "National Leadership ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "National Leadership: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "National Leadership": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_other": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal Other"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Other ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Other: Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Other": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_negbal_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TOTAL OF NEGATIVE RCs ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Total Negative Balances": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "TOTAL OF NEGATIVE RCs": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_exchange_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Exchange Rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Exchange Rate (Local ÷ Selected )": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Exchange Rate (Local ÷ Selected)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_bank__cash": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Bank & Cash"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Bank & Cash": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_total_cash_balance_including_rl": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Total Cash Balance Including R&L"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Cash Balance Including Receivables and Liabilities": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_dynamic_measures.dynamic_total_balance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Total Balance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Balance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_local_measures.financial_agility_measure_adjusted": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Local Measures",
+			          "ConceptualProperty": "Financial Agility Measure Adjusted"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Financial Agility Measure": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cpr_local_measures.financial_agility_measure_after_internal_restrictions_adjusted": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Local Measures",
+			          "ConceptualProperty": "Financial Agility Measure after Internal Restrictions Adjusted"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Financial Agility Measure after Internal Restrictions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "date_table.monthyeardate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Date Table",
+			          "ConceptualProperty": "MonthYearDate"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "rc_list.rc_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "RC List",
+			          "ConceptualProperty": "RC Code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "RC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "data_dictionary.type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Data Dictionary",
+			          "ConceptualProperty": "Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Data Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
 
