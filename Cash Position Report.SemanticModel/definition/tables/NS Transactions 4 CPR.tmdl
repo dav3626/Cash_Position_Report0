@@ -125,14 +125,6 @@ table 'NS Transactions 4 CPR'
 
 		annotation SummarizationSetBy = User
 
-	column month_year
-		dataType: string
-		lineageTag: 0eea1159-1450-48ef-af3e-e20fe338b916
-		summarizeBy: none
-		sourceColumn: month_year
-
-		annotation SummarizationSetBy = Automatic
-
 	column IsStaffAcct
 		dataType: string
 		lineageTag: 81ed3f3e-7be3-4961-b2f3-9f2943595871
@@ -148,17 +140,6 @@ table 'NS Transactions 4 CPR'
 		sourceColumn: Entity-RC WID
 
 		annotation SummarizationSetBy = Automatic
-
-	column MonthYearDate
-		dataType: dateTime
-		formatString: Long Date
-		lineageTag: 90f11599-269a-4281-ab01-6d6c39f17dff
-		summarizeBy: none
-		sourceColumn: MonthYearDate
-
-		annotation SummarizationSetBy = Automatic
-
-		annotation UnderlyingDateTimeDataType = Date
 
 	column 'AcctPerID.FisCalID'
 		dataType: double

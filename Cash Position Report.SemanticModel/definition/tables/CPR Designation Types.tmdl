@@ -30,8 +30,6 @@ table 'CPR Designation Types'
 				in
 				    #"CPR Designations1"
 
-	changedProperty = Name
-
 	annotation PBI_ResultType = Table
 
 	annotation PBI_NavigationStepName = Navigation
