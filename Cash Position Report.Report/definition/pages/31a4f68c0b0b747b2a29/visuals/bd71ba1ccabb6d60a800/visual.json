@@ -632,20 +632,6 @@
         "type": "Categorical"
       },
       {
-        "name": "a4663440bd8b65933649",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Local Measures"
-              }
-            },
-            "Property": "Financial Agility Measure Adjusted"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "9c912ae147c3192b0430",
         "field": {
           "Measure": {
@@ -655,6 +641,20 @@
               }
             },
             "Property": "Dynamic UFB"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "17955babe81cd3cb994e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Local Measures"
+              }
+            },
+            "Property": "Financial Agility Measure Adjusted"
           }
         },
         "type": "Advanced"
