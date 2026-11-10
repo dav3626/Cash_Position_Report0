@@ -46,8 +46,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic UFB",
-              "nativeQueryRef": "Unrestricted Fund Balance",
-              "displayName": "Unrestricted Fund Balance"
+              "nativeQueryRef": "Dynamic UFB"
             }
           ]
         },
@@ -153,43 +152,6 @@
           },
           "selector": {
             "metadata": "Sum(Global Data.FHI)"
-          }
-        },
-        {
-          "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#4161CA'"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic UFB"
-          }
-        },
-        {
-          "properties": {
-            "fill": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 4,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Local Measures.Financial Agility Measure Adjusted"
           }
         },
         {
@@ -408,67 +370,6 @@
                 }
               }
             }
-          }
-        },
-        {
-          "properties": {
-            "showSeries": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "enableValueDataLabel": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "labelPrecision": {
-              "expr": {
-                "Literal": {
-                  "Value": "1L"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic UFB"
-          }
-        },
-        {
-          "properties": {
-            "enableValueDataLabel": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "labelPrecision": {
-              "expr": {
-                "Literal": {
-                  "Value": "2L"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Local Measures.Financial Agility Measure Adjusted"
           }
         }
       ],
@@ -731,21 +632,7 @@
         "type": "Categorical"
       },
       {
-        "name": "58eb3e993612a2049de6",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic UFB"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "62df661030d80b5c793b",
+        "name": "a4663440bd8b65933649",
         "field": {
           "Measure": {
             "Expression": {
@@ -754,6 +641,20 @@
               }
             },
             "Property": "Financial Agility Measure Adjusted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9c912ae147c3192b0430",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic UFB"
           }
         },
         "type": "Advanced"

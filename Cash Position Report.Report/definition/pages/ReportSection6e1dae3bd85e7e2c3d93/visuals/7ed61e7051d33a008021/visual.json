@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "7ed61e7051d33a008021",
   "position": {
     "x": 5.4545454545454541,
@@ -568,6 +568,20 @@
             }
           ]
         }
+      },
+      {
+        "name": "1e969721790384ee0506",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "Display Date"
+          }
+        },
+        "type": "Categorical"
       }
     ]
   }

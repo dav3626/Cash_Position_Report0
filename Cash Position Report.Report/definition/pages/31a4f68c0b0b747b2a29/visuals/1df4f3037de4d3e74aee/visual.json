@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "1df4f3037de4d3e74aee",
   "position": {
     "x": 14.840579710144928,
@@ -161,6 +161,25 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "06a49520dce03a5bb8d1",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Language2"
+                  }
+                },
+                "Property": "Term Translated"
+              }
+            },
+            "Function": 3
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

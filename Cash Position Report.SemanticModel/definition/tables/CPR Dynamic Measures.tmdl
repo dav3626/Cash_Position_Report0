@@ -18,6 +18,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: 83ee637e-6599-42b7-a7bf-91d55087e3d9
 
+	/// [en-US]: "Transmittal Cash Clearing"
 	measure 'Dynamic Transmittal Cash Clearing' =
 			
 			VAR TCC =
@@ -34,6 +35,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: 9a65a72f-5f77-4b12-b0d6-fb4091e39fac
 
+	/// [en-US]: "Money at Regional Bank Accounts"
 	measure 'Dynamic Money at Regional Bank Accounts' =
 			
 			VAR DMatRBA =
@@ -68,6 +70,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: c15a6d05-bea7-450a-b9cc-39b7cb6d99df
 
+	/// [en-US]: "Student Led Movements"
 	measure 'Dynamic Donor SLM' =
 			
 			VAR DDSLM =
@@ -84,6 +87,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 8e119cb6-cb0d-47ca-b9c5-aac995ff6408
 
+	/// [en-US]: "Digital Strategies"
 	measure 'Dynamic Donor DS' =
 			
 			VAR DDFD =
@@ -386,6 +390,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 5c0050c4-6e55-46b0-9792-5b0da2fe7903
 
+	/// [en-US]: "Staff"
 	measure 'Dynamic Donor Staff' =
 			
 			VAR DDS =
