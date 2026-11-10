@@ -5691,20 +5691,6 @@
           }
         },
         "type": "Advanced"
-      },
-      {
-        "name": "8f9cac6df5e55327f688",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Date Table"
-              }
-            },
-            "Property": "MonthYearDate"
-          }
-        },
-        "type": "Categorical"
       }
     ],
     "filterSortOrder": "Custom"

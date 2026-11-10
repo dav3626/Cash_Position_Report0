@@ -7,7 +7,7 @@
     "z": 3000,
     "height": 400,
     "width": 965,
-    "tabOrder": 12000
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "lineStackedColumnComboChart",
@@ -153,6 +153,25 @@
           },
           "selector": {
             "metadata": "Sum(Global Data.Global Unrestricted Fund Balance Amount)"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 4,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance Including R&L"
           }
         }
       ],
@@ -646,7 +665,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "690dbc1419050bcc915a",
+        "name": "0e7a5d70a1d096a29d97",
         "field": {
           "Column": {
             "Expression": {
@@ -660,7 +679,7 @@
         "type": "Categorical"
       },
       {
-        "name": "c3c19c12c22e1b080608",
+        "name": "e718803090028a30209c",
         "field": {
           "Measure": {
             "Expression": {
@@ -674,7 +693,7 @@
         "type": "Advanced"
       },
       {
-        "name": "a5e5e44012dcc0849a2d",
+        "name": "4ddc3f3d0a06a005726a",
         "field": {
           "Measure": {
             "Expression": {
@@ -688,7 +707,7 @@
         "type": "Advanced"
       },
       {
-        "name": "3bbe0b19eb542970abcd",
+        "name": "7cfd8423bee99903b72a",
         "field": {
           "Measure": {
             "Expression": {
@@ -702,7 +721,7 @@
         "type": "Advanced"
       },
       {
-        "name": "ba2f03dde68877547204",
+        "name": "abe62c65081079a6700e",
         "field": {
           "Measure": {
             "Expression": {

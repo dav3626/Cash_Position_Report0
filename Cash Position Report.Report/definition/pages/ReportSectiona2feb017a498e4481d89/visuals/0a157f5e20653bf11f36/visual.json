@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "0a157f5e20653bf11f36",
   "position": {
     "x": 0,
@@ -81,7 +81,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'English'"
+                                "Value": "'Français'"
                               }
                             }
                           ]
@@ -226,7 +226,7 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "1184d2c11f11429a0c3a",
+  "parentGroupName": "9be829e16aa901e580ed",
   "filterConfig": {
     "filters": [
       {

@@ -568,20 +568,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "1e969721790384ee0506",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Date Table"
-              }
-            },
-            "Property": "Display Date"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

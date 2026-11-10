@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "c78464ec8a11d4be4ca8",
   "position": {
     "x": 8.6580086580086579,
@@ -106,7 +106,7 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "1184d2c11f11429a0c3a",
+  "parentGroupName": "9be829e16aa901e580ed",
   "filterConfig": {
     "filters": [
       {
@@ -157,6 +157,25 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "e31dbde32370b1946e19",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Language2-master"
+                  }
+                },
+                "Property": "Langauge"
+              }
+            },
+            "Function": 3
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

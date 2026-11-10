@@ -136,16 +136,6 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Country": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "display name": {
 			            "State": "Generated"
 			          }
@@ -188,6 +178,16 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Country": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -462,16 +462,6 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Minus DONOR DESIGNATED FUNDS": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "minus DESIGNATED DONOR FUNDS": {
 			            "State": "Generated"
 			          }
@@ -587,6 +577,16 @@ cultureInfo en-US
 			            "Type": "Noun",
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "Minus DONOR DESIGNATED FUNDS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -599,16 +599,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Plus/Minus RECEIVABLES & LIABILITIES": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "plus/minus OTHER RESTRICTIONS": {
 			            "State": "Generated"
@@ -755,6 +745,16 @@ cultureInfo en-US
 			            "Type": "Noun",
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "Plus/Minus RECEIVABLES & LIABILITIES": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -767,16 +767,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Minus INTERNAL RESTRICTIONS": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "internal restrictions": {
 			            "Type": "Noun",
@@ -888,6 +878,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.476
 			          }
+			        },
+			        {
+			          "Minus INTERNAL RESTRICTIONS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -947,22 +947,6 @@ cultureInfo en-US
 			        {
 			          "cash clearing": {
 			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "[en-US]: \"Transmittal Cash Clearing\"": {
-			            "State": "Deleted",
-			            "LastModified": "2026-11-10T15:19:17.849Z"
-			          }
-			        },
-			        {
-			          "Transmittal Cash Clearing": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -1070,6 +1054,22 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.5
 			          }
+			        },
+			        {
+			          "Transmittal Cash Clearing": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "[en-US]: \"Transmittal Cash Clearing\"": {
+			            "State": "Deleted",
+			            "LastModified": "2026-11-10T15:19:17.849Z"
+			          }
 			        }
 			      ]
 			    },
@@ -1082,16 +1082,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "TOTAL CASH BALANCE": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic total cash balance": {
 			            "State": "Generated"
@@ -1202,6 +1192,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.476
 			          }
+			        },
+			        {
+			          "TOTAL CASH BALANCE": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -1214,16 +1214,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Staff": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic donor staff": {
 			            "State": "Generated"
@@ -1334,6 +1324,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.461
 			          }
+			        },
+			        {
+			          "Staff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -1346,6 +1346,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor SLM": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "SLM": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor SLM": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Student Led Movements ⟿": {
 			            "State": "Suggested",
@@ -1375,23 +1392,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor SLM": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "SLM": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor SLM": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1404,6 +1404,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor DS": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DS": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor DS": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Digital Strategies ⟿": {
 			            "State": "Suggested",
@@ -1433,23 +1450,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor DS": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "DS": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor DS": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1462,6 +1462,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor LS": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "LS": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor LS": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Leader Strategies ⟿": {
 			            "State": "Suggested",
@@ -1491,23 +1508,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor LS": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "LS": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor LS": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1520,6 +1520,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor GCM": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "GCM": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor GCM": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Global Church Movements ⟿": {
 			            "State": "Suggested",
@@ -1549,23 +1566,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor GCM": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "GCM": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor GCM": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1578,6 +1578,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor JF": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "JF": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor JF": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Jesus Film ⟿": {
 			            "State": "Suggested",
@@ -1607,23 +1624,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor JF": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "JF": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor JF": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1636,6 +1636,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor RM": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "RM": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor RM": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Resource Ministries ⟿": {
 			            "State": "Suggested",
@@ -1665,23 +1682,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor RM": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "RM": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor RM": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1694,6 +1694,17 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor LDHR": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "donor LDHR": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "LDHR ⟿": {
 			            "State": "Suggested",
@@ -1723,17 +1734,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor LDHR": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "donor LDHR": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1746,6 +1746,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor FD": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "FD": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor FD": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Fund Development ⟿": {
 			            "State": "Suggested",
@@ -1775,23 +1792,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor FD": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "FD": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor FD": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1804,6 +1804,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor ops": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ops": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor ops": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Operations ⟿": {
 			            "State": "Suggested",
@@ -1833,23 +1850,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor ops": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "ops": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor ops": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1862,6 +1862,23 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor NL": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NL": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "donor NL": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "National Leadership ⟿": {
 			            "State": "Suggested",
@@ -1891,23 +1908,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor NL": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "NL": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "donor NL": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1920,6 +1920,17 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic donor other": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "donor other": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "Other ⟿": {
 			            "State": "Suggested",
@@ -1949,17 +1960,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic donor other": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "donor other": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -1972,46 +1972,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "TOTAL OF DONOR DESIGNATED FUNDS ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "Donor Designated Funds": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "Total Donor/Designated": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "TOTAL OF DONOR DESIGNATED FUNDS": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic donor all": {
 			            "State": "Generated"
@@ -2086,6 +2046,46 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.508
 			          }
+			        },
+			        {
+			          "TOTAL OF DONOR DESIGNATED FUNDS ⟿": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Donor Designated Funds": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Total Donor/Designated": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "TOTAL OF DONOR DESIGNATED FUNDS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -2098,26 +2098,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Short-Term Receivables": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "Plus: Short-Term Receivables": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic short-term receivables": {
 			            "State": "Generated"
@@ -2146,6 +2126,26 @@ cultureInfo en-US
 			            "State": "Generated",
 			            "Weight": 0.97
 			          }
+			        },
+			        {
+			          "Short-Term Receivables": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Plus: Short-Term Receivables": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -2158,26 +2158,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Payables & Current Liabilities": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "Minus: Payables & Current Liabilities": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic payables & current liabilities": {
 			            "State": "Generated"
@@ -2232,6 +2212,26 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.461
 			          }
+			        },
+			        {
+			          "Payables & Current Liabilities": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Minus: Payables & Current Liabilities": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -2244,6 +2244,17 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic short-term R&L running total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dynamic short term R&L running total": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
 			        {
 			          "TOTAL OF RECEIVABLES & LIABILITIES": {
 			            "State": "Suggested",
@@ -2263,17 +2274,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic short-term R&L running total": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "dynamic short term R&L running total": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
 			        }
 			      ]
 			    },
@@ -2287,16 +2287,6 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Unrestricted Fund Balance": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "dynamic UFB": {
 			            "State": "Generated"
 			          }
@@ -2305,6 +2295,16 @@ cultureInfo en-US
 			          "UFB": {
 			            "State": "Generated",
 			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "Unrestricted Fund Balance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -2318,6 +2318,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic 12 month avg min exp adjusted": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "12 Month Average Ministry Exps": {
 			            "State": "Suggested",
@@ -2337,11 +2342,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic 12 month avg min exp adjusted": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2354,16 +2354,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Staff": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic internal staff": {
 			            "State": "Generated"
@@ -2448,6 +2438,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.458
 			          }
+			        },
+			        {
+			          "Staff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -2460,6 +2460,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal SLM": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Student Led Movements ⟿": {
 			            "State": "Suggested",
@@ -2489,11 +2494,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal SLM": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2506,6 +2506,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal DS": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Digital Strategies ⟿": {
 			            "State": "Suggested",
@@ -2535,11 +2540,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal DS": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2552,6 +2552,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal LS": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Leader Strategies ⟿": {
 			            "State": "Suggested",
@@ -2581,11 +2586,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal LS": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2598,6 +2598,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal GCM": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Global Church Movements ⟿": {
 			            "State": "Suggested",
@@ -2627,11 +2632,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal GCM": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2644,6 +2644,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal JF": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Jesus Film ⟿": {
 			            "State": "Suggested",
@@ -2673,11 +2678,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal JF": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2690,6 +2690,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal RM": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Resource Ministries ⟿": {
 			            "State": "Suggested",
@@ -2719,11 +2724,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal RM": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2736,6 +2736,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal LDHR": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "LDHR ⟿": {
 			            "State": "Suggested",
@@ -2765,11 +2770,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal LDHR": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2782,6 +2782,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal FD": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Fund Development ⟿": {
 			            "State": "Suggested",
@@ -2811,11 +2816,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal FD": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2828,6 +2828,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal ops": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Operations ⟿": {
 			            "State": "Suggested",
@@ -2857,11 +2862,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal ops": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2874,6 +2874,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal NL": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "National Leadership ⟿": {
 			            "State": "Suggested",
@@ -2903,11 +2908,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal NL": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2920,6 +2920,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal other": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Other ⟿": {
 			            "State": "Suggested",
@@ -2949,11 +2954,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal other": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -2966,6 +2966,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic internal all": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "TOTAL OF INTERNAL RESTRICTIONS ⟿": {
 			            "State": "Suggested",
@@ -3005,11 +3010,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic internal all": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3022,6 +3022,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic UFB after internal restrictions": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Unrestricted Fund Balance after Internal Restrictions": {
 			            "State": "Suggested",
@@ -3041,11 +3046,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic UFB after internal restrictions": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3058,16 +3058,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Staff": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic NegBal staff": {
 			            "State": "Generated"
@@ -3152,6 +3142,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.458
 			          }
+			        },
+			        {
+			          "Staff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -3164,6 +3164,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal SLM": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Student Led Movements ⟿": {
 			            "State": "Suggested",
@@ -3193,11 +3198,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal SLM": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3210,6 +3210,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal DS": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Digital Strategies ⟿": {
 			            "State": "Suggested",
@@ -3239,11 +3244,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal DS": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3256,6 +3256,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal LS": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Leader Strategies ⟿": {
 			            "State": "Suggested",
@@ -3285,11 +3290,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal LS": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3302,6 +3302,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal GCM": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Global Church Movements ⟿": {
 			            "State": "Suggested",
@@ -3331,11 +3336,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal GCM": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3348,6 +3348,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal JF": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Jesus Film ⟿": {
 			            "State": "Suggested",
@@ -3377,11 +3382,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal JF": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3394,6 +3394,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal RM": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Resource Ministries ⟿": {
 			            "State": "Suggested",
@@ -3423,11 +3428,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal RM": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3440,6 +3440,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal LDHR": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "LDHR ⟿": {
 			            "State": "Suggested",
@@ -3469,11 +3474,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal LDHR": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3486,6 +3486,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal FD": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Fund Development ⟿": {
 			            "State": "Suggested",
@@ -3515,11 +3520,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal FD": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3532,6 +3532,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal ops": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Operations ⟿": {
 			            "State": "Suggested",
@@ -3561,11 +3566,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal ops": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3578,6 +3578,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal NL": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "National Leadership ⟿": {
 			            "State": "Suggested",
@@ -3607,11 +3612,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal NL": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3624,6 +3624,11 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal other": {
+			            "State": "Generated"
+			          }
+			        },
 			        {
 			          "Other ⟿": {
 			            "State": "Suggested",
@@ -3653,11 +3658,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal other": {
-			            "State": "Generated"
-			          }
 			        }
 			      ]
 			    },
@@ -3670,6 +3670,31 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
+			        {
+			          "dynamic NegBal total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dynamic negbal aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dynamic negbal overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
 			        {
 			          "TOTAL OF NEGATIVE RCs ⟿": {
 			            "State": "Suggested",
@@ -3699,31 +3724,6 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.9
 			          }
-			        },
-			        {
-			          "dynamic NegBal total": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "dynamic negbal aggregate": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.739
-			          }
-			        },
-			        {
-			          "dynamic negbal overall": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.739
-			          }
 			        }
 			      ]
 			    },
@@ -3736,26 +3736,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Exchange Rate (Local ÷ Selected )": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "Exchange Rate (Local ÷ Selected)": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic exchange rate": {
 			            "State": "Generated"
@@ -3872,6 +3852,26 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.492
 			          }
+			        },
+			        {
+			          "Exchange Rate (Local ÷ Selected )": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Exchange Rate (Local ÷ Selected)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -3890,16 +3890,6 @@ cultureInfo en-US
 			        {
 			          "[en-US]: \"Total Bank and Cash\"": {
 			            "LastModified": "2026-11-10T15:16:38.689Z"
-			          }
-			        },
-			        {
-			          "Total Bank & Cash": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -3983,6 +3973,16 @@ cultureInfo en-US
 			          }
 			        },
 			        {
+			          "Total Bank & Cash": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
 			          "[en-US]: \"Total Bank & Cash\"": {
 			            "State": "Deleted",
 			            "LastModified": "2026-11-10T15:16:38.689Z"
@@ -4000,16 +4000,6 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "Total Cash Balance Including Receivables and Liabilities": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "dynamic total cash balance including R&L": {
 			            "State": "Generated"
 			          }
@@ -4025,16 +4015,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Total Balance": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "dynamic total balance": {
 			            "State": "Generated"
@@ -4145,6 +4125,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.476
 			          }
+			        },
+			        {
+			          "Total Balance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4157,16 +4147,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Financial Agility Measure": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "financial agility measure adjusted": {
 			            "State": "Generated"
@@ -4251,6 +4231,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.499
 			          }
+			        },
+			        {
+			          "Financial Agility Measure": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4264,6 +4254,11 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
+			          "financial agility measure after internal restrictions adjusted": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
 			          "Financial Agility Measure after Internal Restrictions": {
 			            "State": "Suggested",
 			            "Source": {
@@ -4271,11 +4266,6 @@ cultureInfo en-US
 			              "Agent": "PowerBI.VisualColumnRename"
 			            },
 			            "Weight": 0.9
-			          }
-			        },
-			        {
-			          "financial agility measure after internal restrictions adjusted": {
-			            "State": "Generated"
 			          }
 			        }
 			      ]
@@ -4396,16 +4386,6 @@ cultureInfo en-US
 			      "State": "Generated",
 			      "Terms": [
 			        {
-			          "RC": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "RC code": {
 			            "State": "Generated"
 			          }
@@ -4429,6 +4409,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.727
 			          }
+			        },
+			        {
+			          "RC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4441,16 +4431,6 @@ cultureInfo en-US
 			      },
 			      "State": "Generated",
 			      "Terms": [
-			        {
-			          "Data Type": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
 			        {
 			          "type": {
 			            "State": "Generated"
@@ -4544,6 +4524,16 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "Data Type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]

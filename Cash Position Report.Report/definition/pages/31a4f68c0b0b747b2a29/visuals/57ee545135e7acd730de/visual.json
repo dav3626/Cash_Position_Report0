@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "13899b5004a2c0a57125",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "57ee545135e7acd730de",
   "position": {
-    "x": 8.6580086580086579,
+    "x": 10,
     "y": 0,
-    "z": 1000,
-    "height": 36.947791164658639,
-    "width": 253.968253968254,
+    "z": 12125,
+    "height": 36.666666666666671,
+    "width": 255,
     "tabOrder": 0
   },
   "visual": {
@@ -57,8 +57,18 @@
           "properties": {
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Language Card'"
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Language2-master"
+                        }
+                      },
+                      "Property": "Langauge"
+                    }
+                  },
+                  "Function": 3
                 }
               }
             },
@@ -101,7 +111,7 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "e11ae5d64593b9b58260",
+  "parentGroupName": "b33fdb7aaeee6004090b",
   "filterConfig": {
     "filters": [
       {
@@ -152,6 +162,25 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "8ddffac93841a72715a8",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Language2-master"
+                  }
+                },
+                "Property": "Langauge"
+              }
+            },
+            "Function": 3
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

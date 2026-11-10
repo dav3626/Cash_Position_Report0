@@ -4,10 +4,10 @@
   "position": {
     "x": 14.840579710144928,
     "y": 450.78260869565219,
-    "z": 16000,
+    "z": 15000,
     "height": 33.391304347826086,
     "width": 194.78260869565219,
-    "tabOrder": 16000
+    "tabOrder": 15000
   },
   "visual": {
     "visualType": "advancedSlicerVisual",
@@ -161,25 +161,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "06a49520dce03a5bb8d1",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Language2"
-                  }
-                },
-                "Property": "Term Translated"
-              }
-            },
-            "Function": 3
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

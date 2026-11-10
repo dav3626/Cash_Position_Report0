@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "cae370f8c02052301d08",
   "position": {
-    "x": 5.4545454545454541,
+    "x": 5,
     "y": 275,
     "z": 12000,
     "height": 80,
     "width": 300,
-    "tabOrder": 10000
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "slicer",
@@ -208,23 +208,5 @@
       "fieldChanges": true
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "fc4d6b6e0a4a9a193001",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Entity Profile"
-              }
-            },
-            "Property": "Entity Name"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

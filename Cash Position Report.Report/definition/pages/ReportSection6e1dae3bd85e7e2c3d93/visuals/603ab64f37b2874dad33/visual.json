@@ -257,23 +257,5 @@
       "fieldChanges": true
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "75519473865002b08de8",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "ISO3"
-              }
-            },
-            "Property": "Display Name"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

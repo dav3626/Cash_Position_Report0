@@ -145,6 +145,14 @@ table 'Title Measures'
 			```
 		lineageTag: 3d403a7e-6982-47d7-8827-d5a987fbd312
 
+	measure tFinancial_Agility_Meas =
+			
+			CALCULATE (
+			    VALUES ( Language2[Term Translated] ),
+			    Language2[Term] = "Financial Agility Measure"
+			)
+		lineageTag: 46ddd0c7-48ce-475f-bb80-74390645b6f3
+
 	partition 'Title Measures' = m
 		mode: import
 		queryGroup: 'Measure Tables'

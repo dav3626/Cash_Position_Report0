@@ -208,23 +208,5 @@
       "fieldChanges": true
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "c0010181dcb360e0ab20",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Entity Profile"
-              }
-            },
-            "Property": "Entity Name"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

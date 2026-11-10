@@ -7,7 +7,7 @@
     "z": 5000,
     "height": 320,
     "width": 965,
-    "tabOrder": 14000
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "lineClusteredColumnComboChart",
@@ -400,8 +400,13 @@
           "properties": {
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Financial Agility Measure'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Title Measures"
+                    }
+                  },
+                  "Property": "tFinancial_Agility_Meas"
                 }
               }
             },
@@ -618,7 +623,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "15eba88fd81b059bd948",
+        "name": "da0ad28d7306e12d4d77",
         "field": {
           "Column": {
             "Expression": {
@@ -632,7 +637,7 @@
         "type": "Categorical"
       },
       {
-        "name": "9c912ae147c3192b0430",
+        "name": "d761731bd93b61c00a31",
         "field": {
           "Measure": {
             "Expression": {
@@ -646,7 +651,7 @@
         "type": "Advanced"
       },
       {
-        "name": "17955babe81cd3cb994e",
+        "name": "05c016cbd2218c9a7260",
         "field": {
           "Measure": {
             "Expression": {
