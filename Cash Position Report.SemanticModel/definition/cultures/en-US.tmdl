@@ -567,13 +567,13 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "DONOR DESIGNATED FUNDS": {
+			          "DESIGNATED DONOR FUNDS": {
 			            "Type": "Noun",
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "DESIGNATED DONOR FUNDS": {
+			          "DONOR DESIGNATED FUNDS": {
 			            "Type": "Noun",
 			            "State": "Generated"
 			          }
@@ -735,13 +735,13 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "/Minus RECEIVABLES & LIABILITIES": {
+			          "/minus OTHER RESTRICTIONS": {
 			            "Type": "Noun",
 			            "State": "Generated"
 			          }
 			        },
 			        {
-			          "/minus OTHER RESTRICTIONS": {
+			          "/Minus RECEIVABLES & LIABILITIES": {
 			            "Type": "Noun",
 			            "State": "Generated"
 			          }
@@ -946,12 +946,6 @@ cultureInfo en-US
 			        },
 			        {
 			          "cash clearing": {
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "[en US]: \"Transmittal Cash Clearing\"": {
-			            "State": "Suggested",
 			            "Weight": 0.97
 			          }
 			        },
@@ -1364,16 +1358,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Student Led Movements ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "SLM: Donor/Designated Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -1419,16 +1403,6 @@ cultureInfo en-US
 			          "donor DS": {
 			            "State": "Generated",
 			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "Digital Strategies ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -2128,7 +2102,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Short-Term Receivables": {
+			          "Plus: Short-Term Receivables": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -2138,7 +2112,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Plus: Short-Term Receivables": {
+			          "Short-Term Receivables": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -2214,7 +2188,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Payables & Current Liabilities": {
+			          "Minus: Payables & Current Liabilities": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -2224,7 +2198,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Minus: Payables & Current Liabilities": {
+			          "Payables & Current Liabilities": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -2256,7 +2230,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "TOTAL OF RECEIVABLES & LIABILITIES": {
+			          "TOTAL OF OTHER RESTRICTIONS": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -2266,7 +2240,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "TOTAL OF OTHER RESTRICTIONS": {
+			          "TOTAL OF RECEIVABLES & LIABILITIES": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -3742,12 +3716,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Exchange Rate": {
-			            "State": "Generated",
-			            "Weight": 0.675
-			          }
-			        },
-			        {
 			          "rate": {
 			            "State": "Generated",
 			            "Weight": 0.97
@@ -3851,16 +3819,6 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.492
-			          }
-			        },
-			        {
-			          "Exchange Rate (Local ÷ Selected )": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -36576,6 +36534,29 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "title_measure.t_financial_agility_meas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Title Measures",
+			          "ConceptualProperty": "tFinancial_Agility_Meas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "t financial agility meas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tFinancial_Agility_Meas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
@@ -36852,6 +36833,39 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "mccs_have_RC_lists"
+			        }
+			      ]
+			    },
+			    "language_2_has_title_measure_t_financial_agility_meas": {
+			      "Binding": {
+			        "ConceptualEntity": "Language2"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "language_2": {
+			          "Target": {
+			            "Entity": "language_2"
+			          }
+			        },
+			        "title_measure.t_financial_agility_meas": {
+			          "Target": {
+			            "Entity": "title_measure.t_financial_agility_meas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "language_2"
+			            },
+			            "Object": {
+			              "Role": "title_measure.t_financial_agility_meas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "language_2_have_t_financial_agility_meas"
 			        }
 			      ]
 			    },
@@ -73754,7 +73768,7 @@ cultureInfo en-US
 			            },
 			            "Prepositions": [
 			              {
-			                "Plus": {
+			                "plus": {
 			                  "State": "Generated"
 			                }
 			              },
@@ -73770,7 +73784,7 @@ cultureInfo en-US
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "entity_profiles_are_Plus_plus_minus_OTHER_RESTRICTIONS"
+			          "ID": "entity_profiles_are_plus_plus_minus_OTHER_RESTRICTIONS"
 			        }
 			      ]
 			    },
@@ -73812,7 +73826,7 @@ cultureInfo en-US
 			            },
 			            "Prepositions": [
 			              {
-			                "Plus": {
+			                "plus": {
 			                  "State": "Generated"
 			                }
 			              },
@@ -73828,7 +73842,7 @@ cultureInfo en-US
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "currency_options_are_Plus_plus_minus_OTHER_RESTRICTIONS"
+			          "ID": "currency_options_are_plus_plus_minus_OTHER_RESTRICTIONS"
 			        }
 			      ]
 			    },
@@ -73870,7 +73884,7 @@ cultureInfo en-US
 			            },
 			            "Prepositions": [
 			              {
-			                "Minus": {
+			                "minus": {
 			                  "State": "Generated"
 			                }
 			              }
@@ -73881,7 +73895,7 @@ cultureInfo en-US
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "entity_profiles_are_Minus_minus_DESIGNATED_DONOR_FUNDS"
+			          "ID": "entity_profiles_are_minus_minus_DESIGNATED_DONOR_FUNDS"
 			        }
 			      ]
 			    },
@@ -73923,7 +73937,7 @@ cultureInfo en-US
 			            },
 			            "Prepositions": [
 			              {
-			                "Minus": {
+			                "minus": {
 			                  "State": "Generated"
 			                }
 			              }
@@ -73934,7 +73948,7 @@ cultureInfo en-US
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "currency_options_are_Minus_minus_DESIGNATED_DONOR_FUNDS"
+			          "ID": "currency_options_are_minus_minus_DESIGNATED_DONOR_FUNDS"
 			        }
 			      ]
 			    },
