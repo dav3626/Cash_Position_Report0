@@ -67,8 +67,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Exchange Rate",
-              "nativeQueryRef": "Exchange Rate (Local ÷ Selected )",
-              "displayName": "Exchange Rate (Local ÷ Selected )"
+              "nativeQueryRef": "Dynamic Exchange Rate"
             },
             {
               "field": {
@@ -95,9 +94,8 @@
                   "Property": "Dynamic Bank & Cash"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic Total Bank & Cash",
-              "nativeQueryRef": "Total Bank & Cash",
-              "displayName": "Total Bank & Cash"
+              "queryRef": "CPR Dynamic Measures.Dynamic Bank & Cash",
+              "nativeQueryRef": "Dynamic Bank & Cash"
             },
             {
               "field": {
@@ -170,9 +168,8 @@
                   "Property": "Minus DESIGNATED DONOR FUNDS"
                 }
               },
-              "queryRef": "Measure Table.LESS DESIGNATED FUNDS",
-              "nativeQueryRef": "Minus DONOR DESIGNATED FUNDS",
-              "displayName": "Minus DONOR DESIGNATED FUNDS"
+              "queryRef": "Measure Table.Minus DESIGNATED DONOR FUNDS",
+              "nativeQueryRef": "Minus DESIGNATED DONOR FUNDS"
             },
             {
               "field": {
@@ -186,8 +183,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor Staff",
-              "nativeQueryRef": "Staff",
-              "displayName": "Staff"
+              "nativeQueryRef": "Dynamic Donor Staff"
             },
             {
               "field": {
@@ -201,8 +197,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor SLM",
-              "nativeQueryRef": "Student Led Movements ⟿",
-              "displayName": "Student Led Movements ⟿"
+              "nativeQueryRef": "Dynamic Donor SLM"
             },
             {
               "field": {
@@ -216,8 +211,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor DS",
-              "nativeQueryRef": "Digital Strategies ⟿",
-              "displayName": "Digital Strategies ⟿"
+              "nativeQueryRef": "Dynamic Donor DS"
             },
             {
               "field": {
@@ -2597,50 +2591,6 @@
         },
         {
           "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#808080'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Right'"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "Measure Table.LESS DESIGNATED FUNDS"
-          }
-        },
-        {
-          "properties": {
             "backColor": {
               "solid": {
                 "color": {
@@ -2681,42 +2631,6 @@
           },
           "selector": {
             "metadata": "Measure Table.INTERNAL RESTRICTIONS"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#000000'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DCF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Total Bank & Cash"
           }
         },
         {
@@ -3051,81 +2965,6 @@
           },
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Donor LS"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#E6E6E6'"
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Donor DS"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#E6E6E6'"
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Donor SLM"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#E6E6E6'"
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Donor Staff"
           }
         },
         {
@@ -4115,32 +3954,6 @@
           },
           "selector": {
             "metadata": "Measure Table.Band Black"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Exchange Rate"
           }
         }
       ],
@@ -5232,6 +5045,20 @@
           }
         },
         "type": "Advanced"
+      },
+      {
+        "name": "db22f0ef0800857abb70",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "MonthYearDate"
+          }
+        },
+        "type": "Categorical"
       }
     ],
     "filterSortOrder": "Custom"
