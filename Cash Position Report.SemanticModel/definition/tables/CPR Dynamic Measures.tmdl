@@ -52,7 +52,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: 5f4628bb-23f1-4631-8180-72fe637ad942
 
-	/// [en-US]: "Total Cash Balance"
+	/// [en-US]: "TOTAL CASH BALANCE"
 	measure 'Dynamic Total Cash Balance' =
 			
 			VAR DTCB =

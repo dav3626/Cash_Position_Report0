@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "6d5346a236656cb1b2e7",
   "position": {
     "x": 5.4545454545454541,
@@ -133,18 +133,6 @@
                                 "Value": "'Last Month'"
                               }
                             }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "2026L"
-                              }
-                            },
-                            {
-                              "Literal": {
-                                "Value": "'June 2026'"
-                              }
-                            }
                           ]
                         ]
                       }
@@ -214,26 +202,6 @@
                                   }
                                 ]
                               }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "2026L"
-                                    }
-                                  }
-                                ]
-                              },
-                              {
-                                "1": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'June 2026'"
-                                    }
-                                  }
-                                ]
-                              }
                             ]
                           ],
                           "columns": [
@@ -271,10 +239,6 @@
                           {
                             "0": "2026",
                             "1": "Last Month"
-                          },
-                          {
-                            "0": "2026",
-                            "1": "June 2026"
                           }
                         ]
                       }

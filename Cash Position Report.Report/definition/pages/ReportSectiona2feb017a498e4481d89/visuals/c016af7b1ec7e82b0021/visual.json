@@ -5045,20 +5045,6 @@
           }
         },
         "type": "Advanced"
-      },
-      {
-        "name": "db22f0ef0800857abb70",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Date Table"
-              }
-            },
-            "Property": "MonthYearDate"
-          }
-        },
-        "type": "Categorical"
       }
     ],
     "filterSortOrder": "Custom"

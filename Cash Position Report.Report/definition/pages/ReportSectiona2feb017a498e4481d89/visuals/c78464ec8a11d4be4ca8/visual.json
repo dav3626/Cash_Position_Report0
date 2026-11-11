@@ -157,25 +157,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "e31dbde32370b1946e19",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Language2-master"
-                  }
-                },
-                "Property": "Langauge"
-              }
-            },
-            "Function": 3
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }
