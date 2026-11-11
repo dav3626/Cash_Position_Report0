@@ -52,7 +52,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: 5f4628bb-23f1-4631-8180-72fe637ad942
 
-	/// [en-US]: "TOTAL CASH BALANCE"
+	/// [en-US]: "Total Cash Balance "
 	measure 'Dynamic Total Cash Balance' =
 			
 			VAR DTCB =
@@ -104,6 +104,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 8a72c6c2-21ef-48d0-9682-2b00aada21ab
 
+	/// [en-US]: "Leader Strategies"
 	measure 'Dynamic Donor LS' =
 			
 			VAR DDLS =
@@ -120,6 +121,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 3b63105f-01ac-468f-9c83-eab61ce3c9a2
 
+	/// [en-US]: "Global Church Movements"
 	measure 'Dynamic Donor GCM' =
 			
 			VAR DDGCM =
@@ -136,6 +138,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 40bbba9f-4305-4b6d-bfe7-40ed3e958899
 
+	/// [en-US]: "Jesus Film"
 	measure 'Dynamic Donor JF' = ```
 			
 			VAR DDJF = 
@@ -153,6 +156,8 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 4ef60214-b517-4c3d-acf1-62b333cc4b6f
 
+	/// [en-US]: "Resource Ministries"
+	/// 
 	measure 'Dynamic Donor RM' =
 			
 			VAR DDRM =
@@ -169,6 +174,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 72050213-4d7f-4ad5-950b-5f72fd8d4ac1
 
+	/// [en-US]: "LDHR"
 	measure 'Dynamic Donor LDHR' =
 			
 			VAR DDLDHR =
@@ -185,6 +191,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 055c82b1-4e39-44cb-80f1-76f1c06f5669
 
+	/// [en-US]: "Fund Development"
 	measure 'Dynamic Donor FD' =
 			
 			VAR DDFD =
@@ -201,6 +208,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 60873197-feeb-4bea-a68c-16677ed1ea09
 
+	/// [en-US]: "Operations"
 	measure 'Dynamic Donor Ops' =
 			
 			VAR DDOps =
@@ -217,6 +225,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 99b16659-3d2a-435e-9ac1-019674bcabbc
 
+	/// [en-US]: "National Leadership"
 	measure 'Dynamic Donor NL' =
 			
 			VAR DDNL =
@@ -233,6 +242,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 2d39ee10-72e8-4a03-94f9-ea775fd63d80
 
+	/// [en-US]: "Other"
 	measure 'Dynamic Donor Other' =
 			
 			VAR DDO =
@@ -249,7 +259,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: f80b8d5f-d64c-42f5-9241-8e40200d0717
 
-	/// [en-US]: "Donor Designated Funds"
+	/// [en-US]: "Total of Donor Designated Funds ⟿"
 	measure 'Dynamic Donor All' =
 			
 			VAR DDDT =
@@ -267,6 +277,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: a90b310c-8427-4ac7-b91b-0c85058542ab
 
+	/// [en-US]: "Short-Term Receivables"
 	measure 'Dynamic Short-Term Receivables' =
 			
 			VAR DSTR =
@@ -300,7 +311,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 2 Receivable & Liability Measures
 		lineageTag: 372b4409-e0f5-4838-ac91-fbda94c39475
 
-	/// [en-US]: "Short-Term Receivables and Liabilities"
+	/// [en-US]: "TOTAL OF RECEIVABLES AND LIABILITIES"
 	measure 'Dynamic Short-Term R&L Running Total' =
 			
 			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
@@ -358,6 +369,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 4 UFB/Avg/FAM Measures
 		lineageTag: a3102a1c-f3e3-44ab-aa0b-38683c231daf
 
+	/// [en-US]: "Staff"
 	measure 'Dynamic Internal Staff' =
 			
 			VAR DIS =
@@ -568,7 +580,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 522609d6-5095-40c1-98a3-0955e82b50ff
 
-	/// [en-US]: "Internal Restrictions"
+	/// [en-US]: "Internal Restrictions ⟿"
 	measure 'Dynamic Internal All' =
 			
 			VAR DIA =
@@ -798,7 +810,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: a2766cf0-ebab-4c2f-91c2-7b4adc088ce7
 
-	/// [en-US]: "Total of Negative RCs"
+	/// [en-US]: "Total of Negative RCs ⟿"
 	measure 'Dynamic NegBal Total' =
 			
 			VAR DNT =

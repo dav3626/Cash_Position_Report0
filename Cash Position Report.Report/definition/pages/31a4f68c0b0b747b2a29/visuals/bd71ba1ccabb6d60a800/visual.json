@@ -619,51 +619,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "789f500e8c70b2b47828",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Date Table"
-              }
-            },
-            "Property": "MonthYearDate"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "80b9fce6bec94d2c7a80",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic UFB"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "e07e2e16c52a1cc910e7",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Local Measures"
-              }
-            },
-            "Property": "Financial Agility Measure Adjusted"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

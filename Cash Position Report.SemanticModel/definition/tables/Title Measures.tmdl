@@ -153,6 +153,11 @@ table 'Title Measures'
 			)
 		lineageTag: 46ddd0c7-48ce-475f-bb80-74390645b6f3
 
+	measure tDrilldown_Graphic =
+			"⟿"
+			// used for metadata translation denoting a drilldown is available//
+		lineageTag: 1a196c62-20e1-470d-b807-97aae4c50ec0
+
 	partition 'Title Measures' = m
 		mode: import
 		queryGroup: 'Measure Tables'
