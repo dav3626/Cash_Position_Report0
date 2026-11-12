@@ -10,6 +10,9 @@ cultureInfo ar
 					caption: مستحقات وخصوم زائدة/ناقصة
 				measure 'Displayed Currency Slicer Matrix'
 					caption: العملة بـ:
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: مقياس المرونة المالية
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: إجمالي البنك والنقد
@@ -65,7 +68,4 @@ cultureInfo ar
 					caption: إجمالي القيم المرجعية السلبية ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: سعر الصرف (المحلي ÷ المختار)
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: مقياس المرونة المالية
 

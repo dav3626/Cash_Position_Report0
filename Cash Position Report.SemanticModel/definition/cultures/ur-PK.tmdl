@@ -10,6 +10,9 @@ cultureInfo ur-PK
 					caption: پلس/مائنس وصولی اور واجبات
 				measure 'Displayed Currency Slicer Matrix'
 					caption: کرنسی میں:
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: مالی چستی کی پیمائش
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: کل بینک اور کیش
@@ -65,7 +68,4 @@ cultureInfo ur-PK
 					caption: منفی RCs کی کل ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: شرح تبادلہ (مقامی ÷ منتخب)
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: مالی چستی کی پیمائش
 
