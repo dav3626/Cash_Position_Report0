@@ -4,11 +4,14 @@
     "Script 1",
     "Script 2",
     "Measure Table",
+    "new Measure Table",
     "CPR Dynamic Measures",
     "CPR Local Measures",
     "Currency Options",
     "Script 3",
-    "Script 4"
+    "Script 4",
+    "CPR Dynamic Measures new",
+    "CPR Local Measures New"
   ],
-  "defaultTab": "Script 4"
+  "defaultTab": "CPR Local Measures New"
 }

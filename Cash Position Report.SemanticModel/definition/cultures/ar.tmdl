@@ -2,21 +2,14 @@ cultureInfo ar
 	translations
 		model Model
 			table 'Measure Table'
-				measure 'CASH BALANCE'
-					caption: الرصيد النقدي
+				measure 'Minus DESIGNATED DONOR FUNDS'
+					caption: بعد خصم الأموال المخصصة من المتبرع
 				measure 'INTERNAL RESTRICTIONS'
-					caption: القيود الداخلية
-				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
-					caption: أرصدة مركز المسؤولية السلبية
+					caption: باستثناء القيود الداخلية
 				measure 'Plus/Minus OTHER RESTRICTIONS'
-					caption: بالإضافة إلى/ناقص قيود أخرى
+					caption: مستحقات وخصوم زائدة/ناقصة
 				measure 'Displayed Currency Slicer Matrix'
 					caption: العملة بـ:
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: مقياس المرونة المالية
-				measure 'Financial Agility Measure after Internal Restrictions Adjusted'
-					caption: مقياس المرونة المالية بعد القيود الداخلية
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: إجمالي البنك والنقد
@@ -27,13 +20,13 @@ cultureInfo ar
 				measure 'Dynamic Total Cash Balance'
 					caption: إجمالي الرصيد النقدي
 				measure 'Dynamic Donor SLM'
-					caption: خدمة الـ SLM
+					caption: الحركات التي يقودها الطلاب ⇜
 				measure 'Dynamic Donor DS'
-					caption: الاستراتيجيات الرقمية
+					caption: الاستراتيجيات الرقمية ⇜
 				measure 'Dynamic Donor LS'
-					caption: LeaderImpact
+					caption: استراتيجيات القيادة ⇜
 				measure 'Dynamic Donor GCM'
-					caption: خدمة الكنيسة
+					caption: الحركات الكنسية العالمية ⇜
 				measure 'Dynamic Donor JF'
 					caption: فيلم يسوع
 				measure 'Dynamic Donor RM'
@@ -49,75 +42,30 @@ cultureInfo ar
 				measure 'Dynamic Donor Other'
 					caption: أخرى
 				measure 'Dynamic Donor All'
-					caption: الأموال المخصصة من قبل المانحين
+					caption: إجمالي الأموال المخصصة من قبل المتبرعين ⇜
+				measure 'Dynamic Short-Term Receivables'
+					caption: الذمم المدينة قصيرة الأجل
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: المستحقات والالتزامات المتداولة
 				measure 'Dynamic Short-Term R&L Running Total'
-					caption: الذمم المدينة والالتزامات قصيرة الأجل
+					caption: إجمالي المستحقات والالتزامات
 				measure 'Dynamic UFB'
 					caption: رصيد الصندوق غير المقيد
 				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
-					caption: متوسط ​​نفقات الوزارة على مدار 12 شهرًا
+					caption: متوسط نفقات الوزارة على مدار 12 شهرًا
 				measure 'Dynamic Internal Staff'
 					caption: الخدام
-				measure 'Dynamic Internal SLM'
-					caption: خدمة الـ SLM
 				measure 'Dynamic Donor Staff'
 					caption: الخدام
-				measure 'Dynamic Internal DS'
-					caption: الاستراتيجيات الرقمية
-				measure 'Dynamic Internal LS'
-					caption: LeaderImpact
-				measure 'Dynamic Internal GCM'
-					caption: خدمة الكنيسة
-				measure 'Dynamic Internal JF'
-					caption: فيلم يسوع
-				measure 'Dynamic Internal RM'
-					caption: وزارات الموارد
-				measure 'Dynamic Internal LDHR'
-					caption: LDHR
-				measure 'Dynamic Internal FD'
-					caption: تنمية الموارد
-				measure 'Dynamic Internal Ops'
-					caption: العمليات
-				measure 'Dynamic Internal NL'
-					caption: القيادة الوطنية
-				measure 'Dynamic Internal Other'
-					caption: أخرى
 				measure 'Dynamic Internal All'
-					caption: القيود الداخلية
+					caption: القيود الداخلية ⇜
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: رصيد الصندوق غير المقيد بعد القيود الداخلية
-				measure 'Dynamic NegBal Staff'
-					caption: الخدام
-				measure 'Dynamic NegBal SLM'
-					caption: خدمة الـ SLM
-				measure 'Dynamic NegBal DS'
-					caption: الاستراتيجيات الرقمية
-				measure 'Dynamic NegBal LS'
-					caption: LeaderImpact
-				measure 'Dynamic NegBal GCM'
-					caption: خدمة الكنيسة
-				measure 'Dynamic NegBal JF'
-					caption: فيلم يسوع
-				measure 'Dynamic NegBal RM'
-					caption: وزارات الموارد
-				measure 'Dynamic NegBal LDHR'
-					caption: LDHR
-				measure 'Dynamic NegBal FD'
-					caption: تنمية الموارد
-				measure 'Dynamic NegBal Ops'
-					caption: العمليات
-				measure 'Dynamic NegBal NL'
-					caption: القيادة الوطنية
-				measure 'Dynamic NegBal Other'
-					caption: أخرى
 				measure 'Dynamic NegBal Total'
-					caption: إجمالي قيم RC السلبية
+					caption: إجمالي القيم المرجعية السلبية ⇜
 				measure 'Dynamic Exchange Rate'
-					caption: سعر الصرف (محلي ÷ مختار)
-				measure 'Dynamic Total Balance'
-					caption: الرصيد الإجمالي
-				measure 'Dynamic Total Cash Balance Including R&L'
-					caption: إجمالي الرصيد النقدي شاملاً الذمم المدينة والالتزامات
+					caption: سعر الصرف (المحلي ÷ المختار)
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: مقياس المرونة المالية
 

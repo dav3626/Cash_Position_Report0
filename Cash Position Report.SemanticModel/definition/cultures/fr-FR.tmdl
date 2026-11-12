@@ -4,12 +4,14 @@ cultureInfo fr-FR
 			table 'Measure Table'
 				measure 'CASH BALANCE'
 					caption: Solde de trésorerie
+				measure 'Minus DESIGNATED DONOR FUNDS'
+					caption: Moins les fonds désignés par les donateurs
 				measure 'INTERNAL RESTRICTIONS'
-					caption: Restrictions internes
+					caption: Moins les restrictions internes
 				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
 					caption: Soldes négatifs des centres de responsabilité
 				measure 'Plus/Minus OTHER RESTRICTIONS'
-					caption: Plus/Moins autres restrictions
+					caption: Plus/Moins Créances et Dettes
 				measure 'Displayed Currency Slicer Matrix'
 					caption: Devise en :
 			table 'CPR Local Measures'
@@ -27,13 +29,13 @@ cultureInfo fr-FR
 				measure 'Dynamic Total Cash Balance'
 					caption: Solde de trésorerie total
 				measure 'Dynamic Donor SLM'
-					caption: SLM
+					caption: Mouvements menés par les étudiants ⟿
 				measure 'Dynamic Donor DS'
-					caption: Stratégies numériques
+					caption: Stratégies numériques ⟿
 				measure 'Dynamic Donor LS'
-					caption: LeaderImpact
+					caption: Stratégies des dirigeants ⟿
 				measure 'Dynamic Donor GCM'
-					caption: GCM
+					caption: Mouvements d'Églises Mondiales ⟿
 				measure 'Dynamic Donor JF'
 					caption: Film Jésus
 				measure 'Dynamic Donor RM'
@@ -49,11 +51,13 @@ cultureInfo fr-FR
 				measure 'Dynamic Donor Other'
 					caption: Autre
 				measure 'Dynamic Donor All'
-					caption: Fonds désignés par les donateurs
+					caption: Total des fonds désignés par les donateurs ⟿
+				measure 'Dynamic Short-Term Receivables'
+					caption: Créances à court terme
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: Dettes fournisseurs et passifs courants
 				measure 'Dynamic Short-Term R&L Running Total'
-					caption: Créances et dettes à court terme
+					caption: Total des créances et des dettes
 				measure 'Dynamic UFB'
 					caption: Solde des fonds non restreints
 				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
@@ -85,7 +89,7 @@ cultureInfo fr-FR
 				measure 'Dynamic Internal Other'
 					caption: Autre
 				measure 'Dynamic Internal All'
-					caption: Restrictions internes
+					caption: Restrictions internes ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: Solde des fonds non affectés après restrictions internes
 				measure 'Dynamic NegBal Staff'
@@ -113,7 +117,7 @@ cultureInfo fr-FR
 				measure 'Dynamic NegBal Other'
 					caption: Autre
 				measure 'Dynamic NegBal Total'
-					caption: Total des RC négatifs
+					caption: Total des RC négatifs ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: Taux de change (local ÷ sélectionné)
 				measure 'Dynamic Total Balance'

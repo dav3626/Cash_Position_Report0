@@ -4,12 +4,14 @@ cultureInfo es-419
 			table 'Measure Table'
 				measure 'CASH BALANCE'
 					caption: Saldo de efectivo
+				measure 'Minus DESIGNATED DONOR FUNDS'
+					caption: Menos los fondos designados por el donante
 				measure 'INTERNAL RESTRICTIONS'
-					caption: Restricciones internas
+					caption: Menos restricciones internas
 				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
 					caption: Saldos negativos del centro de responsabilidad
 				measure 'Plus/Minus OTHER RESTRICTIONS'
-					caption: Más/menos otras restricciones
+					caption: Cuentas por cobrar y pasivos (más/menos)
 				measure 'Displayed Currency Slicer Matrix'
 					caption: Moneda en:
 			table 'CPR Local Measures'
@@ -27,13 +29,13 @@ cultureInfo es-419
 				measure 'Dynamic Total Cash Balance'
 					caption: Saldo total de caja
 				measure 'Dynamic Donor SLM'
-					caption: MDE
+					caption: Movimientos liderados por estudiantes ⟿
 				measure 'Dynamic Donor DS'
-					caption: Estrategias digitales
+					caption: Estrategias digitales ⟿
 				measure 'Dynamic Donor LS'
-					caption: Leader Impact
+					caption: Estrategias de liderazgo ⟿
 				measure 'Dynamic Donor GCM'
-					caption: MGI
+					caption: Movimientos eclesiásticos globales ⟿
 				measure 'Dynamic Donor JF'
 					caption: Película de Jesús
 				measure 'Dynamic Donor RM'
@@ -49,11 +51,13 @@ cultureInfo es-419
 				measure 'Dynamic Donor Other'
 					caption: Otro
 				measure 'Dynamic Donor All'
-					caption: Fondos designados por el donante
+					caption: Total de fondos designados por el donante ⟿
+				measure 'Dynamic Short-Term Receivables'
+					caption: Cuentas por cobrar a corto plazo
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: Cuentas por pagar y Pasivos Corrientes
 				measure 'Dynamic Short-Term R&L Running Total'
-					caption: Cuentas por cobrar y pasivos a corto plazo
+					caption: Total de cuentas por cobrar y pasivos
 				measure 'Dynamic UFB'
 					caption: Saldo de fondos no restringidos
 				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
@@ -85,7 +89,7 @@ cultureInfo es-419
 				measure 'Dynamic Internal Other'
 					caption: Otro
 				measure 'Dynamic Internal All'
-					caption: Restricciones internas
+					caption: Restricciones internas ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: Saldo de Fondos no restringidos después de Restricciones Internas
 				measure 'Dynamic NegBal Staff'
@@ -113,7 +117,7 @@ cultureInfo es-419
 				measure 'Dynamic NegBal Other'
 					caption: Otro
 				measure 'Dynamic NegBal Total'
-					caption: Total de RC negativos
+					caption: Total de RC negativos ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: Tipo de cambio (local÷seleccionado)
 				measure 'Dynamic Total Balance'

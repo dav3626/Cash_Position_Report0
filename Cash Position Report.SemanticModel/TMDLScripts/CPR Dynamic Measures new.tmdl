@@ -1,0 +1,1200 @@
+createOrReplace
+
+	table 'CPR Dynamic Measures'
+		lineageTag: a5190f81-6dd2-4d1a-9cb7-d3c31c3fa6ef
+
+		/// [en-US]:"Total Bank and Cash"
+		measure 'Dynamic Bank & Cash' =
+				
+				VAR BandC =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Total Bank & Cash],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Bank & Cash],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Bank & Cash],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF ( BandC = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, BandC )
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 83ee637e-6599-42b7-a7bf-91d55087e3d9
+
+		/// [en-US]: "Transmittal Cash Clearing"
+		measure 'Dynamic Transmittal Cash Clearing' =
+				
+				VAR TCC =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Transmittal Cash Clearing],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Transmittal Cash Clearing],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Transmittal Cash Clearing],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF (TCC = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, TCC )
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 9a65a72f-5f77-4b12-b0d6-fb4091e39fac
+
+		/// [en-US]: "Money at Regional Bank Accounts"
+		measure 'Dynamic Money at Regional Bank Accounts' =
+				
+				VAR DMatRBA =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Money at Regional Bank Accounts],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Money at Regional Bank Accounts],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Money at Regional Bank Accounts],
+				    ""
+				) * (-1)
+				RETURN
+				
+				IF ( DMatRBA = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DMatRBA )
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 5f4628bb-23f1-4631-8180-72fe637ad942
+
+		/// [en-US]: "Total Cash Balance "
+		measure 'Dynamic Total Cash Balance' =
+				
+				VAR DTCB =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Total Cash Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Total Cash Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Total Cash Balance],
+				    ""
+				) * ( -1 )
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DTCB = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DTCB ))
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: c15a6d05-bea7-450a-b9cc-39b7cb6d99df
+
+		/// [en-US]: "Student Led Movements ⟿"
+		measure 'Dynamic Donor SLM' =
+				
+				VAR DDSLM =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor SLM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor SLM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor SLM],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDSLM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDSLM )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 8e119cb6-cb0d-47ca-b9c5-aac995ff6408
+
+		/// [en-US]: "Digital Strategies ⟿"
+		measure 'Dynamic Donor DS' =
+				
+				VAR DDFD =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor DS],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDFD = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDFD )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 8a72c6c2-21ef-48d0-9682-2b00aada21ab
+
+		/// [en-US]: "Leader Strategies ⟿"
+		measure 'Dynamic Donor LS' =
+				
+				VAR DDLS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor LS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor LS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor LS],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDLS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDLS )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 3b63105f-01ac-468f-9c83-eab61ce3c9a2
+
+		/// [en-US]: "Global Church Movements ⟿"
+		measure 'Dynamic Donor GCM' =
+				
+				VAR DDGCM =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor GCM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor GCM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor GCM],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDGCM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDGCM )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 40bbba9f-4305-4b6d-bfe7-40ed3e958899
+
+		/// [en-US]: "Jesus Film"
+		measure 'Dynamic Donor JF' = ```
+				
+				VAR DDJF = 
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor JF],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor JF],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor JF],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDJF = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDJF )
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 4ef60214-b517-4c3d-acf1-62b333cc4b6f
+
+		/// [en-US]: "Resource Ministries"
+		/// 
+		measure 'Dynamic Donor RM' =
+				
+				VAR DDRM =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor Resource Mins Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor Resource Min Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor Resource Mins Other],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDRM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDRM )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 72050213-4d7f-4ad5-950b-5f72fd8d4ac1
+
+		/// [en-US]: "LDHR"
+		measure 'Dynamic Donor LDHR' =
+				
+				VAR DDLDHR =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor LDHR],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor LDHR],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor LDHR],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDLDHR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDLDHR )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 055c82b1-4e39-44cb-80f1-76f1c06f5669
+
+		/// [en-US]: "Fund Development"
+		measure 'Dynamic Donor FD' =
+				
+				VAR DDFD =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor FD],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor FD],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor FD],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDFD = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDFD )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 60873197-feeb-4bea-a68c-16677ed1ea09
+
+		/// [en-US]: "Operations"
+		measure 'Dynamic Donor Ops' =
+				
+				VAR DDOps =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor Operations],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor Ops],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor Ops],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDOps = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDOps)
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 99b16659-3d2a-435e-9ac1-019674bcabbc
+
+		/// [en-US]: "National Leadership"
+		measure 'Dynamic Donor NL' =
+				
+				VAR DDNL =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor Nat Leadership],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor Nat Leadership],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor Nat Leadership],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDNL = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDNL )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 2d39ee10-72e8-4a03-94f9-ea775fd63d80
+
+		/// [en-US]: "Other"
+		measure 'Dynamic Donor Other' =
+				
+				VAR DDO =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor Other],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDO = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDO )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: f80b8d5f-d64c-42f5-9241-8e40200d0717
+
+		/// [en-US]: "Total of Donor Designated Funds ⟿"
+		measure 'Dynamic Donor All' =
+				
+				VAR DDDT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor All],
+				    ""
+				)
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDDT ))
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: a90b310c-8427-4ac7-b91b-0c85058542ab
+
+		/// [en-US]: "Short-Term Receivables"
+		measure 'Dynamic Short-Term Receivables' =
+				
+				VAR DSTR =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Short-Term C&R RunT Minus 1239],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Short-Term Receivables],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Short-term Receivables],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF ( DSTR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DSTR )
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 55a2f3cf-1dff-461a-bcfc-c958cf9e66bd
+
+		/// [en-US]:"Payables and Current Liabilities"
+		measure 'Dynamic Payables & Current Liabilities' =
+				
+				VAR DPCL =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Payables & CurLiab RunT Minus 2239],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Payables & Current Liabilities],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Payables & Current Liabilities],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF ( DPCL = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DPCL )
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: 372b4409-e0f5-4838-ac91-fbda94c39475
+
+		/// [en-US]: "TOTAL OF RECEIVABLES AND LIABILITIES"
+		measure 'Dynamic Short-Term R&L Running Total' =
+				
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    VAR DORRT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Short-Term Receivables & Liabilities RunT],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Other Restrictions Running Total] ,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Other Restrictions Running Total],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF ( DORRT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DORRT ))
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: ad52cb77-58ba-4f01-8bd2-9d3634ad7391
+
+		/// [en-US]: "Unrestricted Fund Balance"
+		measure 'Dynamic UFB' =
+				
+				VAR DUFB =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Unrestricted Fund Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Unrestricted Fund Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Unrestricted Fund Balance],
+				    ""
+				) * ( -1 )
+				RETURN
+				IF(
+				    SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DUFB = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DUFB ))
+			formatString: #,0
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: 3b1fbebe-9e1c-4cf2-bad1-91fb49849776
+
+		/// Total of the last 12 months of ministry expenses divided by 12.
+		/// [en-US]: "12 Month Average Ministry Expenses"
+		measure 'Dynamic 12 Month Avg Min Exp Adjusted' =
+				
+				VAR D12MA =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [12 Month Avg Min Exp Adjusted],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Average Expenses Monthly Adjusted],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Average Expenses Monthly Adjusted],
+				    ""
+				) * ( -1 )
+				RETURN
+				SWITCH( TRUE,
+				        SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1, BLANK(),
+				        IF ( D12MA = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, D12MA )
+				        )
+			formatString: #,0
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: a3102a1c-f3e3-44ab-aa0b-38683c231daf
+
+		/// [en-US]: "Staff"
+		measure 'Dynamic Internal Staff' =
+				
+				VAR DIS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal Staff],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal Staff],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal Staff],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIS )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: de463c54-26d3-4e56-bb5b-d50ff2527f46
+
+		measure 'Dynamic Internal SLM' =
+				
+				VAR DISLM =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal SLM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal SLM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal SLM],
+				    ""
+				)
+				RETURN
+				
+				IF ( DISLM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DISLM )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 5c0050c4-6e55-46b0-9792-5b0da2fe7903
+
+		/// [en-US]: "Staff"
+		measure 'Dynamic Donor Staff' =
+				
+				VAR DDS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor Staff],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor Staff],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor Staff],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDS )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 94829bc2-57e0-42f9-ad7b-7a0e7590bb98
+
+		measure 'Dynamic Internal DS' =
+				
+				VAR DIDS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal DS],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIDS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIDS )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: bf1b9478-002e-4b08-9a88-0378dbbbf4ac
+
+		measure 'Dynamic Internal LS' =
+				
+				VAR DILS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal LS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal LS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal LS],
+				    ""
+				)
+				RETURN
+				
+				IF ( DILS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DILS )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 81807492-d7f8-497a-a9b9-d11299938b7e
+
+		measure 'Dynamic Internal GCM' =
+				
+				VAR DIGCM =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal GCM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal GCM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal GCM],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIGCM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIGCM )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: eefaaef6-110d-413c-b782-d6288cd77a39
+
+		measure 'Dynamic Internal JF' =
+				
+				VAR DIJF =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal JF],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal JF],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal JF],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIJF = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIJF )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 603373dd-e7f3-48eb-85d1-fb4481c0fc21
+
+		measure 'Dynamic Internal RM' = ```
+				
+				VAR DIRM = 
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal Resource Mins Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal Resource Mins Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal Resource Mins Other],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIRM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIRM )
+				```
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 383e4f12-7144-400c-b1df-d27f55dd810a
+
+		measure 'Dynamic Internal LDHR' =
+				
+				VAR DILDHR =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal LDHR],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal LDHR],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal LDHR],
+				    ""
+				)
+				RETURN
+				
+				IF ( DILDHR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DILDHR )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 082a10ec-55ec-489b-a210-67f4bdd99760
+
+		measure 'Dynamic Internal FD' =
+				
+				VAR DIFD =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal FD],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal FD],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal FD],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIFD = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIFD )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: b8a98507-4ca5-4c39-9682-d3bc2f81a372
+
+		measure 'Dynamic Internal Ops' =
+				
+				VAR DIOps =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal Ops],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal Ops],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal Ops],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIOps = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIOps )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 49412dfd-9f2b-4335-ab59-1127f765e087
+
+		measure 'Dynamic Internal NL' =
+				
+				VAR DINL =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal Nat Leadership],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal Nat Leadership],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal Nat Leadership],
+				    ""
+				)
+				RETURN
+				
+				IF ( DINL = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DINL )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 9dfe0442-b4b0-4a57-9f6b-4e1cb745b455
+
+		measure 'Dynamic Internal Other' =
+				
+				VAR DIO =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal Other],
+				    ""
+				)
+				RETURN
+				
+				IF ( DIO = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIO )
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 522609d6-5095-40c1-98a3-0955e82b50ff
+
+		/// [en-US]: "Internal Restrictions ⟿"
+		measure 'Dynamic Internal All' =
+				
+				VAR DIA =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal All],
+				    ""
+				)
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DIA = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIA ))
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 44de5e9d-5656-4075-8ae8-e859f62481ff
+
+		/// [en-US]: "Unrestricted Fund Balance after Internal Restrictions"
+		measure 'Dynamic UFB after Internal Restrictions' =
+				
+				VAR DUFBaIR =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Unrestricted Fund Balance after Internal Restrictions],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Unrestricted Fund Balance after Internal Restrictions],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Unrestricted Fund Balance after Internal Restrictions],
+				    ""
+				) * ( -1 )
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DUFBaIR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DUFBaIR ))
+			formatString: #,0
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: c63aac73-0a2d-4eff-ae87-0bffa1af699f
+
+		measure 'Dynamic NegBal Staff' =
+				
+				VAR DNS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal Staff],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal Staff],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal Staff],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNS )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 7db15c0c-547e-46cc-ae87-0b45eb756c41
+
+		measure 'Dynamic NegBal SLM' =
+				
+				VAR DNSLM =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal SLM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal SLM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal SLM],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNSLM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNSLM )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 8c634172-2a2e-4343-a117-d56815054eaa
+
+		measure 'Dynamic NegBal DS' = ```
+				
+				VAR DNDS= 
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal DS],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNDS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNDS )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 67b8a04e-6b55-491c-a12b-a6601c90c044
+
+		measure 'Dynamic NegBal LS' =
+				
+				VAR DNLS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal LS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal LS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal LS],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNLS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNLS )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: d49c18a2-c425-4907-bd26-c723ee7541ca
+
+		measure 'Dynamic NegBal GCM' = ```
+				
+				VAR DNGCM = 
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal GCM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal GCM],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal GCM],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNGCM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNGCM )
+				```
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 67230941-fd4b-48a6-aea4-f900bec97af4
+
+		measure 'Dynamic NegBal JF' =
+				
+				VAR DNJF =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal JF],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal JF],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal JF],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNJF = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNJF )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: b803bbb0-f300-4e08-9eed-14d4b783e967
+
+		measure 'Dynamic NegBal RM' =
+				
+				VAR DNRM =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal Resource Mins Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal Resource Mins Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal Resource Mins Other],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNRM = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNRM )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 1e53e83b-2794-4308-8902-c2c617141fc1
+
+		measure 'Dynamic NegBal LDHR' =
+				
+				VAR DNLDHR =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal LDHR],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal LDHR],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal LDHR],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNLDHR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNLDHR )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 63a403c9-28a0-4b63-b3fd-e81ca099e545
+
+		measure 'Dynamic NegBal FD' =
+				
+				VAR DNFD =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal FD],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal FD],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal FD],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNFD = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNFD )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 7d573d0d-5562-45e2-b81e-ccd84159b603
+
+		measure 'Dynamic NegBal Ops' =
+				
+				VAR DNOps =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal Ops],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal Ops],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal Ops],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNOps = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNOps )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 0cdda974-57f9-4bad-99d3-56b2bff893a6
+
+		measure 'Dynamic NegBal NL' =
+				
+				VAR DNNL =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal Nat Leadership],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal Nat Leadership],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal Nat Leadership],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNNL = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNNL )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 0cd8354d-9a39-4f92-8b35-cb6f980f68c1
+
+		measure 'Dynamic NegBal Other' =
+				
+				VAR DNO =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal Other],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal Other],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNO = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNO )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: a2766cf0-ebab-4c2f-91c2-7b4adc088ce7
+
+		/// [en-US]: "Total of Negative RCs ⟿"
+		measure 'Dynamic NegBal Total' =
+				
+				VAR DNT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal All],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNT )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 818de837-8a00-44fe-a23a-d0a0f88c3354
+
+		/// [en-US]: "Exchange Rate (Local ÷ Selected)"
+		measure 'Dynamic Exchange Rate' = ```
+				
+				IF ( DISTINCTCOUNT ( 'Entity Profile'[Entity Alpha Code] ) <> 1, 
+				    BLANK(),
+				    SWITCH ( TRUE,
+				        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", 1,
+				        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [xRate LCperEURO],
+				        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [xRate LCperUSD],
+				        ""
+				    )
+				)
+				```
+			formatString: #,0.00
+			displayFolder: 0 Cash Measures
+			lineageTag: 921e05a9-f2cc-4cc4-91c0-2b10b390475e
+
+		measure 'Dynamic UFB ColorBG' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic UFB] >= 0, "#64FA64", "#FF0014" )
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: 75f8721b-951a-4190-86e6-f34116367f5a
+
+		measure 'Dynamic UFB ColorBG after IR' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic UFB after Internal Restrictions] >= 0, "#64FA64", "#FF0014" )
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: 9e6b3865-8cad-4379-bfff-c67a7993b441
+
+		measure 'Dynamic UFB ColorT after IR' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic UFB after Internal Restrictions] >= 0, "000000", "#FFFFFF" )
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: 9b1e2326-ef3f-4ceb-a524-18388e185c2c
+
+		measure 'Dynamic UFB ColorT' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic UFB] >= 0, "000000", "#FFFFFF" )
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: 23abd5bf-db1c-42f4-a6aa-7590d6d6f176
+
+		measure 'Dynamic FAM ColorT' =
+				
+				IF ( 'CPR Local Measures'[Financial Agility Measure Adjusted] >= 0, "000000", "#FFFFFF" )
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: 59bd703e-3c0a-4c51-84b9-025347e94eff
+
+		measure 'Dynamic FAM ColorT after IR' =
+				
+				IF ( 'CPR Local Measures'[Financial Agility Measure after Internal Restrictions Adjusted] >= 0, "000000", "#FFFFFF" )
+			displayFolder: 4 UFB/Avg/FAM Measures
+			lineageTag: 5dcf4be0-c57d-447f-acdf-6fd09bc898c0
+
+		measure 'Dynamic Total Balance' =
+				
+				VAR DTB =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Total Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Total Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Total Balance],
+				    ""
+				)
+				RETURN
+				
+				IF ( DTB = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DTB )
+			formatString: #,0
+			lineageTag: 965d3d99-142c-4d32-b4f0-20e5ddf2b989
+
+		measure 'Dynamic NegBal Staff TextColor' =
+				
+				IF ( 'CPR Local Measures'[LC NegBal Staff] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 91b04f7a-336e-4d35-9835-76f19f1185dc
+
+		measure 'Dynamic NegBal Ops TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal Ops] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: e4d891b6-e1da-4ea8-acad-1e99ec81d242
+
+		measure 'Dynamic NegBal DS TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal DS] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 55c4f487-712e-46df-9762-61f237391fb7
+
+		measure 'Dynamic NegBal GCM TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal GCM] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: e5ebd4a8-5ab7-4bcf-a964-979dae7469d6
+
+		measure 'Dynamic NegBal FD TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal FD] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 00f94db8-0ebe-4b6f-b35e-b14cb4866f99
+
+		measure 'Dynamic NegBal JF TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal JF] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 32d829a6-7ca7-44e9-98b2-13b9e7b7dfd7
+
+		measure 'Dynamic NegBal LDHR TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal LDHR] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 12020819-ee5b-482f-96a7-dce500a8ce11
+
+		measure 'Dynamic NegBal LS TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal LS] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 4d00da6b-3a57-4bf7-adc0-cb5ebe2231ba
+
+		measure 'Dynamic NegBal NL TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal NL] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 4149577e-34a5-45c2-b082-08cb3f9e4a9d
+
+		measure 'Dynamic NegBal Other TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal Other] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: e9f4dd80-09d4-4a71-8a25-d54f94218aa2
+
+		measure 'Dynamic NegBal RM TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal RM] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 97430d7c-f1fd-444c-b8fd-af94017830ad
+
+		measure 'Dynamic NegBal SLM TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal SLM] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 52e17122-3b00-4fc8-abc8-ab3e00cbfbac
+
+		measure 'Dynamic NegBal Total TextColor' =
+				
+				IF ( 'CPR Dynamic Measures'[Dynamic NegBal Total] >= 0, "000000", "#FF0A0A" )
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 529e1355-b517-44ce-94ac-50ce3e8f84ec
+
+		measure 'Dynamic Donor DS Expanded' = ```
+				
+				var vmcc = "Digital Strategies" return
+				
+				VAR vexchange =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", 1,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [xRate EUROperLC],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [xRate USDperLC],
+				    ""
+				)
+				RETURN
+				
+				var v1 =    
+				    SUMX (
+				        VALUES ( 'Entity Profile'[Entity Name] ),
+				        CALCULATE (
+				                    VAR Donor = [RC Bal Donor LC]
+				                    VAR Internal = [RC Bal Internal LC]
+				                    VAR Discretionary = [RC Bal Discretionary LC]
+				                    VAR RCBM = [RC Bal Total LC]
+				                    RETURN
+				                        IF ( RCBM > 0 && Donor > 0 && Internal > 0,
+				                            IF ( Internal + Discretionary > 0, 
+				                                Donor, 
+				                                Donor + Internal + Discretionary 
+				                                ),
+				                            IF (Internal + Discretionary < 0,
+				                                IF ( Discretionary > 0, 
+				                                    Donor + Internal, 
+				                                    Donor + Internal + Discretionary 
+				                                    ),
+				                                 Donor
+				                                )   
+				                            ),
+				            FILTER ( 'RC list', 'RC List'[Financial Account Is Staff] = "N" ),
+				            FILTER ( 'MCC', 'MCC'[MCC Parent Name] = vmcc )
+				            ) * vexchange)
+				        RETURN
+				
+				IF ( vexchange = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, v1 )+0
+				```
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 6d1cebc5-0354-4af0-80fe-3553a353930e
+
+		measure 'Dynamic Donor DS Original' =
+				
+				VAR DDFD =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor DS],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor DS],
+				    ""
+				)
+				RETURN
+				
+				IF ( DDFD = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDFD )
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 2246e2ee-71a9-4a71-b971-259376d0cdc8
+
+		measure 'Negative Short-Term R&L Running Total' =
+				
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    - [Dynamic Short-Term R&L Running Total])
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: c72d0eb4-bd06-424f-942c-35256ff4327e
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'UFB12MoAvg Axis Min' =
+				
+				VAR vMonths =
+				    FILTER (
+				        VALUES ( 'Date Table'[MonthYearDate] ),
+				        NOT ISBLANK ( 'Date Table'[MonthYearDate] )
+				    )
+				VAR MinUFB   = MINX ( vMonths, [Dynamic UFB] )
+				VAR Min12Exp = MINX ( vMonths, [Dynamic 12 Month Avg Min Exp Adjusted] )
+				VAR LowestValue = MIN ( MinUFB, Min12Exp )
+				RETURN
+				    IF ( [Currency Warning 1] <> "",
+				        BLANK (),
+				        IF ( LowestValue < 0, LowestValue * 1.1, 0 )
+				    )
+			displayFolder: 9 Other Measures
+			lineageTag: 8c392d06-cf72-492a-aa75-cdfe8d871866
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'UFB12MoAvg Axis Max' =
+				
+				VAR vMonths =
+				    FILTER (
+				        VALUES ( 'Date Table'[MonthYearDate] ),
+				        NOT ISBLANK ( 'Date Table'[MonthYearDate] )
+				    )
+				VAR MaxUFB   = MAXX ( vMonths, [Dynamic UFB] )
+				VAR Max12Exp = MAXX ( vMonths, [Dynamic 12 Month Avg Min Exp Adjusted] )
+				VAR HighestValue = MAX ( MaxUFB, Max12Exp )
+				RETURN
+				    IF ( [Currency Warning 1] <> "",
+				        BLANK (),
+				        IF ( HighestValue > 0, HighestValue * 1.1, 0 )
+				    )
+			displayFolder: 9 Other Measures
+			lineageTag: e64daaeb-4efb-4219-92da-b14114b7375c
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'FAM Axis Min' = ```
+				
+				VAR vMinFAM = 
+				    MINX ( 
+				        FILTER ( 
+				            VALUES ( 'Date Table'[MonthYearDate] ),
+				            NOT ISBLANK ( 'Date Table'[MonthYearDate] ) ),
+				        [FAM 4 MinMax] 
+				    )
+				RETURN
+				
+				IF ( [Currency Warning 1] <> "",
+				    BLANK(), 
+				    IF ( vMinFAM < 0, INT ( vMinFAM * 1.1 ), 0 )
+				)
+				```
+			formatString: 0
+			displayFolder: 9 Other Measures
+			lineageTag: 1a574cac-fb2e-41fc-a31d-2db4b0fe0a3e
+
+		measure 'FAM Axis Max' = ```
+				
+				VAR vMaxFAM = 
+				    MAXX ( 
+				        FILTER ( 
+				            VALUES ( 'Date Table'[MonthYearDate] ),
+				            NOT ISBLANK ( 'Date Table'[MonthYearDate] ) ),
+				        [FAM 4 MinMax] 
+				    )
+				RETURN
+				
+				IF ( [Currency Warning 1] <> "",
+				    BLANK(), 
+				    IF ( vMaxFAM > 0, 
+				        ROUNDUP ( vMaxFAM * 1.1, 0 ),
+				        TRUNC ( vMaxFAM * 0.9 )
+				    )
+				)
+				```
+			formatString: 0.00
+			displayFolder: 9 Other Measures
+			lineageTag: e7ecc0be-7101-4771-994a-88932c3d0065
+
+		measure 'KFB Axis Min' =
+				
+				VAR vMonths =
+				    FILTER (
+				        VALUES ( 'Date Table'[MonthYearDate] ),
+				        NOT ISBLANK ( 'Date Table'[MonthYearDate] )
+				    )
+				VAR LowestValue =
+				    MINX (
+				        vMonths,
+				        MIN ( 0, [Dynamic Donor All] )
+				            + MIN ( 0, [Dynamic Internal All] )
+				            + MIN ( 0, [Dynamic UFB after Internal Restrictions] )
+				    )
+				RETURN
+				    IF ( [Currency Warning 1] <> "",
+				        BLANK (),
+				        IF ( LowestValue < 0, LowestValue * 1.1, 0 )
+				    )
+			displayFolder: 9 Other Measures
+			lineageTag: c2787c72-2878-416f-875e-e000d23431c2
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		measure 'Dynamic Total Cash Balance Including R&L' = ```
+				
+				    'CPR Dynamic Measures'[Dynamic Total Cash Balance] + 'CPR Dynamic Measures'[Dynamic Short-Term R&L Running Total]
+				```
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 24df8d96-e781-47da-b219-96fbd8889086
+
+		measure 'KFB Axis Max' =
+				
+				VAR vMonths =
+				    FILTER (
+				        VALUES ( 'Date Table'[MonthYearDate] ),
+				        NOT ISBLANK ( 'Date Table'[MonthYearDate] )
+				    )
+				VAR HighestValue =
+				    MAXX (
+				        vMonths,
+				        MAX ( 0, [Dynamic Donor All] )
+				            + MAX ( 0, [Dynamic Internal All] )
+				            + MAX ( 0, [Dynamic UFB after Internal Restrictions] )
+				    )
+				RETURN
+				    IF ( [Currency Warning 1] <> "",
+				        BLANK (),
+				        IF ( HighestValue > 0, HighestValue * 1.1, 0 )
+				    )
+			displayFolder: 9 Other Measures
+			lineageTag: aa041f66-ef30-4ecb-93d5-f454cfc3dbdf
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		partition 'CPR Dynamic Measures' = m
+			mode: import
+			queryGroup: 'Measure Tables'
+			source =
+					let
+					    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+					    #"Removed Columns" = Table.RemoveColumns(Source,{"Column1"})
+					in
+					    #"Removed Columns"
+
+		annotation PBI_ResultType = Table
+

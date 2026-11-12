@@ -1,0 +1,110 @@
+createOrReplace
+
+	table 'Measure Table'
+		lineageTag: ce656b43-30c9-4b11-aef7-277e0c12b00d
+
+		measure 'CASH BALANCE' = [Displayed Currency Slicer Matrix]
+			lineageTag: 5f04111d-301e-485c-bfd1-a700ff67e51e
+
+		/// [en-US]: "Minus DONOR DESIGNATED FUNDS"
+		measure 'Minus DESIGNATED DONOR FUNDS' = [Displayed Currency Slicer Matrix]
+			lineageTag: cc59ecdb-d242-499a-90ea-33becb78df38
+
+		/// [en-US]: "Minus INTERNAL RESTRICTIONS"
+		measure 'INTERNAL RESTRICTIONS' = [Displayed Currency Slicer Matrix]
+			lineageTag: 01b039af-2b49-4580-a636-ff4ed74a845f
+
+		measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES' = [Displayed Currency Slicer Matrix]
+			lineageTag: 8b7c12d1-628d-4405-9b8b-ab379178ef91
+
+		/// [en-US]: "Plus/Minus RECEIVABLES and LIABILITIES"
+		measure 'Plus/Minus OTHER RESTRICTIONS' = [Displayed Currency Slicer Matrix]
+			lineageTag: 79ebf8a9-cb20-4d1c-8a68-779337b23643
+
+		measure 'Band White'
+			lineageTag: 5e7a8e00-c06a-45de-8368-a9cd9c079c80
+
+		measure 'Band Black'
+			lineageTag: ac18b94d-efd0-47d8-a24a-81337ebd66b4
+
+		/// [en-US]: "Currency in:"
+		measure 'Displayed Currency Slicer Matrix' = ```
+				
+				IF ( DISTINCTCOUNT ( 'Entity Profile'[Entity Alpha Code] ) <> 1, 
+				    BLANK(),
+				    SWITCH ( TRUE,
+				        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", "EUR",
+				        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", "USD",
+				        SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", 
+				            IF ( HASONEVALUE ( 'Entity Profile'[Base Currency Name] ),
+				                VALUES ( 'Entity Profile'[Base Currency Name] ),
+				                "Multiple Currencies"
+				            ),
+				        "No Currency Selected"
+				    ) 
+				)
+				```
+			lineageTag: af0c1049-c0a1-4cf8-9626-e74d75029436
+
+		measure 'Displayed Currency Slicer' = ```
+				
+				VAR DCS =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", "EUR",
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", "USD",
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) =  "Local", 
+				        IF ( HASONEVALUE ( 'Entity Profile'[Base Currency Name] ),
+				            VALUES ( 'Entity Profile'[Base Currency Name] ),
+				                  // "Multiple Currencies"//
+				                  'Title Measures'[tMultiple_Currencies]
+				        ),
+				    //"No Currency Selected"//
+				    'Title Measures'[tNo_Currency_Selected]
+				)
+				RETURN
+				
+				IF ( DCS = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, BLANK(), DCS )
+				```
+			lineageTag: 8ce467fb-6892-42a8-9e75-83e5e3d76728
+
+		measure Cal_ID =
+				
+				CALCULATE (
+				    MAX ( 'Entity Profile'[Fiscal Calendar ID] ),
+				    'Entity Profile'[IFM ISO 3 Code] = SELECTEDVALUE ( 'Entity Profile'[IFM ISO 3 Code] )
+				)
+			formatString: 0
+			lineageTag: 8717abee-b84d-4c6b-abd0-883b95c36fd8
+
+		measure 'Latest Period' =
+				
+				VAR vCal_ID = [FY Cal ID per Country]  // Choses the Cal_ID of the main entity for each country. //
+				RETURN
+				
+				CALCULATE (
+				    MAX ( 'Fiscal Period Table'[Account Period ID] ),
+				    'Fiscal Period Table'[Fiscal Calendar ID] = vCal_ID,
+				    'Fiscal Period Table'[Fiscal Year] = MAX ( 'NS Transactions 4 CPR'[fiscal_year] )
+				)
+			formatString: 0
+			lineageTag: 98aa57de-a9b8-48d4-b358-7c0b501d51a7
+
+		partition 'Measure Table-b2f3c861-3b85-4cde-8e4b-642ebfbac030' = m
+			mode: import
+			queryGroup: 'Measure Tables'
+			source =
+					let
+					    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+					    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+					    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+					in
+					    #"Removed Columns"
+
+		annotation PBI_QueryRelationships = {"columnCount":0,"keyColumnNames":[],"queryRelationships":[],"columnIdentities":[],"ColumnCount":0,"KeyColumnNames":[],"ColumnIdentities":[],"RelationshipInfo":[]}
+
+		annotation PBI_ResultType = Table
+
+		annotation BestPracticeAnalyzer_IgnoreRules = {"RuleIDs":["ENSURE_TABLES_HAVE_RELATIONSHIPS"]}
+
+		annotation PBI_NavigationStepName = Navigation
+
