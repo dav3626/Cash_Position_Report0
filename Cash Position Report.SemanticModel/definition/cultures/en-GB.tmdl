@@ -10,6 +10,9 @@ cultureInfo en-GB
 					caption: Plus/Minus RECEIVABLES and LIABILITIES
 				measure 'Displayed Currency Slicer Matrix'
 					caption: Currency in:
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: Financial Agility Measure
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: Total Bank and Cash
@@ -65,7 +68,4 @@ cultureInfo en-GB
 					caption: Total of Negative Responsibility Centres ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: Exchange Rate (Local ÷ Selected)
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: Financial Agility Measure
 

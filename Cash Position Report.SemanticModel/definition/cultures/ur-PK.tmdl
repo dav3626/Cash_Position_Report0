@@ -1,0 +1,71 @@
+cultureInfo ur-PK
+	translations
+		model Model
+			table 'Measure Table'
+				measure 'Minus DESIGNATED DONOR FUNDS'
+					caption: مائنس ڈونر نامزد فنڈز
+				measure 'INTERNAL RESTRICTIONS'
+					caption: مائنس داخلی پابندیاں
+				measure 'Plus/Minus OTHER RESTRICTIONS'
+					caption: پلس/مائنس وصولی اور واجبات
+				measure 'Displayed Currency Slicer Matrix'
+					caption: کرنسی میں:
+			table 'CPR Dynamic Measures'
+				measure 'Dynamic Bank & Cash'
+					caption: کل بینک اور کیش
+				measure 'Dynamic Transmittal Cash Clearing'
+					caption: ٹرانسمیٹل کیش کلیئرنگ
+				measure 'Dynamic Money at Regional Bank Accounts'
+					caption: علاقائی بینک کھاتوں میں رقم
+				measure 'Dynamic Total Cash Balance'
+					caption: کل کیش بیلنس
+				measure 'Dynamic Donor SLM'
+					caption: طالب علم کی قیادت میں تحریکیں ⇜
+				measure 'Dynamic Donor DS'
+					caption: ڈیجیٹل حکمت عملی ⇜
+				measure 'Dynamic Donor LS'
+					caption: لیڈر کی حکمت عملی ⇜
+				measure 'Dynamic Donor GCM'
+					caption: عالمی چرچ کی تحریکیں ⇜
+				measure 'Dynamic Donor JF'
+					caption: جیسس فلم
+				measure 'Dynamic Donor RM'
+					caption: وسائل کی وزارتیں۔
+				measure 'Dynamic Donor LDHR'
+					caption: ایل ڈی ایچ آر
+				measure 'Dynamic Donor FD'
+					caption: فنڈ کی ترقی
+				measure 'Dynamic Donor Ops'
+					caption: آپریشنز
+				measure 'Dynamic Donor NL'
+					caption: قومی قیادت
+				measure 'Dynamic Donor Other'
+					caption: دیگر
+				measure 'Dynamic Donor All'
+					caption: ڈونر نامزد فنڈز کا کل ⇜
+				measure 'Dynamic Short-Term Receivables'
+					caption: قلیل مدتی قابل وصول
+				measure 'Dynamic Payables & Current Liabilities'
+					caption: قابل ادائیگی اور موجودہ واجبات
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: وصولیوں اور واجبات کی کل
+				measure 'Dynamic UFB'
+					caption: غیر متعینہ فنڈ بیلنس
+				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+					caption: وزارت کے 12 ماہ کے اوسط اخراجات
+				measure 'Dynamic Internal Staff'
+					caption: جنوبی اور مشرقی افریقہ
+				measure 'Dynamic Donor Staff'
+					caption: جنوبی اور مشرقی افریقہ
+				measure 'Dynamic Internal All'
+					caption: اندرونی پابندیاں ⇜
+				measure 'Dynamic UFB after Internal Restrictions'
+					caption: اندرونی پابندیوں کے بعد غیر محدود فنڈ بیلنس
+				measure 'Dynamic NegBal Total'
+					caption: منفی RCs کی کل ⇜
+				measure 'Dynamic Exchange Rate'
+					caption: شرح تبادلہ (مقامی ÷ منتخب)
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: مالی چستی کی پیمائش
+
