@@ -10,9 +10,6 @@ cultureInfo ar
 					caption: مستحقات وخصوم زائدة/ناقصة
 				measure 'Displayed Currency Slicer Matrix'
 					caption: العملة بـ:
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: مقياس المرونة المالية
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: إجمالي البنك والنقد
@@ -23,13 +20,13 @@ cultureInfo ar
 				measure 'Dynamic Total Cash Balance'
 					caption: إجمالي الرصيد النقدي
 				measure 'Dynamic Donor SLM'
-					caption: الحركات التي يقودها الطلاب ⇜
+					caption: الحركات التي يقودها الطلاب ⟿
 				measure 'Dynamic Donor DS'
-					caption: الاستراتيجيات الرقمية ⇜
+					caption: الاستراتيجيات الرقمية ⟿
 				measure 'Dynamic Donor LS'
-					caption: استراتيجيات القيادة ⇜
+					caption: استراتيجيات القيادة ⟿
 				measure 'Dynamic Donor GCM'
-					caption: الحركات الكنسية العالمية ⇜
+					caption: الحركات الكنسية العالمية ⟿
 				measure 'Dynamic Donor JF'
 					caption: فيلم يسوع
 				measure 'Dynamic Donor RM'
@@ -45,7 +42,7 @@ cultureInfo ar
 				measure 'Dynamic Donor Other'
 					caption: أخرى
 				measure 'Dynamic Donor All'
-					caption: إجمالي الأموال المخصصة من قبل المتبرعين ⇜
+					caption: إجمالي الأموال المخصصة من قبل المتبرعين ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: الذمم المدينة قصيرة الأجل
 				measure 'Dynamic Payables & Current Liabilities'
@@ -61,11 +58,14 @@ cultureInfo ar
 				measure 'Dynamic Donor Staff'
 					caption: الخدام
 				measure 'Dynamic Internal All'
-					caption: القيود الداخلية ⇜
+					caption: القيود الداخلية ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: رصيد الصندوق غير المقيد بعد القيود الداخلية
 				measure 'Dynamic NegBal Total'
-					caption: إجمالي القيم المرجعية السلبية ⇜
+					caption: إجمالي القيم المرجعية السلبية ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: سعر الصرف (المحلي ÷ المختار)
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: مقياس المرونة المالية
 

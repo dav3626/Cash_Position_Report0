@@ -20,13 +20,13 @@ cultureInfo ur-PK
 				measure 'Dynamic Total Cash Balance'
 					caption: کل کیش بیلنس
 				measure 'Dynamic Donor SLM'
-					caption: طالب علم کی قیادت میں تحریکیں ⇜
+					caption: طالب علم کی قیادت میں تحریکیں ⟿
 				measure 'Dynamic Donor DS'
-					caption: ڈیجیٹل حکمت عملی ⇜
+					caption: ڈیجیٹل حکمت عملی ⟿
 				measure 'Dynamic Donor LS'
-					caption: لیڈر کی حکمت عملی ⇜
+					caption: لیڈر کی حکمت عملی ⟿
 				measure 'Dynamic Donor GCM'
-					caption: عالمی چرچ کی تحریکیں ⇜
+					caption: عالمی چرچ کی تحریکیں ⟿
 				measure 'Dynamic Donor JF'
 					caption: جیسس فلم
 				measure 'Dynamic Donor RM'
@@ -42,7 +42,7 @@ cultureInfo ur-PK
 				measure 'Dynamic Donor Other'
 					caption: دیگر
 				measure 'Dynamic Donor All'
-					caption: ڈونر نامزد فنڈز کا کل ⇜
+					caption: ڈونر نامزد فنڈز کا کل ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: قلیل مدتی قابل وصول
 				measure 'Dynamic Payables & Current Liabilities'
@@ -58,11 +58,11 @@ cultureInfo ur-PK
 				measure 'Dynamic Donor Staff'
 					caption: جنوبی اور مشرقی افریقہ
 				measure 'Dynamic Internal All'
-					caption: اندرونی پابندیاں ⇜
+					caption: اندرونی پابندیاں ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: اندرونی پابندیوں کے بعد غیر محدود فنڈ بیلنس
 				measure 'Dynamic NegBal Total'
-					caption: منفی RCs کی کل ⇜
+					caption: منفی RCs کی کل ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: شرح تبادلہ (مقامی ÷ منتخب)
 			table 'CPR Local Measures'
