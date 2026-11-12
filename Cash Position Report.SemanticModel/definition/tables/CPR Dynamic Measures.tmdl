@@ -70,7 +70,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 0 Cash Measures
 		lineageTag: c15a6d05-bea7-450a-b9cc-39b7cb6d99df
 
-	/// [en-US]: "Student Led Movements"
+	/// [en-US]: "Student Led Movements ⟿"
 	measure 'Dynamic Donor SLM' =
 			
 			VAR DDSLM =
@@ -87,7 +87,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 8e119cb6-cb0d-47ca-b9c5-aac995ff6408
 
-	/// [en-US]: "Digital Strategies"
+	/// [en-US]: "Digital Strategies ⟿"
 	measure 'Dynamic Donor DS' =
 			
 			VAR DDFD =
@@ -104,7 +104,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 8a72c6c2-21ef-48d0-9682-2b00aada21ab
 
-	/// [en-US]: "Leader Strategies"
+	/// [en-US]: "Leader Strategies ⟿"
 	measure 'Dynamic Donor LS' =
 			
 			VAR DDLS =
@@ -121,7 +121,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 3b63105f-01ac-468f-9c83-eab61ce3c9a2
 
-	/// [en-US]: "Global Church Movements"
+	/// [en-US]: "Global Church Movements ⟿"
 	measure 'Dynamic Donor GCM' =
 			
 			VAR DDGCM =
