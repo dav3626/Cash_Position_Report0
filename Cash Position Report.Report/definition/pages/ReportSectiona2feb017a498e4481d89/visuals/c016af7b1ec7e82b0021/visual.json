@@ -139,8 +139,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Total Cash Balance",
-              "nativeQueryRef": "TOTAL CASH BALANCE",
-              "displayName": "TOTAL CASH BALANCE"
+              "nativeQueryRef": "Dynamic Total Cash Balance"
             },
             {
               "field": {
@@ -3955,6 +3954,106 @@
           "selector": {
             "metadata": "Measure Table.Band Black"
           }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E6E6E6'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Donor Staff"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E6E6E6'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Donor SLM"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E6E6E6'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Donor DS"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E6E6E6'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Measure Table.Minus DESIGNATED DONOR FUNDS"
+          }
         }
       ],
       "rowTotal": [
@@ -5045,6 +5144,20 @@
           }
         },
         "type": "Advanced"
+      },
+      {
+        "name": "964ead58a19902088bcc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "MonthYearDate"
+          }
+        },
+        "type": "Categorical"
       }
     ],
     "filterSortOrder": "Custom"
