@@ -13,6 +13,7 @@ table 'Measure Table'
 	measure 'INTERNAL RESTRICTIONS' = [Displayed Currency Slicer Matrix]
 		lineageTag: 01b039af-2b49-4580-a636-ff4ed74a845f
 
+	/// [en-US]: "NEGATIVE RESPONSIBILITY CENTER BALANCES"
 	measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES' = [Displayed Currency Slicer Matrix]
 		lineageTag: 8b7c12d1-628d-4405-9b8b-ab379178ef91
 

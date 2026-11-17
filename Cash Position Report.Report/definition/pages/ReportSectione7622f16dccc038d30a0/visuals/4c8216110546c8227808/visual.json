@@ -368,6 +368,20 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
+                  "Property": "Dynamic Donor All ALLCAPS"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic Donor All ALLCAPS",
+              "nativeQueryRef": "Dynamic Donor All ALLCAPS"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
                       "Entity": "Measure Table"
                     }
                   },
@@ -546,8 +560,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal SLM",
-              "nativeQueryRef": "Student Led Movements ⟿1",
-              "displayName": "Student Led Movements ⟿"
+              "nativeQueryRef": "Dynamic Internal SLM"
             },
             {
               "field": {
@@ -561,8 +574,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal DS",
-              "nativeQueryRef": "Digital Strategies ⟿1",
-              "displayName": "Digital Strategies ⟿"
+              "nativeQueryRef": "Dynamic Internal DS"
             },
             {
               "field": {
@@ -576,8 +588,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal LS",
-              "nativeQueryRef": "Leader Strategies ⟿1",
-              "displayName": "Leader Strategies ⟿"
+              "nativeQueryRef": "Dynamic Internal LS"
             },
             {
               "field": {
@@ -591,8 +602,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal GCM",
-              "nativeQueryRef": "Global Church Movements ⟿1",
-              "displayName": "Global Church Movements ⟿"
+              "nativeQueryRef": "Dynamic Internal GCM"
             },
             {
               "field": {
@@ -606,8 +616,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal JF",
-              "nativeQueryRef": "Jesus Film ⟿1",
-              "displayName": "Jesus Film ⟿"
+              "nativeQueryRef": "Dynamic Internal JF"
             },
             {
               "field": {
@@ -621,8 +630,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal RM",
-              "nativeQueryRef": "Resource Ministries ⟿1",
-              "displayName": "Resource Ministries ⟿"
+              "nativeQueryRef": "Dynamic Internal RM"
             },
             {
               "field": {
@@ -636,8 +644,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal LDHR",
-              "nativeQueryRef": "LDHR ⟿1",
-              "displayName": "LDHR ⟿"
+              "nativeQueryRef": "Dynamic Internal LDHR"
             },
             {
               "field": {
@@ -651,8 +658,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal FD",
-              "nativeQueryRef": "Fund Development ⟿1",
-              "displayName": "Fund Development ⟿"
+              "nativeQueryRef": "Dynamic Internal FD"
             },
             {
               "field": {
@@ -666,8 +672,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Ops",
-              "nativeQueryRef": "Operations ⟿1",
-              "displayName": "Operations ⟿"
+              "nativeQueryRef": "Dynamic Internal Ops"
             },
             {
               "field": {
@@ -681,8 +686,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal NL",
-              "nativeQueryRef": "National Leadership ⟿1",
-              "displayName": "National Leadership ⟿"
+              "nativeQueryRef": "Dynamic Internal NL"
             },
             {
               "field": {
@@ -696,8 +700,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Other",
-              "nativeQueryRef": "Other ⟿1",
-              "displayName": "Other ⟿"
+              "nativeQueryRef": "Dynamic Internal Other"
             },
             {
               "field": {
@@ -722,12 +725,25 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
+                  "Property": "Dynamic Internal All ALLCAPS"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic Internal All ALLCAPS",
+              "nativeQueryRef": "Dynamic Internal All ALLCAPS"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
                   "Property": "Dynamic UFB after Internal Restrictions"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic UFB after Internal Restrictions",
-              "nativeQueryRef": "Unrestricted Fund Balance after Internal Restrictions",
-              "displayName": "Unrestricted Fund Balance after Internal Restrictions"
+              "nativeQueryRef": "Dynamic UFB after Internal Restrictions"
             },
             {
               "field": {
@@ -4513,6 +4529,80 @@
           },
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance_allCaps"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#808080'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Donor All ALLCAPS"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#808080'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Internal All ALLCAPS"
           }
         }
       ],

@@ -138,7 +138,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 40bbba9f-4305-4b6d-bfe7-40ed3e958899
 
-	/// [en-US]: "Jesus Film"
+	/// [en-US]: "Jesus Film ⟿"
 	measure 'Dynamic Donor JF' = ```
 			
 			VAR DDJF = 
@@ -156,7 +156,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 4ef60214-b517-4c3d-acf1-62b333cc4b6f
 
-	/// [en-US]: "Resource Ministries"
+	/// [en-US]: "Resource Ministries  ⟿"
 	/// 
 	measure 'Dynamic Donor RM' =
 			
@@ -174,7 +174,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 72050213-4d7f-4ad5-950b-5f72fd8d4ac1
 
-	/// [en-US]: "LDHR"
+	/// [en-US]: "LDHR ⟿"
 	measure 'Dynamic Donor LDHR' =
 			
 			VAR DDLDHR =
@@ -191,7 +191,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 055c82b1-4e39-44cb-80f1-76f1c06f5669
 
-	/// [en-US]: "Fund Development"
+	/// [en-US]: "Fund Development  ⟿"
 	measure 'Dynamic Donor FD' =
 			
 			VAR DDFD =
@@ -208,7 +208,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 60873197-feeb-4bea-a68c-16677ed1ea09
 
-	/// [en-US]: "Operations"
+	/// [en-US]: "Operations  ⟿"
 	measure 'Dynamic Donor Ops' =
 			
 			VAR DDOps =
@@ -225,7 +225,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 99b16659-3d2a-435e-9ac1-019674bcabbc
 
-	/// [en-US]: "National Leadership"
+	/// [en-US]: "National Leadership  ⟿"
 	measure 'Dynamic Donor NL' =
 			
 			VAR DDNL =
@@ -242,7 +242,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 2d39ee10-72e8-4a03-94f9-ea775fd63d80
 
-	/// [en-US]: "Other"
+	/// [en-US]: "Other  ⟿"
 	measure 'Dynamic Donor Other' =
 			
 			VAR DDO =
@@ -259,7 +259,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: f80b8d5f-d64c-42f5-9241-8e40200d0717
 
-	/// [en-US]: "Total of Donor Designated Funds ⟿"
+	/// [en-US]: "Donor Designated Funds ⟿"
 	measure 'Dynamic Donor All' =
 			
 			VAR DDDT =
@@ -386,6 +386,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: de463c54-26d3-4e56-bb5b-d50ff2527f46
 
+	/// [en-US] "Student Led Movements ⟿"
 	measure 'Dynamic Internal SLM' =
 			
 			VAR DISLM =
@@ -419,6 +420,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 94829bc2-57e0-42f9-ad7b-7a0e7590bb98
 
+	/// [en-US] "Digital Strategies ⟿"
 	measure 'Dynamic Internal DS' =
 			
 			VAR DIDS =
@@ -435,6 +437,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: bf1b9478-002e-4b08-9a88-0378dbbbf4ac
 
+	/// [en-US] "Leader Strategies ⟿"
 	measure 'Dynamic Internal LS' =
 			
 			VAR DILS =
@@ -451,6 +454,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 81807492-d7f8-497a-a9b9-d11299938b7e
 
+	/// [en-US] "Global Church Movements ⟿"
 	measure 'Dynamic Internal GCM' =
 			
 			VAR DIGCM =
@@ -467,6 +471,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: eefaaef6-110d-413c-b782-d6288cd77a39
 
+	/// [en-US] "Jesus Film ⟿"
 	measure 'Dynamic Internal JF' =
 			
 			VAR DIJF =
@@ -483,6 +488,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 603373dd-e7f3-48eb-85d1-fb4481c0fc21
 
+	/// [en-US] "Resource Ministries ⟿"
 	measure 'Dynamic Internal RM' = ```
 			
 			VAR DIRM = 
@@ -500,6 +506,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 383e4f12-7144-400c-b1df-d27f55dd810a
 
+	/// [en-US] "LDHR ⟿"
 	measure 'Dynamic Internal LDHR' =
 			
 			VAR DILDHR =
@@ -516,6 +523,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 082a10ec-55ec-489b-a210-67f4bdd99760
 
+	/// [en-US] "Fund Development ⟿"
 	measure 'Dynamic Internal FD' =
 			
 			VAR DIFD =
@@ -532,6 +540,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: b8a98507-4ca5-4c39-9682-d3bc2f81a372
 
+	/// [en-US] "Operations ⟿"
 	measure 'Dynamic Internal Ops' =
 			
 			VAR DIOps =
@@ -548,6 +557,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 49412dfd-9f2b-4335-ab59-1127f765e087
 
+	/// [en-US] "National Leadership ⟿"
 	measure 'Dynamic Internal NL' =
 			
 			VAR DINL =
@@ -564,6 +574,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 9dfe0442-b4b0-4a57-9f6b-4e1cb745b455
 
+	/// [en-US] "Other ⟿"
 	measure 'Dynamic Internal Other' =
 			
 			VAR DIO =
@@ -1203,6 +1214,47 @@ table 'CPR Dynamic Measures'
 		formatString: #,0
 		displayFolder: 0 Cash Measures
 		lineageTag: 4f1474c9-b516-4435-bfbe-d20dfa26bac1
+
+	/// [en-US]: "TOTAL OF DONOR DESIGNATED FUNDS ⟿"
+	measure 'Dynamic Donor All ALLCAPS' =
+			
+			// copy of Dynamic Donor All
+			// used for translating CPR report
+			
+			VAR DDDT =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor All],
+			    ""
+			)
+			RETURN
+			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    BLANK(),
+			    IF ( DDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDDT ))
+		formatString: #,0
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: 7d267a05-c625-4626-a595-9be8754dd745
+
+	/// [en-US]: "TOTAL OF INTERNAL RESTRICTIONS ⟿"
+	measure 'Dynamic Internal All ALLCAPS' =
+			
+			// duplicate of Dynamic Internal All
+			// used for translating titles in CPR
+			VAR DIA =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal All],
+			    ""
+			)
+			RETURN
+			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    BLANK(),
+			    IF ( DIA = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIA ))
+		formatString: #,0
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: 8ebf92ee-9b7b-4919-87fc-d9120562604a
 
 	partition 'CPR Dynamic Measures' = m
 		mode: import
