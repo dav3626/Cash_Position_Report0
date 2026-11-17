@@ -1184,6 +1184,26 @@ table 'CPR Dynamic Measures'
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	/// [en-US]: "TOTAL CASH BALANCE"
+	measure 'Dynamic Total Cash Balance_allCaps' =
+			
+			// duplicate of Dynamic Total Cash Balance but for translation
+			// want it in ALL CAPS
+			VAR DTCB =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Total Cash Balance],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Total Cash Balance],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Total Cash Balance],
+			    ""
+			) * ( -1 )
+			RETURN
+			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    BLANK(),
+			    IF ( DTCB = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DTCB ))
+		formatString: #,0
+		displayFolder: 0 Cash Measures
+		lineageTag: 4f1474c9-b516-4435-bfbe-d20dfa26bac1
+
 	partition 'CPR Dynamic Measures' = m
 		mode: import
 		queryGroup: 'Measure Tables'

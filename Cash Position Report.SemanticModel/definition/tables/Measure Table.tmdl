@@ -1,6 +1,7 @@
 table 'Measure Table'
 	lineageTag: ce656b43-30c9-4b11-aef7-277e0c12b00d
 
+	/// [en-US]: "CASH BALANCE"
 	measure 'CASH BALANCE' = [Displayed Currency Slicer Matrix]
 		lineageTag: 5f04111d-301e-485c-bfd1-a700ff67e51e
 
