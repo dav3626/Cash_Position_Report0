@@ -25061,16 +25061,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Leader Strategies ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Leader Strategies: Donor/Designated Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -25116,16 +25106,6 @@ cultureInfo en-US
 			          "donor GCM": {
 			            "State": "Generated",
 			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "Global Church Movements ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -25177,16 +25157,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Jesus Film ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Jesus Film: Donor/Designated Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -25235,16 +25205,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Resource Ministries ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Resource Ministries: Donor/Designated Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -25284,16 +25244,6 @@ cultureInfo en-US
 			          "donor LDHR": {
 			            "State": "Generated",
 			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "LDHR ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -25345,16 +25295,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Fund Development ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Fund Development: Donor/Designated Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -25400,16 +25340,6 @@ cultureInfo en-US
 			          "donor ops": {
 			            "State": "Generated",
 			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "Operations ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -25461,16 +25391,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "National Leadership ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "National Leadership: Donor/Designated Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -25510,16 +25430,6 @@ cultureInfo en-US
 			          "donor other": {
 			            "State": "Generated",
 			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "Other ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -25709,16 +25619,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Plus: Short-Term Receivables": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Short-Term Receivables": {
 			            "State": "Suggested",
 			            "Source": {
@@ -25905,7 +25805,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "12 Month Average Ministry Exps": {
+			          "12 Month Avg Expenses": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -25915,7 +25815,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "12 Month Avg Expenses": {
+			          "12 Month Average Ministry Exps": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -26044,16 +25944,6 @@ cultureInfo en-US
 			        {
 			          "dynamic internal SLM": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Student Led Movements ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26225,16 +26115,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Digital Strategies ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Digital Strategies: Internal Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26268,16 +26148,6 @@ cultureInfo en-US
 			        {
 			          "dynamic internal LS": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Leader Strategies ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26317,16 +26187,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Global Church Movements ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "GCM: Internal Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26360,16 +26220,6 @@ cultureInfo en-US
 			        {
 			          "dynamic internal JF": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Jesus Film ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26409,16 +26259,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Resource Ministries ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Resource Ministries: Internal Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26452,16 +26292,6 @@ cultureInfo en-US
 			        {
 			          "dynamic internal LDHR": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "LDHR ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26501,16 +26331,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Fund Development ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Fund Development: Internal Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26544,16 +26364,6 @@ cultureInfo en-US
 			        {
 			          "dynamic internal ops": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Operations ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26593,16 +26403,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "National Leadership ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "National Leadership: Internal Funds": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26636,16 +26436,6 @@ cultureInfo en-US
 			        {
 			          "dynamic internal other": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Other ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -36758,314 +36548,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "GL_accounts_NS.GLentity_WID": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "GL Accounts NS",
-			          "ConceptualProperty": "GL-Entity WID"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "GL-entity WID": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "GL entity WID": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "WID": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS.entity_WID": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "GL Accounts NS",
-			          "ConceptualProperty": "Entity WID"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "entity WID": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "WID": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS.parent_WID": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "GL Accounts NS",
-			          "ConceptualProperty": "Parent WID"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "parent WID": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "WID": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS.parent_acct_name": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "GL Accounts NS",
-			          "ConceptualProperty": "Parent Acct Name"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "parent acct name": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "acct": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "parent acct": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "acct name": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "parent acct nickname": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.739
-			          }
-			        },
-			        {
-			          "parent acct title": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.739
-			          }
-			        },
-			        {
-			          "parent acct label": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.739
-			          }
-			        },
-			        {
-			          "parent acct tag": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.739
-			          }
-			        },
-			        {
-			          "acct nickname": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "acct title": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "acct label": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "acct tag": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS.hierarchy_level": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "GL Accounts NS",
-			          "ConceptualProperty": "Hierarchy Level"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "hierarchy level": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "level": {
-			            "State": "Generated",
-			            "Weight": 0.97
-			          }
-			        },
-			        {
-			          "hierarchy quantity": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.75
-			          }
-			        },
-			        {
-			          "hierarchy threshold": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.75
-			          }
-			        },
-			        {
-			          "threshold": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.736
-			          }
-			        },
-			        {
-			          "hierarchy amount": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "hierarchy grade": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "hierarchy point": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "hierarchy rank": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "hierarchy tier": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.727
-			          }
-			        },
-			        {
-			          "grade": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.714
-			          }
-			        },
-			        {
-			          "point": {
-			            "Type": "Noun",
-			            "State": "Suggested",
-			            "Source": {
-			              "Agent": "Thesaurus"
-			            },
-			            "Weight": 0.714
-			          }
-			        }
-			      ]
-			    },
 			    "CPR_dynamic_measure.dynamic_total_cash_Balance_allCaps": {
 			      "Definition": {
 			        "Binding": {
@@ -37133,9 +36615,289 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic NegBal Total ALLCAPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dynamic NegBal total ALLCAPS": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dynamic negbal aggregate allcap": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "dynamic negbal overall allcap": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Short-Term Receivables OTHERTITLE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dynamic short-term receivables OTHERTITLE": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dynamic short term receivables OTHERTITLE": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Payables & Current Liabilities OTHERTITLE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dynamic payables & current liabilities OTHERTITLE": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "CPR Dynamic Measures",
+			          "ConceptualProperty": "Dynamic Short-Term R&L Running Total NEWTITLE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dynamic short-term R&L running total NEWTITLE": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dynamic short term R&L running total NEWTITLE": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "language_2_has_Language2master": {
+			      "Binding": {
+			        "ConceptualEntity": "Language2"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "language_2": {
+			          "Target": {
+			            "Entity": "language_2"
+			          }
+			        },
+			        "Language2master": {
+			          "Target": {
+			            "Entity": "Language2master"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "language_2"
+			            },
+			            "Object": {
+			              "Role": "Language2master"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "language_2_have_Language2masters"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "Language2master"
+			            },
+			            "Object": {
+			              "Role": "language_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Language2masters_have_language_2"
+			        }
+			      ]
+			    },
+			    "RC_balance_has_fiscal_period_table": {
+			      "Binding": {
+			        "ConceptualEntity": "RC Balances"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "RC_balance": {
+			          "Target": {
+			            "Entity": "RC_balance"
+			          }
+			        },
+			        "fiscal_period_table": {
+			          "Target": {
+			            "Entity": "fiscal_period_table"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "RC_balance"
+			            },
+			            "Object": {
+			              "Role": "fiscal_period_table"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "RC_balances_have_fiscal_period_tables"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fiscal_period_table"
+			            },
+			            "Object": {
+			              "Role": "RC_balance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fiscal_period_tables_have_RC_balances"
+			        }
+			      ]
+			    },
+			    "RC_balance_has_entity_profile": {
+			      "Binding": {
+			        "ConceptualEntity": "RC Balances"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "RC_balance": {
+			          "Target": {
+			            "Entity": "RC_balance"
+			          }
+			        },
+			        "entity_profile": {
+			          "Target": {
+			            "Entity": "entity_profile"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "RC_balance"
+			            },
+			            "Object": {
+			              "Role": "entity_profile"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "RC_balances_have_entity_profiles"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity_profile"
+			            },
+			            "Object": {
+			              "Role": "RC_balance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "entity_profiles_have_RC_balances"
+			        }
+			      ]
+			    },
+			    "RC_balance_has_RC_list": {
+			      "Binding": {
+			        "ConceptualEntity": "RC Balances"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "RC_balance": {
+			          "Target": {
+			            "Entity": "RC_balance"
+			          }
+			        },
+			        "RC_list": {
+			          "Target": {
+			            "Entity": "RC_list"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "RC_balance"
+			            },
+			            "Object": {
+			              "Role": "RC_list"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "RC_balances_have_RC_lists"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "RC_list"
+			            },
+			            "Object": {
+			              "Role": "RC_balance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "RC_lists_have_RC_balances"
+			        }
+			      ]
+			    },
 			    "fiscal_period_table_has_date_table": {
 			      "Binding": {
 			        "ConceptualEntity": "Fiscal Period Table"
@@ -37225,6 +36987,534 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "mccs_have_RC_lists"
+			        }
+			      ]
+			    },
+			    "NS_transactions_4_CPR_has_CPR_dynamic_measure_dynamic_shortterm_RL_running_total_NEWTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "NS Transactions 4 CPR"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "NS_transactions_4_CPR": {
+			          "Target": {
+			            "Entity": "NS_transactions_4_CPR"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "NS_transactions_4_CPR"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "NS_transactions_4_CPR_have_dynamic_shortterm_RL_running_total_NEWTITLE"
+			        }
+			      ]
+			    },
+			    "exchange_rate_table_has_CPR_dynamic_measure_dynamic_shortterm_RL_running_total_NEWTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Exchange Rate Table"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exchange_rate_table": {
+			          "Target": {
+			            "Entity": "exchange_rate_table"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exchange_rate_table"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exchange_rate_tables_have_dynamic_shortterm_RL_running_total_NEWTITLE"
+			        }
+			      ]
+			    },
+			    "entity_profile_has_CPR_dynamic_measure_dynamic_shortterm_RL_running_total_NEWTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Entity Profile"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity_profile": {
+			          "Target": {
+			            "Entity": "entity_profile"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity_profile"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "entity_profiles_have_dynamic_shortterm_RL_running_total_NEWTITLE"
+			        }
+			      ]
+			    },
+			    "currency_option_has_CPR_dynamic_measure_dynamic_shortterm_RL_running_total_NEWTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Currency Options"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "currency_option": {
+			          "Target": {
+			            "Entity": "currency_option"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "currency_option"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_RL_running_total_NEWTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "currency_options_have_dynamic_shortterm_RL_running_total_NEWTITLE"
+			        }
+			      ]
+			    },
+			    "NS_transactions_4_CPR_has_CPR_dynamic_measure_dynamic_payables__current_liabilities_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "NS Transactions 4 CPR"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "NS_transactions_4_CPR": {
+			          "Target": {
+			            "Entity": "NS_transactions_4_CPR"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "NS_transactions_4_CPR"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "NS_transactions_4_CPR_have_dynamic_payables__current_liabilities_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "exchange_rate_table_has_CPR_dynamic_measure_dynamic_payables__current_liabilities_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Exchange Rate Table"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exchange_rate_table": {
+			          "Target": {
+			            "Entity": "exchange_rate_table"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exchange_rate_table"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exchange_rate_tables_have_dynamic_payables__current_liabilities_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "entity_profile_has_CPR_dynamic_measure_dynamic_payables__current_liabilities_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Entity Profile"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity_profile": {
+			          "Target": {
+			            "Entity": "entity_profile"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity_profile"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "entity_profiles_have_dynamic_payables__current_liabilities_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "currency_option_has_CPR_dynamic_measure_dynamic_payables__current_liabilities_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Currency Options"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "currency_option": {
+			          "Target": {
+			            "Entity": "currency_option"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "currency_option"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_payables__current_liabilities_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "currency_options_have_dynamic_payables__current_liabilities_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "NS_transactions_4_CPR_has_CPR_dynamic_measure_dynamic_shortterm_receivables_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "NS Transactions 4 CPR"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "NS_transactions_4_CPR": {
+			          "Target": {
+			            "Entity": "NS_transactions_4_CPR"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "NS_transactions_4_CPR"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "NS_transactions_4_CPR_have_dynamic_shortterm_receivables_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "exchange_rate_table_has_CPR_dynamic_measure_dynamic_shortterm_receivables_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Exchange Rate Table"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exchange_rate_table": {
+			          "Target": {
+			            "Entity": "exchange_rate_table"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exchange_rate_table"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exchange_rate_tables_have_dynamic_shortterm_receivables_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "entity_profile_has_CPR_dynamic_measure_dynamic_shortterm_receivables_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Entity Profile"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity_profile": {
+			          "Target": {
+			            "Entity": "entity_profile"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity_profile"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "entity_profiles_have_dynamic_shortterm_receivables_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "currency_option_has_CPR_dynamic_measure_dynamic_shortterm_receivables_OTHERTITLE": {
+			      "Binding": {
+			        "ConceptualEntity": "Currency Options"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "currency_option": {
+			          "Target": {
+			            "Entity": "currency_option"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "currency_option"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_shortterm_receivables_OTHERTITLE"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "currency_options_have_dynamic_shortterm_receivables_OTHERTITLE"
+			        }
+			      ]
+			    },
+			    "RC_balance_has_CPR_dynamic_measure_dynamic_NegBal_total_ALLCAPS": {
+			      "Binding": {
+			        "ConceptualEntity": "RC Balances"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "RC_balance": {
+			          "Target": {
+			            "Entity": "RC_balance"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "RC_balance"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "RC_balances_have_dynamic_NegBal_total_ALLCAPS"
+			        }
+			      ]
+			    },
+			    "exchange_rate_table_has_CPR_dynamic_measure_dynamic_NegBal_total_ALLCAPS": {
+			      "Binding": {
+			        "ConceptualEntity": "Exchange Rate Table"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exchange_rate_table": {
+			          "Target": {
+			            "Entity": "exchange_rate_table"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exchange_rate_table"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exchange_rate_tables_have_dynamic_NegBal_total_ALLCAPS"
+			        }
+			      ]
+			    },
+			    "entity_profile_has_CPR_dynamic_measure_dynamic_NegBal_total_ALLCAPS": {
+			      "Binding": {
+			        "ConceptualEntity": "Entity Profile"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity_profile": {
+			          "Target": {
+			            "Entity": "entity_profile"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity_profile"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "entity_profiles_have_dynamic_NegBal_total_ALLCAPS"
+			        }
+			      ]
+			    },
+			    "currency_option_has_CPR_dynamic_measure_dynamic_NegBal_total_ALLCAPS": {
+			      "Binding": {
+			        "ConceptualEntity": "Currency Options"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "currency_option": {
+			          "Target": {
+			            "Entity": "currency_option"
+			          }
+			        },
+			        "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS": {
+			          "Target": {
+			            "Entity": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "currency_option"
+			            },
+			            "Object": {
+			              "Role": "CPR_dynamic_measure.dynamic_NegBal_total_ALLCAPS"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "currency_options_have_dynamic_NegBal_total_ALLCAPS"
 			        }
 			      ]
 			    },
@@ -75835,190 +76125,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "some_RC_lists_are_staff_terminated_RC_lists"
-			        }
-			      ]
-			    },
-			    "RC_balance_has_RC_list": {
-			      "Binding": {
-			        "ConceptualEntity": "RC Balances"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "RC_balance": {
-			          "Target": {
-			            "Entity": "RC_balance"
-			          }
-			        },
-			        "RC_list": {
-			          "Target": {
-			            "Entity": "RC_list"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "RC_balance"
-			            },
-			            "Object": {
-			              "Role": "RC_list"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "RC_balances_have_RC_lists"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "RC_list"
-			            },
-			            "Object": {
-			              "Role": "RC_balance"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "RC_lists_have_RC_balances"
-			        }
-			      ]
-			    },
-			    "RC_balance_has_entity_profile": {
-			      "Binding": {
-			        "ConceptualEntity": "RC Balances"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "RC_balance": {
-			          "Target": {
-			            "Entity": "RC_balance"
-			          }
-			        },
-			        "entity_profile": {
-			          "Target": {
-			            "Entity": "entity_profile"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "RC_balance"
-			            },
-			            "Object": {
-			              "Role": "entity_profile"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "RC_balances_have_entity_profiles"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "entity_profile"
-			            },
-			            "Object": {
-			              "Role": "RC_balance"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "entity_profiles_have_RC_balances"
-			        }
-			      ]
-			    },
-			    "RC_balance_has_fiscal_period_table": {
-			      "Binding": {
-			        "ConceptualEntity": "RC Balances"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "RC_balance": {
-			          "Target": {
-			            "Entity": "RC_balance"
-			          }
-			        },
-			        "fiscal_period_table": {
-			          "Target": {
-			            "Entity": "fiscal_period_table"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "RC_balance"
-			            },
-			            "Object": {
-			              "Role": "fiscal_period_table"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "RC_balances_have_fiscal_period_tables"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fiscal_period_table"
-			            },
-			            "Object": {
-			              "Role": "RC_balance"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fiscal_period_tables_have_RC_balances"
-			        }
-			      ]
-			    },
-			    "language_2_has_Language2master": {
-			      "Binding": {
-			        "ConceptualEntity": "Language2"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "language_2": {
-			          "Target": {
-			            "Entity": "language_2"
-			          }
-			        },
-			        "Language2master": {
-			          "Target": {
-			            "Entity": "Language2master"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "language_2"
-			            },
-			            "Object": {
-			              "Role": "Language2master"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "language_2_have_Language2masters"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "Language2master"
-			            },
-			            "Object": {
-			              "Role": "language_2"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "Language2masters_have_language_2"
 			        }
 			      ]
 			    },

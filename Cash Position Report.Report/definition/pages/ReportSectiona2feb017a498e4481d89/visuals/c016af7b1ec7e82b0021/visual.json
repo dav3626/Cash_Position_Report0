@@ -109,8 +109,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic ITContra",
-              "nativeQueryRef": "Money at Regional Bank Accounts",
-              "displayName": "Money at Regional Bank Accounts"
+              "nativeQueryRef": "Dynamic Money at Regional Bank Accounts"
             },
             {
               "field": {
@@ -124,8 +123,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Transmittal Cash Clearing",
-              "nativeQueryRef": "Transmittal Cash Clearing",
-              "displayName": "Transmittal Cash Clearing"
+              "nativeQueryRef": "Dynamic Transmittal Cash Clearing"
             },
             {
               "field": {
@@ -224,8 +222,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor LS",
-              "nativeQueryRef": "Leader Strategies ⟿",
-              "displayName": "Leader Strategies ⟿"
+              "nativeQueryRef": "Dynamic Donor LS"
             },
             {
               "field": {
@@ -239,8 +236,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor GCM",
-              "nativeQueryRef": "Global Church Movements ⟿",
-              "displayName": "Global Church Movements ⟿"
+              "nativeQueryRef": "Dynamic Donor GCM"
             },
             {
               "field": {
@@ -254,8 +250,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor JF",
-              "nativeQueryRef": "Jesus Film ⟿",
-              "displayName": "Jesus Film ⟿"
+              "nativeQueryRef": "Dynamic Donor JF"
             },
             {
               "field": {
@@ -269,8 +264,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor RM",
-              "nativeQueryRef": "Resource Ministries ⟿",
-              "displayName": "Resource Ministries ⟿"
+              "nativeQueryRef": "Dynamic Donor RM"
             },
             {
               "field": {
@@ -284,8 +278,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor LDHR",
-              "nativeQueryRef": "LDHR ⟿",
-              "displayName": "LDHR ⟿"
+              "nativeQueryRef": "Dynamic Donor LDHR"
             },
             {
               "field": {
@@ -299,8 +292,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor FD",
-              "nativeQueryRef": "Fund Development ⟿",
-              "displayName": "Fund Development ⟿"
+              "nativeQueryRef": "Dynamic Donor FD"
             },
             {
               "field": {
@@ -314,8 +306,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor Ops",
-              "nativeQueryRef": "Operations ⟿",
-              "displayName": "Operations ⟿"
+              "nativeQueryRef": "Dynamic Donor Ops"
             },
             {
               "field": {
@@ -329,8 +320,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor NL",
-              "nativeQueryRef": "National Leadership ⟿",
-              "displayName": "National Leadership ⟿"
+              "nativeQueryRef": "Dynamic Donor NL"
             },
             {
               "field": {
@@ -344,8 +334,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor Other",
-              "nativeQueryRef": "Other ⟿",
-              "displayName": "Other ⟿"
+              "nativeQueryRef": "Dynamic Donor Other"
             },
             {
               "field": {
@@ -361,6 +350,20 @@
               "queryRef": "CPR Dynamic Measures.Dynamic Donor Designated",
               "nativeQueryRef": "TOTAL OF DONOR DESIGNATED FUNDS ⟿",
               "displayName": "TOTAL OF DONOR DESIGNATED FUNDS ⟿"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
+                  "Property": "Dynamic Donor All ALLCAPS"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic Donor All ALLCAPS",
+              "nativeQueryRef": "Dynamic Donor All ALLCAPS"
             },
             {
               "field": {
@@ -399,12 +402,11 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Short-Term Receivables"
+                  "Property": "Dynamic Short-Term Receivables OTHERTITLE"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic Short-Term Collectibles",
-              "nativeQueryRef": "Plus: Short-Term Receivables",
-              "displayName": "Plus: Short-Term Receivables"
+              "queryRef": "CPR Dynamic Measures.Dynamic Short-Term Receivables OTHERTITLE",
+              "nativeQueryRef": "Dynamic Short-Term Receivables OTHERTITLE"
             },
             {
               "field": {
@@ -429,12 +431,40 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
+                  "Property": "Dynamic Payables & Current Liabilities OTHERTITLE"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic Payables & Current Liabilities OTHERTITLE",
+              "nativeQueryRef": "Dynamic Payables & Current Liabilities OTHERTITLE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
                   "Property": "Dynamic Short-Term R&L Running Total"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Other Restrictions Running Total",
               "nativeQueryRef": "TOTAL OF OTHER RESTRICTIONS",
               "displayName": "TOTAL OF OTHER RESTRICTIONS"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
+                  "Property": "Dynamic Short-Term R&L Running Total NEWTITLE"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total NEWTITLE",
+              "nativeQueryRef": "Dynamic Short-Term R&L Running Total NEWTITLE"
             },
             {
               "field": {
@@ -463,8 +493,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic UFB",
-              "nativeQueryRef": "Unrestricted Fund Balance",
-              "displayName": "Unrestricted Fund Balance"
+              "nativeQueryRef": "Dynamic UFB"
             },
             {
               "field": {
@@ -478,8 +507,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic 12 Month Avg Min Exp",
-              "nativeQueryRef": "12 Month Average Ministry Exps1",
-              "displayName": "12 Month Average Ministry Exps"
+              "nativeQueryRef": "Dynamic 12 Month Avg Min Exp Adjusted"
             },
             {
               "field": {
@@ -493,8 +521,7 @@
                 }
               },
               "queryRef": "Measure Table.Financial Agility Measure Adjusted",
-              "nativeQueryRef": "Financial Agility Measure",
-              "displayName": "Financial Agility Measure"
+              "nativeQueryRef": "Financial Agility Measure Adjusted"
             },
             {
               "field": {
@@ -538,8 +565,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Staff",
-              "nativeQueryRef": "Staff1",
-              "displayName": "Staff"
+              "nativeQueryRef": "Dynamic Internal Staff"
             },
             {
               "field": {
@@ -553,8 +579,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal SLM",
-              "nativeQueryRef": "Student Led Movements ⟿1",
-              "displayName": "Student Led Movements ⟿"
+              "nativeQueryRef": "Dynamic Internal SLM"
             },
             {
               "field": {
@@ -568,8 +593,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal DS",
-              "nativeQueryRef": "Digital Strategies ⟿1",
-              "displayName": "Digital Strategies ⟿"
+              "nativeQueryRef": "Dynamic Internal DS"
             },
             {
               "field": {
@@ -583,8 +607,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal LS",
-              "nativeQueryRef": "Leader Strategies ⟿1",
-              "displayName": "Leader Strategies ⟿"
+              "nativeQueryRef": "Dynamic Internal LS"
             },
             {
               "field": {
@@ -598,8 +621,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal GCM",
-              "nativeQueryRef": "Global Church Movements ⟿1",
-              "displayName": "Global Church Movements ⟿"
+              "nativeQueryRef": "Dynamic Internal GCM"
             },
             {
               "field": {
@@ -613,8 +635,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal JF",
-              "nativeQueryRef": "Jesus Film ⟿1",
-              "displayName": "Jesus Film ⟿"
+              "nativeQueryRef": "Dynamic Internal JF"
             },
             {
               "field": {
@@ -628,8 +649,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal RM",
-              "nativeQueryRef": "Resource Ministries ⟿1",
-              "displayName": "Resource Ministries ⟿"
+              "nativeQueryRef": "Dynamic Internal RM"
             },
             {
               "field": {
@@ -643,8 +663,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal LDHR",
-              "nativeQueryRef": "LDHR ⟿1",
-              "displayName": "LDHR ⟿"
+              "nativeQueryRef": "Dynamic Internal LDHR"
             },
             {
               "field": {
@@ -658,8 +677,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal FD",
-              "nativeQueryRef": "Fund Development ⟿1",
-              "displayName": "Fund Development ⟿"
+              "nativeQueryRef": "Dynamic Internal FD"
             },
             {
               "field": {
@@ -673,8 +691,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Ops",
-              "nativeQueryRef": "Operations ⟿1",
-              "displayName": "Operations ⟿"
+              "nativeQueryRef": "Dynamic Internal Ops"
             },
             {
               "field": {
@@ -688,8 +705,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal NL",
-              "nativeQueryRef": "National Leadership ⟿1",
-              "displayName": "National Leadership ⟿"
+              "nativeQueryRef": "Dynamic Internal NL"
             },
             {
               "field": {
@@ -703,8 +719,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Other",
-              "nativeQueryRef": "Other ⟿1",
-              "displayName": "Other ⟿"
+              "nativeQueryRef": "Dynamic Internal Other"
             },
             {
               "field": {
@@ -720,6 +735,20 @@
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Total",
               "nativeQueryRef": "TOTAL OF INTERNAL RESTRICTIONS ⟿",
               "displayName": "TOTAL OF INTERNAL RESTRICTIONS ⟿"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
+                  "Property": "Dynamic Internal All ALLCAPS"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic Internal All ALLCAPS",
+              "nativeQueryRef": "Dynamic Internal All ALLCAPS"
             },
             {
               "field": {
@@ -763,8 +792,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic 12 Month Avg Min Exp",
-              "nativeQueryRef": "12 Month Average Ministry Exps1",
-              "displayName": "12 Month Average Ministry Exps"
+              "nativeQueryRef": "Dynamic 12 Month Avg Min Exp Adjusted"
             },
             {
               "field": {
@@ -3025,31 +3053,6 @@
             }
           },
           "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Short-Term Collectibles"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DCF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Payables & Current Liabilities"
           }
         },
@@ -4073,6 +4076,167 @@
           "selector": {
             "metadata": "Measure Table.Minus DESIGNATED DONOR FUNDS"
           }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#808080'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Donor All ALLCAPS"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCF0FF'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Short-Term Receivables OTHERTITLE"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCF0FF'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Payables & Current Liabilities OTHERTITLE"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#64A0B4'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total NEWTITLE"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#808080'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Internal All ALLCAPS"
+          }
         }
       ],
       "rowTotal": [
@@ -4877,7 +5041,8 @@
             "Property": "Dynamic Short-Term Receivables"
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "Filter72de3d5a48c0e90b30a2",

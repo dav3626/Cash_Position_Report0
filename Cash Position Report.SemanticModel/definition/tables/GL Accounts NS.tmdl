@@ -68,49 +68,6 @@ table 'GL Accounts NS'
 
 		annotation SummarizationSetBy = Automatic
 
-	column 'GL-Entity WID'
-		dataType: string
-		lineageTag: c8ed6223-dd75-4a5e-b682-41dc2ee9ba0e
-		summarizeBy: none
-		sourceColumn: GL-Entity WID
-
-		annotation SummarizationSetBy = Automatic
-
-	column 'Entity WID'
-		dataType: int64
-		formatString: 0
-		lineageTag: 0f1f08dc-1693-41f2-a24b-b5cb2c84a20a
-		summarizeBy: none
-		sourceColumn: Entity WID
-
-		annotation SummarizationSetBy = Automatic
-
-	column 'Parent WID'
-		dataType: int64
-		formatString: 0
-		lineageTag: 6b6d3563-b73c-43f6-af50-02bd9078edeb
-		summarizeBy: none
-		sourceColumn: Parent WID
-
-		annotation SummarizationSetBy = Automatic
-
-	column 'Parent Acct Name'
-		dataType: string
-		lineageTag: 8a80dfe6-13c8-44a1-8ad3-d808909a7446
-		summarizeBy: none
-		sourceColumn: Parent Acct Name
-
-		annotation SummarizationSetBy = Automatic
-
-	column 'Hierarchy Level'
-		dataType: int64
-		formatString: 0
-		lineageTag: f7b89b25-96cf-4337-a6ce-9a98f8ab31cc
-		summarizeBy: none
-		sourceColumn: Hierarchy Level
-
-		annotation SummarizationSetBy = Automatic
-
 	partition 'GL Accounts NS' = m
 		mode: import
 		queryGroup: 'NS Financial Tables'

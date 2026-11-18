@@ -627,6 +627,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 4 UFB/Avg/FAM Measures
 		lineageTag: c63aac73-0a2d-4eff-ae87-0bffa1af699f
 
+	/// [en-US]: "Staff"
 	measure 'Dynamic NegBal Staff' =
 			
 			VAR DNS =
@@ -643,6 +644,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 7db15c0c-547e-46cc-ae87-0b45eb756c41
 
+	/// [en-US]: "Student Led Movements ⟿"
 	measure 'Dynamic NegBal SLM' =
 			
 			VAR DNSLM =
@@ -659,6 +661,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 8c634172-2a2e-4343-a117-d56815054eaa
 
+	/// [en-US] "Digital Strategies ⟿"
 	measure 'Dynamic NegBal DS' = ```
 			
 			VAR DNDS= 
@@ -676,6 +679,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 67b8a04e-6b55-491c-a12b-a6601c90c044
 
+	/// [en-US] "Leader Strategies ⟿"
 	measure 'Dynamic NegBal LS' =
 			
 			VAR DNLS =
@@ -692,6 +696,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: d49c18a2-c425-4907-bd26-c723ee7541ca
 
+	/// [en-US] "Global Church Movements ⟿"
 	measure 'Dynamic NegBal GCM' = ```
 			
 			VAR DNGCM = 
@@ -709,6 +714,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 67230941-fd4b-48a6-aea4-f900bec97af4
 
+	/// [en-US] "Jesus Film ⟿"
 	measure 'Dynamic NegBal JF' =
 			
 			VAR DNJF =
@@ -741,6 +747,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 1e53e83b-2794-4308-8902-c2c617141fc1
 
+	/// [en-US] "LDHR ⟿"
 	measure 'Dynamic NegBal LDHR' =
 			
 			VAR DNLDHR =
@@ -757,6 +764,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 63a403c9-28a0-4b63-b3fd-e81ca099e545
 
+	/// [en-US] "Fund Development ⟿"
 	measure 'Dynamic NegBal FD' =
 			
 			VAR DNFD =
@@ -773,6 +781,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 7d573d0d-5562-45e2-b81e-ccd84159b603
 
+	/// [en-US] "Operations ⟿"
 	measure 'Dynamic NegBal Ops' =
 			
 			VAR DNOps =
@@ -789,6 +798,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 0cdda974-57f9-4bad-99d3-56b2bff893a6
 
+	/// [en-US] "National Leadership ⟿"
 	measure 'Dynamic NegBal NL' =
 			
 			VAR DNNL =
@@ -805,6 +815,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 0cd8354d-9a39-4f92-8b35-cb6f980f68c1
 
+	/// [en-US] "Other ⟿"
 	measure 'Dynamic NegBal Other' =
 			
 			VAR DNO =
@@ -1255,6 +1266,84 @@ table 'CPR Dynamic Measures'
 		formatString: #,0
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 8ebf92ee-9b7b-4919-87fc-d9120562604a
+
+	/// [en-US]: "TOTAL OF NEGATIVE RCs ⟿"
+	measure 'Dynamic NegBal Total ALLCAPS' =
+			
+			// dup of Dynamic NegBal Total
+			// added in order to make an ALL CAPS line in report.
+			VAR DNT =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal All],
+			    ""
+			)
+			RETURN
+			
+			IF ( DNT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNT )
+		formatString: #,0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: bbb02695-2ae9-4a4b-adf5-ed057a34eaf5
+
+	/// [en-US]: "Plus: Short-Term Receivables"
+	measure 'Dynamic Short-Term Receivables OTHERTITLE' =
+			
+			// dup of Dynamic Short-Term Receivables
+			// used so we could translate another title as "Plus: Short-Term Receivables"
+			VAR DSTR =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Short-Term C&R RunT Minus 1239],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Short-Term Receivables],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Short-term Receivables],
+			    ""
+			) * ( -1 )
+			RETURN
+			
+			IF ( DSTR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DSTR )
+		formatString: 0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: b23e0ef6-006c-4640-b27a-87211208ffa2
+
+	/// [en-US]:"Minus: Payables and Current Liabilities"
+	measure 'Dynamic Payables & Current Liabilities OTHERTITLE' =
+			
+			// dup of Dynamic Payables & Current Liabilities
+			// so we can make report title "Minus: Payables & Current Liabilities"
+			VAR DPCL =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Payables & CurLiab RunT Minus 2239],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Payables & Current Liabilities],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Payables & Current Liabilities],
+			    ""
+			) * ( -1 )
+			RETURN
+			
+			IF ( DPCL = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DPCL )
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: cc46cbd6-5ada-48a9-98ec-369de5aecfa3
+
+	/// [en-US]: "TOTAL OF OTHER RESTRICTIONS"
+	measure 'Dynamic Short-Term R&L Running Total NEWTITLE' =
+			
+			// dup of Dynamic Short-Term R&L Running Total
+			// so we can have translated title "TOTAL OF OTHER RESTRICTIONS"
+			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    BLANK(),
+			    VAR DORRT =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Short-Term Receivables & Liabilities RunT],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Other Restrictions Running Total] ,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Other Restrictions Running Total],
+			    ""
+			) * ( -1 )
+			RETURN
+			
+			IF ( DORRT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DORRT ))
+		formatString: #,0
+		displayFolder: 2 Receivable & Liability Measures
+		lineageTag: bb6473a2-cbfe-4fb7-814b-043f87589b9b
 
 	partition 'CPR Dynamic Measures' = m
 		mode: import
