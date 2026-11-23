@@ -864,8 +864,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal Staff",
-              "nativeQueryRef": "Staff2",
-              "displayName": "Staff"
+              "nativeQueryRef": "Dynamic NegBal Staff"
             },
             {
               "field": {
@@ -879,8 +878,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal SLM",
-              "nativeQueryRef": "Student Led Movements ⟿2",
-              "displayName": "Student Led Movements ⟿"
+              "nativeQueryRef": "Dynamic NegBal SLM"
             },
             {
               "field": {
@@ -894,8 +892,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal DS",
-              "nativeQueryRef": "Digital Strategies ⟿2",
-              "displayName": "Digital Strategies ⟿"
+              "nativeQueryRef": "Dynamic NegBal DS"
             },
             {
               "field": {
@@ -909,8 +906,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal LS",
-              "nativeQueryRef": "Leader Strategies ⟿2",
-              "displayName": "Leader Strategies ⟿"
+              "nativeQueryRef": "Dynamic NegBal LS"
             },
             {
               "field": {
@@ -924,8 +920,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal GCM",
-              "nativeQueryRef": "Global Church Movements ⟿2",
-              "displayName": "Global Church Movements ⟿"
+              "nativeQueryRef": "Dynamic NegBal GCM"
             },
             {
               "field": {
@@ -939,8 +934,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal JF",
-              "nativeQueryRef": "Jesus Film ⟿2",
-              "displayName": "Jesus Film ⟿"
+              "nativeQueryRef": "Dynamic NegBal JF"
             },
             {
               "field": {
@@ -954,8 +948,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal RM",
-              "nativeQueryRef": "Resource Ministries ⟿2",
-              "displayName": "Resource Ministries ⟿"
+              "nativeQueryRef": "Dynamic NegBal RM"
             },
             {
               "field": {
@@ -969,8 +962,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal LDHR",
-              "nativeQueryRef": "LDHR ⟿2",
-              "displayName": "LDHR ⟿"
+              "nativeQueryRef": "Dynamic NegBal LDHR"
             },
             {
               "field": {
@@ -984,8 +976,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal FD",
-              "nativeQueryRef": "Fund Development ⟿2",
-              "displayName": "Fund Development ⟿"
+              "nativeQueryRef": "Dynamic NegBal FD"
             },
             {
               "field": {
@@ -999,8 +990,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal Ops",
-              "nativeQueryRef": "Operations ⟿2",
-              "displayName": "Operations ⟿"
+              "nativeQueryRef": "Dynamic NegBal Ops"
             },
             {
               "field": {
@@ -1014,8 +1004,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal NL",
-              "nativeQueryRef": "National Leadership ⟿2",
-              "displayName": "National Leadership ⟿"
+              "nativeQueryRef": "Dynamic NegBal NL"
             },
             {
               "field": {
@@ -1029,8 +1018,7 @@
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal Other",
-              "nativeQueryRef": "Other ⟿2",
-              "displayName": "Other ⟿"
+              "nativeQueryRef": "Dynamic NegBal Other"
             },
             {
               "field": {

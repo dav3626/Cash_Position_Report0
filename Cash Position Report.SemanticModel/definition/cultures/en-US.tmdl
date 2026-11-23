@@ -26673,16 +26673,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Student Led Movements ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "SLM: Negative Balances": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26716,16 +26706,6 @@ cultureInfo en-US
 			        {
 			          "dynamic NegBal DS": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Digital Strategies ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26765,16 +26745,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Leader Strategies ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Leader Strategies: Negative Balances": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26808,16 +26778,6 @@ cultureInfo en-US
 			        {
 			          "dynamic NegBal GCM": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Global Church Movements ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26857,16 +26817,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Jesus Film ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Jesus Film: Negative Balances": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26900,16 +26850,6 @@ cultureInfo en-US
 			        {
 			          "dynamic NegBal RM": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Resource Ministries ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -26949,16 +26889,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "LDHR ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "LDHR: Negative Balances": {
 			            "State": "Suggested",
 			            "Source": {
@@ -26992,16 +26922,6 @@ cultureInfo en-US
 			        {
 			          "dynamic NegBal FD": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Fund Development ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -27041,16 +26961,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "Operations ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "Operations:                Negative Balances": {
 			            "State": "Suggested",
 			            "Source": {
@@ -27087,16 +26997,6 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "National Leadership ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
-			          }
-			        },
-			        {
 			          "National Leadership: Negative Balances": {
 			            "State": "Suggested",
 			            "Source": {
@@ -27130,16 +27030,6 @@ cultureInfo en-US
 			        {
 			          "dynamic NegBal other": {
 			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Other ⟿": {
-			            "State": "Suggested",
-			            "Source": {
-			              "Type": "External",
-			              "Agent": "PowerBI.VisualColumnRename"
-			            },
-			            "Weight": 0.9
 			          }
 			        },
 			        {
@@ -37911,171 +37801,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "currency_options_have_dynamic_total_cash_Balance_allCaps"
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS_has_hierarchy_level": {
-			      "Binding": {
-			        "ConceptualEntity": "GL Accounts NS"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "GL_accounts_NS": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS"
-			          }
-			        },
-			        "GL_accounts_NS.hierarchy_level": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS.hierarchy_level"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "GL_accounts_NS"
-			            },
-			            "Object": {
-			              "Role": "GL_accounts_NS.hierarchy_level"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "GL_accounts_NS_have_hierarchy_levels"
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS_has_parent_acct_name": {
-			      "Binding": {
-			        "ConceptualEntity": "GL Accounts NS"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "GL_accounts_NS": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS"
-			          }
-			        },
-			        "GL_accounts_NS.parent_acct_name": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS.parent_acct_name"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "GL_accounts_NS"
-			            },
-			            "Object": {
-			              "Role": "GL_accounts_NS.parent_acct_name"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "GL_accounts_NS_have_parent_acct_names"
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS_has_parent_WID": {
-			      "Binding": {
-			        "ConceptualEntity": "GL Accounts NS"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "GL_accounts_NS": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS"
-			          }
-			        },
-			        "GL_accounts_NS.parent_WID": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS.parent_WID"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "GL_accounts_NS"
-			            },
-			            "Object": {
-			              "Role": "GL_accounts_NS.parent_WID"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "GL_accounts_NS_have_parent_WIDs"
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS_has_entity_WID": {
-			      "Binding": {
-			        "ConceptualEntity": "GL Accounts NS"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "GL_accounts_NS": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS"
-			          }
-			        },
-			        "GL_accounts_NS.entity_WID": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS.entity_WID"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "GL_accounts_NS"
-			            },
-			            "Object": {
-			              "Role": "GL_accounts_NS.entity_WID"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "GL_accounts_NS_have_entity_WIDs"
-			        }
-			      ]
-			    },
-			    "GL_accounts_NS_has_GLentity_WID": {
-			      "Binding": {
-			        "ConceptualEntity": "GL Accounts NS"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "GL_accounts_NS": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS"
-			          }
-			        },
-			        "GL_accounts_NS.GLentity_WID": {
-			          "Target": {
-			            "Entity": "GL_accounts_NS.GLentity_WID"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "GL_accounts_NS"
-			            },
-			            "Object": {
-			              "Role": "GL_accounts_NS.GLentity_WID"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "GL_accounts_NS_have_GLentity_WIDs"
 			        }
 			      ]
 			    },
@@ -75290,7 +75015,7 @@ cultureInfo en-US
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "RC_lists_have_entity_WIDs"
+			          "ID": "RC_lists_have_entity_wids"
 			        }
 			      ]
 			    },
