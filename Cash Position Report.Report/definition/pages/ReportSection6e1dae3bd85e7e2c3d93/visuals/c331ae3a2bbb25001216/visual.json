@@ -1704,6 +1704,27 @@
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total"
           }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Right'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Measure Table.Displayed Currency Slicer Matrix"
+          }
         }
       ],
       "rowTotal": [

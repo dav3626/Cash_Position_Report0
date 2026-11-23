@@ -144,6 +144,20 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
+                  "Property": "Dynamic Total Cash Balance_allCaps"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic Total Cash Balance_allCaps",
+              "nativeQueryRef": "Dynamic Total Cash Balance_allCaps"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
                       "Entity": "Measure Table"
                     }
                   },
@@ -4236,6 +4250,32 @@
           },
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Internal All ALLCAPS"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Exchange Rate"
           }
         }
       ],
