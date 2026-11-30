@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c016af7b1ec7e82b0021",
   "position": {
     "x": 320,
@@ -1034,6 +1034,20 @@
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal Total",
               "nativeQueryRef": "TOTAL OF NEGATIVE RCs ⟿",
               "displayName": "TOTAL OF NEGATIVE RCs ⟿"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CPR Dynamic Measures"
+                    }
+                  },
+                  "Property": "Dynamic NegBal Total ALLCAPS"
+                }
+              },
+              "queryRef": "CPR Dynamic Measures.Dynamic NegBal Total ALLCAPS",
+              "nativeQueryRef": "Dynamic NegBal Total ALLCAPS"
             },
             {
               "field": {
@@ -4264,6 +4278,43 @@
           },
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Exchange Rate"
+          }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#64A0B4'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance_allCaps"
           }
         }
       ],
