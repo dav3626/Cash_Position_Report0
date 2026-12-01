@@ -2,17 +2,18 @@ cultureInfo ur-PK
 	translations
 		model Model
 			table 'Measure Table'
+				measure 'CASH BALANCE'
+					caption: کیش بیلنس
 				measure 'Minus DESIGNATED DONOR FUNDS'
-					caption: مائنس ڈونر نامزد فنڈز
+					caption: مائنس ڈونر کے نامزد کردہ فنڈز
 				measure 'INTERNAL RESTRICTIONS'
 					caption: مائنس داخلی پابندیاں
+				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+					caption: منفی ذمہ داری سینٹر بیلنس
 				measure 'Plus/Minus OTHER RESTRICTIONS'
-					caption: پلس/مائنس وصولی اور واجبات
+					caption: پلس/مائنس وصولی اور ذمہ داریاں
 				measure 'Displayed Currency Slicer Matrix'
-					caption: کرنسی میں:
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: مالی چستی کی پیمائش
+					caption: "کرنسی میں:"
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: کل بینک اور کیش
@@ -31,41 +32,110 @@ cultureInfo ur-PK
 				measure 'Dynamic Donor GCM'
 					caption: عالمی چرچ کی تحریکیں ⟿
 				measure 'Dynamic Donor JF'
-					caption: جیسس فلم
+					caption: جیسس فلم ⟿
 				measure 'Dynamic Donor RM'
-					caption: وسائل کی وزارتیں۔
+					caption: وسائل کی وزارتیں ⟿
 				measure 'Dynamic Donor LDHR'
-					caption: ایل ڈی ایچ آر
+					caption: ایل ڈی ایچ آر ⟿
 				measure 'Dynamic Donor FD'
-					caption: فنڈ کی ترقی
+					caption: فنڈ ڈویلپمنٹ ⟿
 				measure 'Dynamic Donor Ops'
-					caption: آپریشنز
+					caption: آپریشنز ⟿
 				measure 'Dynamic Donor NL'
-					caption: قومی قیادت
+					caption: قومی قیادت ⟿
 				measure 'Dynamic Donor Other'
-					caption: دیگر
+					caption: دیگر ⟿
 				measure 'Dynamic Donor All withDrill'
-					caption: ڈونر نامزد فنڈز کا کل ⟿
+					caption: ڈونر نامزد فنڈز ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: قلیل مدتی قابل وصول
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: قابل ادائیگی اور موجودہ واجبات
 				measure 'Dynamic Short-Term R&L Running Total'
-					caption: وصولیوں اور واجبات کی کل
+					caption: وصولی اور واجبات کا کل
 				measure 'Dynamic UFB'
 					caption: غیر متعینہ فنڈ بیلنس
 				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
 					caption: وزارت کے 12 ماہ کے اوسط اخراجات
 				measure 'Dynamic Internal Staff'
 					caption: جنوبی اور مشرقی افریقہ
+				measure 'Dynamic Internal SLM'
+					caption: طالب علم کی قیادت میں تحریکیں ⟿
 				measure 'Dynamic Donor Staff'
 					caption: جنوبی اور مشرقی افریقہ
+				measure 'Dynamic Internal DS'
+					caption: ڈیجیٹل حکمت عملی ⟿
+				measure 'Dynamic Internal LS'
+					caption: لیڈر کی حکمت عملی ⟿
+				measure 'Dynamic Internal GCM'
+					caption: عالمی چرچ کی تحریکیں ⟿
+				measure 'Dynamic Internal JF'
+					caption: جیسس فلم ⟿
+				measure 'Dynamic Internal RM'
+					caption: وسائل کی وزارتیں ⟿
+				measure 'Dynamic Internal LDHR'
+					caption: ایل ڈی ایچ آر ⟿
+				measure 'Dynamic Internal FD'
+					caption: فنڈ ڈویلپمنٹ ⟿
+				measure 'Dynamic Internal Ops'
+					caption: آپریشنز ⟿
+				measure 'Dynamic Internal NL'
+					caption: قومی قیادت ⟿
+				measure 'Dynamic Internal Other'
+					caption: دیگر ⟿
 				measure 'Dynamic Internal All withdrill'
 					caption: اندرونی پابندیاں ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: اندرونی پابندیوں کے بعد غیر محدود فنڈ بیلنس
+				measure 'Dynamic NegBal Staff'
+					caption: جنوبی اور مشرقی افریقہ
+				measure 'Dynamic NegBal SLM'
+					caption: طالب علم کی قیادت میں تحریکیں ⟿
+				measure 'Dynamic NegBal DS'
+					caption: ڈیجیٹل حکمت عملی ⟿
+				measure 'Dynamic NegBal LS'
+					caption: لیڈر کی حکمت عملی ⟿
+				measure 'Dynamic NegBal GCM'
+					caption: عالمی چرچ کی تحریکیں ⟿
+				measure 'Dynamic NegBal JF'
+					caption: جیسس فلم ⟿
+				measure 'Dynamic NegBal RM'
+					caption: وسائل کی وزارتیں ⟿
+				measure 'Dynamic NegBal LDHR'
+					caption: ایل ڈی ایچ آر ⟿
+				measure 'Dynamic NegBal FD'
+					caption: فنڈ ڈویلپمنٹ ⟿
+				measure 'Dynamic NegBal Ops'
+					caption: آپریشنز ⟿
+				measure 'Dynamic NegBal NL'
+					caption: قومی قیادت ⟿
+				measure 'Dynamic NegBal Other'
+					caption: دیگر ⟿
 				measure 'Dynamic NegBal Total'
 					caption: منفی RCs کی کل ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: شرح تبادلہ (مقامی ÷ منتخب)
+				measure 'Dynamic Total Cash Balance_allCaps'
+					caption: کل کیش بیلنس
+				measure 'Dynamic Donor All ALLCAPS'
+					caption: ڈونر کے نامزد کردہ فنڈز کا کل ⟿
+				measure 'Dynamic Internal All ALLCAPS'
+					caption: داخلی پابندیوں کا کل ⟿
+				measure 'Dynamic NegBal Total ALLCAPS'
+					caption: کل منفی آر سیز ⟿
+				measure 'Dynamic Short-Term Receivables OTHERTITLE'
+					caption: "پلس: قلیل مدتی وصولیاں"
+				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
+					caption: "مائنس: قابل ادائیگی اور موجودہ واجبات"
+				measure 'Dynamic Short-Term R&L Running Total NEWTITLE'
+					caption: دیگر پابندیوں کا کل
+				measure 'Dynamic Donor All'
+					caption: ڈونر نامزد فنڈز
+				measure 'Dynamic Internal All'
+					caption: اندرونی پابندیاں
+				measure 'Dynamic NegBal Total ALLCAPS dkblue'
+					caption: کل منفی آر سیز ⟿
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: مالی چستی کی پیمائش
 
