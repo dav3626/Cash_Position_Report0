@@ -5488,6 +5488,76 @@
           }
         },
         "type": "Advanced"
+      },
+      {
+        "name": "a5ebb40188cded8ce008",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "MonthYearDate"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "23cd59f1cd41ac2b5d41",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Total Cash Balance_allCaps"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3c6fdb99d71cadbb5865",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Donor All ALLCAPS"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a484d0aa2228a0accb92",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Internal All ALLCAPS"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "75e18b15f3aa3fc64385",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic NegBal Total ALLCAPS"
+          }
+        },
+        "type": "Advanced"
       }
     ],
     "filterSortOrder": "Custom"

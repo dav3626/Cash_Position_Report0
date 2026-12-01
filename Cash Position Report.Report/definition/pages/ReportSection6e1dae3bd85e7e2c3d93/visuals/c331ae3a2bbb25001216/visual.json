@@ -1938,6 +1938,202 @@
             }
           ]
         }
+      },
+      {
+        "name": "9727d3cfc03c13f6e52a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "MonthYearDate"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "c65eff439a91b77c5a84",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Displayed Currency Slicer Matrix"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1d5b47b178332a56faf8",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Exchange Rate"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "56db8d0fb6710a9eab1d",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Total Cash Balance"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3ae3e1becb2d747cdbff",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Donor All withDrill"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ec54b54f75e4322ebe96",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Short-Term R&L Running Total"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7f59dfd5fbd3e3e696d7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic UFB"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d551502cc2426faeca1e",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic 12 Month Avg Min Exp Adjusted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a076f3829788b538450f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Local Measures"
+              }
+            },
+            "Property": "Financial Agility Measure Adjusted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "facca8c1a4bb6c4ff052",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Band White"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "dc7ceac261fb9ea712c5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Internal All withdrill"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "cc258aa14111234bc65b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic UFB after Internal Restrictions"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1ba2921c63063e1e5efc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic NegBal Total"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "95770fe551a94ac1fea3",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measure Table"
+              }
+            },
+            "Property": "Band Black"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }
