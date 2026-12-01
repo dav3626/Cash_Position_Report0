@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "10b60371098b3321ad8a",
   "position": {
     "x": 15.094390190790467,
@@ -50,7 +50,7 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Internal All"
+                  "Property": "Dynamic Internal All withdrill"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Total",
@@ -433,7 +433,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Internal All"
+            "Property": "Dynamic Internal All withdrill"
           }
         },
         "type": "Advanced"

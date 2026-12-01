@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c331ae3a2bbb25001216",
   "position": {
     "x": 319.70177073625348,
@@ -104,7 +104,7 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Donor All"
+                  "Property": "Dynamic Donor All withDrill"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor All",
@@ -189,7 +189,7 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Internal All"
+                  "Property": "Dynamic Internal All withdrill"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal All",
@@ -583,7 +583,7 @@
                                       "Entity": "CPR Dynamic Measures"
                                     }
                                   },
-                                  "Property": "Dynamic Donor All"
+                                  "Property": "Dynamic Donor All withDrill"
                                 }
                               },
                               "Right": {
@@ -1125,7 +1125,7 @@
                                       "Entity": "CPR Dynamic Measures"
                                     }
                                   },
-                                  "Property": "Dynamic Internal All"
+                                  "Property": "Dynamic Internal All withdrill"
                                 }
                               },
                               "Right": {
@@ -1164,7 +1164,7 @@
                                       "Entity": "CPR Dynamic Measures"
                                     }
                                   },
-                                  "Property": "Dynamic Internal All"
+                                  "Property": "Dynamic Internal All withdrill"
                                 }
                               },
                               "Right": {

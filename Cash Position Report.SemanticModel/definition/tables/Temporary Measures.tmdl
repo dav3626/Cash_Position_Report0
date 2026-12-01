@@ -574,9 +574,9 @@ table 'Temporary Measures'
 			
 			SWITCH(
 			    SELECTEDVALUE(Chart_Structure[Category]),
-			    "Donor/Designated Funds", [Dynamic Donor All],
+			    "Donor/Designated Funds", [Dynamic Donor All withDrill],
 			    "UFB after Internal Restrictions", [Dynamic UFB after Internal Restrictions],
-			    "Internal Restrictions", [Dynamic Internal All],
+			    "Internal Restrictions", [Dynamic Internal All withdrill],
 			    "Liabilities", [Dynamic Payables & Current Liabilities],
 			    "Total Cash Balance", [Dynamic Total Cash Balance],
 			    "Short-Term Receivables", [Dynamic Short-Term Receivables],

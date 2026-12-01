@@ -16,7 +16,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Internal All"
+            "Property": "Dynamic Internal All withdrill"
           }
         },
         "type": "Categorical",
@@ -38,7 +38,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Internal All"
+            "Property": "Dynamic Internal All withdrill"
           }
         }
       }

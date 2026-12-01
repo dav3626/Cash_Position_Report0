@@ -44,7 +44,7 @@ cultureInfo ar
 					caption: القيادة الوطنية
 				measure 'Dynamic Donor Other'
 					caption: أخرى
-				measure 'Dynamic Donor All'
+				measure 'Dynamic Donor All withDrill'
 					caption: إجمالي الأموال المخصصة من قبل المتبرعين ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: الذمم المدينة قصيرة الأجل
@@ -60,7 +60,7 @@ cultureInfo ar
 					caption: الخدام
 				measure 'Dynamic Donor Staff'
 					caption: الخدام
-				measure 'Dynamic Internal All'
+				measure 'Dynamic Internal All withdrill'
 					caption: القيود الداخلية ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: رصيد الصندوق غير المقيد بعد القيود الداخلية

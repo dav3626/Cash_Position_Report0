@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "85557b0709ec871450b8",
   "position": {
     "x": 319.73086627417996,
@@ -1748,7 +1748,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Donor All"
+            "Property": "Dynamic Donor All withDrill"
           }
         },
         "type": "Advanced",
@@ -1764,7 +1764,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Internal All"
+            "Property": "Dynamic Internal All withdrill"
           }
         },
         "type": "Advanced",

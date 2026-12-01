@@ -853,8 +853,8 @@ table 'Fiscal Year Based Measures'
 			    MAXX(
 			        CurrentDates,
 			        VAR StackedBarPositives = 
-			            MAX(0, [Dynamic Donor All]) 
-			            + MAX(0, [Dynamic Internal All]) 
+			            MAX(0, [Dynamic Donor All withDrill]) 
+			            + MAX(0, [Dynamic Internal All withdrill]) 
 			            + MAX(0, [Dynamic UFB after Internal Restrictions])
 			        
 			        VAR AreaPositives = 
@@ -881,8 +881,8 @@ table 'Fiscal Year Based Measures'
 			        CurrentDates,
 			        -- Isolates negative components for the Stacked Bar Chart
 			        VAR NegBarComponents = 
-			            MIN(0, [Dynamic Donor All]) 
-			            + MIN(0, [Dynamic Internal All]) 
+			            MIN(0, [Dynamic Donor All withDrill]) 
+			            + MIN(0, [Dynamic Internal All withdrill]) 
 			            + MIN(0, [Dynamic UFB after Internal Restrictions])
 			
 			        -- Negative component for the Area Chart (now a single series)

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9fd2eb2012a409d590bb",
   "position": {
     "x": 5.4545454545454541,
@@ -121,18 +121,6 @@
                                 "Value": "'Current Month'"
                               }
                             }
-                          ],
-                          [
-                            {
-                              "Literal": {
-                                "Value": "2026L"
-                              }
-                            },
-                            {
-                              "Literal": {
-                                "Value": "'Last Month'"
-                              }
-                            }
                           ]
                         ]
                       }
@@ -182,26 +170,6 @@
                                   }
                                 ]
                               }
-                            ],
-                            [
-                              {
-                                "0": [
-                                  {
-                                    "Literal": {
-                                      "Value": "2026L"
-                                    }
-                                  }
-                                ]
-                              },
-                              {
-                                "1": [
-                                  {
-                                    "Literal": {
-                                      "Value": "'Last Month'"
-                                    }
-                                  }
-                                ]
-                              }
                             ]
                           ],
                           "columns": [
@@ -235,10 +203,6 @@
                           {
                             "0": "2026",
                             "1": "Current Month"
-                          },
-                          {
-                            "0": "2026",
-                            "1": "Last Month"
                           }
                         ]
                       }

@@ -260,7 +260,10 @@ table 'CPR Dynamic Measures'
 		lineageTag: f80b8d5f-d64c-42f5-9241-8e40200d0717
 
 	/// [en-US]: "Donor Designated Funds ⟿"
-	measure 'Dynamic Donor All' =
+	measure 'Dynamic Donor All withDrill' = ```
+			
+			// copy of Dynamic Donor All
+			// for reporting 
 			
 			VAR DDDT =
 			SWITCH ( TRUE,
@@ -273,6 +276,7 @@ table 'CPR Dynamic Measures'
 			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
 			    BLANK(),
 			    IF ( DDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDDT ))
+			```
 		formatString: #,0
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: a90b310c-8427-4ac7-b91b-0c85058542ab
@@ -592,7 +596,7 @@ table 'CPR Dynamic Measures'
 		lineageTag: 522609d6-5095-40c1-98a3-0955e82b50ff
 
 	/// [en-US]: "Internal Restrictions ⟿"
-	measure 'Dynamic Internal All' =
+	measure 'Dynamic Internal All withdrill' =
 			
 			VAR DIA =
 			SWITCH ( TRUE,
@@ -1160,8 +1164,8 @@ table 'CPR Dynamic Measures'
 			VAR LowestValue =
 			    MINX (
 			        vMonths,
-			        MIN ( 0, [Dynamic Donor All] )
-			            + MIN ( 0, [Dynamic Internal All] )
+			        MIN ( 0, [Dynamic Donor All withDrill] )
+			            + MIN ( 0, [Dynamic Internal All withdrill] )
 			            + MIN ( 0, [Dynamic UFB after Internal Restrictions] )
 			    )
 			RETURN
@@ -1192,8 +1196,8 @@ table 'CPR Dynamic Measures'
 			VAR HighestValue =
 			    MAXX (
 			        vMonths,
-			        MAX ( 0, [Dynamic Donor All] )
-			            + MAX ( 0, [Dynamic Internal All] )
+			        MAX ( 0, [Dynamic Donor All withDrill] )
+			            + MAX ( 0, [Dynamic Internal All withdrill] )
 			            + MAX ( 0, [Dynamic UFB after Internal Restrictions] )
 			    )
 			RETURN
@@ -1344,6 +1348,67 @@ table 'CPR Dynamic Measures'
 		formatString: #,0
 		displayFolder: 2 Receivable & Liability Measures
 		lineageTag: bb6473a2-cbfe-4fb7-814b-043f87589b9b
+
+	/// [en-US]: "Donor Designated Funds"
+	measure 'Dynamic Donor All' =
+			
+			
+			//copy of Dynamic Donor All //
+			// for report purposes //
+			
+			VAR DDDT =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor All],
+			    ""
+			)
+			RETURN
+			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    BLANK(),
+			    IF ( DDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDDT ))
+		displayFolder: 1 Donor Designated Measures
+		lineageTag: f1d736d1-7945-48f5-9a1f-e15e1d7f6223
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [en-US]: "Internal Restrictions"
+	measure 'Dynamic Internal All' =
+			
+			VAR DIA =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal All],
+			    ""
+			)
+			RETURN
+			IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+			    BLANK(),
+			    IF ( DIA = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIA ))
+		displayFolder: 3 Internal Restriction Measures
+		lineageTag: aa188364-e793-4c01-ad3a-b846ff818f18
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// [en-US]: "TOTAL OF NEGATIVE RCs ⟿"
+	measure 'Dynamic NegBal Total ALLCAPS dkblue' =
+			
+			// dup of Dynamic NegBal Total
+			// added in order to make an ALL CAPS line in report.
+			VAR DNT =
+			SWITCH ( TRUE,
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal All],
+			    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal All],
+			    ""
+			)
+			RETURN
+			
+			IF ( DNT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNT )
+		formatString: 0
+		displayFolder: 5 Negative Balance Measures
+		lineageTag: 11f493e7-3fe1-4d73-b617-e27fb6272e4c
 
 	partition 'CPR Dynamic Measures' = m
 		mode: import

@@ -358,7 +358,7 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Donor All"
+                  "Property": "Dynamic Donor All withDrill"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Donor Designated",
@@ -743,7 +743,7 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Internal All"
+                  "Property": "Dynamic Internal All withdrill"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Internal Total",
@@ -1043,11 +1043,11 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic NegBal Total ALLCAPS"
+                  "Property": "Dynamic NegBal Total ALLCAPS dkblue"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic NegBal Total ALLCAPS",
-              "nativeQueryRef": "Dynamic NegBal Total ALLCAPS"
+              "queryRef": "CPR Dynamic Measures.Dynamic NegBal Total ALLCAPS dkblue",
+              "nativeQueryRef": "Dynamic NegBal Total ALLCAPS dkblue"
             },
             {
               "field": {
@@ -4316,6 +4316,43 @@
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance_allCaps"
           }
+        },
+        {
+          "properties": {
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#64A0B4'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic NegBal Total ALLCAPS dkblue"
+          }
         }
       ],
       "rowTotal": [
@@ -5313,7 +5350,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Donor All"
+            "Property": "Dynamic Donor All withDrill"
           }
         },
         "type": "Advanced"
@@ -5328,7 +5365,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Internal All"
+            "Property": "Dynamic Internal All withdrill"
           }
         },
         "type": "Advanced"

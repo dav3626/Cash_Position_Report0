@@ -44,7 +44,7 @@ cultureInfo es
 					caption: Liderazgo nacional
 				measure 'Dynamic Donor Other'
 					caption: Otro
-				measure 'Dynamic Donor All'
+				measure 'Dynamic Donor All withDrill'
 					caption: Total de fondos designados por el donante ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: Cuentas por cobrar a corto plazo
@@ -60,7 +60,7 @@ cultureInfo es
 					caption: Coordinador
 				measure 'Dynamic Donor Staff'
 					caption: Coordinador
-				measure 'Dynamic Internal All'
+				measure 'Dynamic Internal All withdrill'
 					caption: Restricciones internas ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: Saldo de Fondos no restringidos después de Restricciones Internas

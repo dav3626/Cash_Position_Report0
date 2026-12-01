@@ -50,7 +50,7 @@ cultureInfo fr-FR
 					caption: Direction nationale
 				measure 'Dynamic Donor Other'
 					caption: Autre
-				measure 'Dynamic Donor All'
+				measure 'Dynamic Donor All withDrill'
 					caption: Total des fonds désignés par les donateurs ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: Créances à court terme
@@ -88,7 +88,7 @@ cultureInfo fr-FR
 					caption: Direction nationale
 				measure 'Dynamic Internal Other'
 					caption: Autre
-				measure 'Dynamic Internal All'
+				measure 'Dynamic Internal All withdrill'
 					caption: Restrictions internes ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: Solde des fonds non affectés après restrictions internes

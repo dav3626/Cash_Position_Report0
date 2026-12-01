@@ -44,7 +44,7 @@ cultureInfo ur-PK
 					caption: قومی قیادت
 				measure 'Dynamic Donor Other'
 					caption: دیگر
-				measure 'Dynamic Donor All'
+				measure 'Dynamic Donor All withDrill'
 					caption: ڈونر نامزد فنڈز کا کل ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: قلیل مدتی قابل وصول
@@ -60,7 +60,7 @@ cultureInfo ur-PK
 					caption: جنوبی اور مشرقی افریقہ
 				measure 'Dynamic Donor Staff'
 					caption: جنوبی اور مشرقی افریقہ
-				measure 'Dynamic Internal All'
+				measure 'Dynamic Internal All withdrill'
 					caption: اندرونی پابندیاں ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: اندرونی پابندیوں کے بعد غیر محدود فنڈ بیلنس

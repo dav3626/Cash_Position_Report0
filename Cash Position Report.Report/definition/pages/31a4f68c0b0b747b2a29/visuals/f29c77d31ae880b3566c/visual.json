@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f29c77d31ae880b3566c",
   "position": {
     "x": 5,
@@ -43,7 +43,7 @@
               },
               "queryRef": "Date Table.Display Date",
               "nativeQueryRef": "Display Date",
-              "active": false
+              "active": true
             }
           ]
         }
@@ -99,7 +99,20 @@
             "isPinned": true
           }
         ],
-        "root": {}
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "2026L"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
       }
     ],
     "objects": {

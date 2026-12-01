@@ -44,7 +44,7 @@ cultureInfo en-GB
 					caption: National Leadership
 				measure 'Dynamic Donor Other'
 					caption: Other
-				measure 'Dynamic Donor All'
+				measure 'Dynamic Donor All withDrill'
 					caption: Total of Donor Designated Funds ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: Short-Term Receivables
@@ -60,7 +60,7 @@ cultureInfo en-GB
 					caption: Staff
 				measure 'Dynamic Donor Staff'
 					caption: Staff
-				measure 'Dynamic Internal All'
+				measure 'Dynamic Internal All withdrill'
 					caption: Internal Restrictions ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: Unrestricted Fund Balance after Internal Restrictions
