@@ -138,4 +138,6 @@ cultureInfo en-US
 					caption: Internal Restrictions
 				measure 'Dynamic NegBal Total ALLCAPS dkblue'
 					caption: TOTAL OF NEGATIVE RCs ⟿
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: Short-Term Receivables and Liabilities
 

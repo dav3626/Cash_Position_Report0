@@ -124,4 +124,6 @@ cultureInfo es-419
 					caption: Saldo total
 				measure 'Dynamic Total Cash Balance Including R&L'
 					caption: Saldo total de caja incluidas cuentas por cobrar y pasivos
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: Cuentas por cobrar y pasivos a corto plazo
 
