@@ -31,7 +31,7 @@ cultureInfo es
 				measure 'Dynamic Donor GCM'
 					caption: Movimientos de la Iglesia Global ⟿
 				measure 'Dynamic Donor JF'
-					caption: Película de Jesús
+					caption: Película de Jesús ⟿
 				measure 'Dynamic Donor RM'
 					caption: Ministerios de Recursos
 				measure 'Dynamic Donor LDHR'

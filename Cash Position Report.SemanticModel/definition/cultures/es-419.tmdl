@@ -37,7 +37,7 @@ cultureInfo es-419
 				measure 'Dynamic Donor GCM'
 					caption: Movimientos eclesiásticos globales ⟿
 				measure 'Dynamic Donor JF'
-					caption: Película de Jesús
+					caption: Película de Jesús ⟿
 				measure 'Dynamic Donor RM'
 					caption: Ministerios de Recursos
 				measure 'Dynamic Donor LDHR'
@@ -75,7 +75,7 @@ cultureInfo es-419
 				measure 'Dynamic Internal GCM'
 					caption: MGI
 				measure 'Dynamic Internal JF'
-					caption: Película de Jesús
+					caption: Película de Jesús ⟿
 				measure 'Dynamic Internal RM'
 					caption: Ministerios de Recursos
 				measure 'Dynamic Internal LDHR'
