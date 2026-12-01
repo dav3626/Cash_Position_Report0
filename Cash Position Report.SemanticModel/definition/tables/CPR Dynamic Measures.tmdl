@@ -156,7 +156,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 4ef60214-b517-4c3d-acf1-62b333cc4b6f
 
-	/// [en-US]: "Resource Ministries  ⟿"
+	/// [en-US]: "Resource Ministries ⟿"
 	/// 
 	measure 'Dynamic Donor RM' =
 			
@@ -191,7 +191,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 055c82b1-4e39-44cb-80f1-76f1c06f5669
 
-	/// [en-US]: "Fund Development  ⟿"
+	/// [en-US]: "Fund Development ⟿"
 	measure 'Dynamic Donor FD' =
 			
 			VAR DDFD =
@@ -208,7 +208,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 60873197-feeb-4bea-a68c-16677ed1ea09
 
-	/// [en-US]: "Operations  ⟿"
+	/// [en-US]: "Operations ⟿"
 	measure 'Dynamic Donor Ops' =
 			
 			VAR DDOps =
@@ -225,7 +225,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 99b16659-3d2a-435e-9ac1-019674bcabbc
 
-	/// [en-US]: "National Leadership  ⟿"
+	/// [en-US]: "National Leadership ⟿"
 	measure 'Dynamic Donor NL' =
 			
 			VAR DDNL =
@@ -242,7 +242,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 2d39ee10-72e8-4a03-94f9-ea775fd63d80
 
-	/// [en-US]: "Other  ⟿"
+	/// [en-US]: "Other ⟿"
 	measure 'Dynamic Donor Other' =
 			
 			VAR DDO =
@@ -390,7 +390,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: de463c54-26d3-4e56-bb5b-d50ff2527f46
 
-	/// [en-US] "Student Led Movements ⟿"
+	/// [en-US]: "Student Led Movements ⟿"
 	measure 'Dynamic Internal SLM' =
 			
 			VAR DISLM =
@@ -424,7 +424,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 1 Donor Designated Measures
 		lineageTag: 94829bc2-57e0-42f9-ad7b-7a0e7590bb98
 
-	/// [en-US] "Digital Strategies ⟿"
+	/// [en-US]: "Digital Strategies ⟿"
 	measure 'Dynamic Internal DS' =
 			
 			VAR DIDS =
@@ -441,7 +441,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: bf1b9478-002e-4b08-9a88-0378dbbbf4ac
 
-	/// [en-US] "Leader Strategies ⟿"
+	/// [en-US]: "Leader Strategies ⟿"
 	measure 'Dynamic Internal LS' =
 			
 			VAR DILS =
@@ -458,7 +458,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 81807492-d7f8-497a-a9b9-d11299938b7e
 
-	/// [en-US] "Global Church Movements ⟿"
+	/// [en-US]: "Global Church Movements ⟿"
 	measure 'Dynamic Internal GCM' =
 			
 			VAR DIGCM =
@@ -475,7 +475,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: eefaaef6-110d-413c-b782-d6288cd77a39
 
-	/// [en-US] "Jesus Film ⟿"
+	/// [en-US]: "Jesus Film ⟿"
 	measure 'Dynamic Internal JF' =
 			
 			VAR DIJF =
@@ -492,7 +492,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 603373dd-e7f3-48eb-85d1-fb4481c0fc21
 
-	/// [en-US] "Resource Ministries ⟿"
+	/// [en-US]: "Resource Ministries ⟿"
 	measure 'Dynamic Internal RM' = ```
 			
 			VAR DIRM = 
@@ -510,7 +510,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 383e4f12-7144-400c-b1df-d27f55dd810a
 
-	/// [en-US] "LDHR ⟿"
+	/// [en-US]: "LDHR ⟿"
 	measure 'Dynamic Internal LDHR' =
 			
 			VAR DILDHR =
@@ -527,7 +527,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 082a10ec-55ec-489b-a210-67f4bdd99760
 
-	/// [en-US] "Fund Development ⟿"
+	/// [en-US]: "Fund Development ⟿"
 	measure 'Dynamic Internal FD' =
 			
 			VAR DIFD =
@@ -544,7 +544,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: b8a98507-4ca5-4c39-9682-d3bc2f81a372
 
-	/// [en-US] "Operations ⟿"
+	/// [en-US]: "Operations ⟿"
 	measure 'Dynamic Internal Ops' =
 			
 			VAR DIOps =
@@ -561,7 +561,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 49412dfd-9f2b-4335-ab59-1127f765e087
 
-	/// [en-US] "National Leadership ⟿"
+	/// [en-US]: "National Leadership ⟿"
 	measure 'Dynamic Internal NL' =
 			
 			VAR DINL =
@@ -578,7 +578,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 3 Internal Restriction Measures
 		lineageTag: 9dfe0442-b4b0-4a57-9f6b-4e1cb745b455
 
-	/// [en-US] "Other ⟿"
+	/// [en-US]: "Other ⟿"
 	measure 'Dynamic Internal Other' =
 			
 			VAR DIO =
@@ -665,7 +665,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 8c634172-2a2e-4343-a117-d56815054eaa
 
-	/// [en-US] "Digital Strategies ⟿"
+	/// [en-US]: "Digital Strategies ⟿"
 	measure 'Dynamic NegBal DS' = ```
 			
 			VAR DNDS= 
@@ -683,7 +683,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 67b8a04e-6b55-491c-a12b-a6601c90c044
 
-	/// [en-US] "Leader Strategies ⟿"
+	/// [en-US]: "Leader Strategies ⟿"
 	measure 'Dynamic NegBal LS' =
 			
 			VAR DNLS =
@@ -700,7 +700,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: d49c18a2-c425-4907-bd26-c723ee7541ca
 
-	/// [en-US] "Global Church Movements ⟿"
+	/// [en-US]: "Global Church Movements ⟿"
 	measure 'Dynamic NegBal GCM' = ```
 			
 			VAR DNGCM = 
@@ -718,7 +718,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 67230941-fd4b-48a6-aea4-f900bec97af4
 
-	/// [en-US] "Jesus Film ⟿"
+	/// [en-US]: "Jesus Film ⟿"
 	measure 'Dynamic NegBal JF' =
 			
 			VAR DNJF =
@@ -735,6 +735,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: b803bbb0-f300-4e08-9eed-14d4b783e967
 
+	/// [en-US]: "Resource Ministries ⟿"
 	measure 'Dynamic NegBal RM' =
 			
 			VAR DNRM =
@@ -751,7 +752,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 1e53e83b-2794-4308-8902-c2c617141fc1
 
-	/// [en-US] "LDHR ⟿"
+	/// [en-US]: "LDHR ⟿"
 	measure 'Dynamic NegBal LDHR' =
 			
 			VAR DNLDHR =
@@ -768,7 +769,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 63a403c9-28a0-4b63-b3fd-e81ca099e545
 
-	/// [en-US] "Fund Development ⟿"
+	/// [en-US]: "Fund Development ⟿"
 	measure 'Dynamic NegBal FD' =
 			
 			VAR DNFD =
@@ -785,7 +786,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 7d573d0d-5562-45e2-b81e-ccd84159b603
 
-	/// [en-US] "Operations ⟿"
+	/// [en-US]: "Operations ⟿"
 	measure 'Dynamic NegBal Ops' =
 			
 			VAR DNOps =
@@ -802,7 +803,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 0cdda974-57f9-4bad-99d3-56b2bff893a6
 
-	/// [en-US] "National Leadership ⟿"
+	/// [en-US]: "National Leadership ⟿"
 	measure 'Dynamic NegBal NL' =
 			
 			VAR DNNL =
@@ -819,7 +820,7 @@ table 'CPR Dynamic Measures'
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 0cd8354d-9a39-4f92-8b35-cb6f980f68c1
 
-	/// [en-US] "Other ⟿"
+	/// [en-US]: "Other ⟿"
 	measure 'Dynamic NegBal Other' =
 			
 			VAR DNO =

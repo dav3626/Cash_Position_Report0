@@ -54,7 +54,7 @@ createOrReplace
 			displayFolder: 0 Cash Measures
 			lineageTag: 5f4628bb-23f1-4631-8180-72fe637ad942
 
-		/// [en-US]: "Total Cash Balance "
+		/// [en-US]: "Total Cash Balance"
 		measure 'Dynamic Total Cash Balance' =
 				
 				VAR DTCB =
@@ -140,7 +140,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 40bbba9f-4305-4b6d-bfe7-40ed3e958899
 
-		/// [en-US]: "Jesus Film"
+		/// [en-US]: "Jesus Film ⟿"
 		measure 'Dynamic Donor JF' = ```
 				
 				VAR DDJF = 
@@ -158,7 +158,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 4ef60214-b517-4c3d-acf1-62b333cc4b6f
 
-		/// [en-US]: "Resource Ministries"
+		/// [en-US]: "Resource Ministries ⟿"
 		/// 
 		measure 'Dynamic Donor RM' =
 				
@@ -176,7 +176,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 72050213-4d7f-4ad5-950b-5f72fd8d4ac1
 
-		/// [en-US]: "LDHR"
+		/// [en-US]: "LDHR ⟿"
 		measure 'Dynamic Donor LDHR' =
 				
 				VAR DDLDHR =
@@ -193,7 +193,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 055c82b1-4e39-44cb-80f1-76f1c06f5669
 
-		/// [en-US]: "Fund Development"
+		/// [en-US]: "Fund Development ⟿"
 		measure 'Dynamic Donor FD' =
 				
 				VAR DDFD =
@@ -210,7 +210,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 60873197-feeb-4bea-a68c-16677ed1ea09
 
-		/// [en-US]: "Operations"
+		/// [en-US]: "Operations ⟿"
 		measure 'Dynamic Donor Ops' =
 				
 				VAR DDOps =
@@ -227,7 +227,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 99b16659-3d2a-435e-9ac1-019674bcabbc
 
-		/// [en-US]: "National Leadership"
+		/// [en-US]: "National Leadership ⟿"
 		measure 'Dynamic Donor NL' =
 				
 				VAR DDNL =
@@ -244,7 +244,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 2d39ee10-72e8-4a03-94f9-ea775fd63d80
 
-		/// [en-US]: "Other"
+		/// [en-US]: "Other ⟿"
 		measure 'Dynamic Donor Other' =
 				
 				VAR DDO =
@@ -261,8 +261,11 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: f80b8d5f-d64c-42f5-9241-8e40200d0717
 
-		/// [en-US]: "Total of Donor Designated Funds ⟿"
-		measure 'Dynamic Donor All' =
+		/// [en-US]: "Donor Designated Funds ⟿"
+		measure 'Dynamic Donor All withDrill' = ```
+				
+				// copy of Dynamic Donor All
+				// for reporting 
 				
 				VAR DDDT =
 				SWITCH ( TRUE,
@@ -275,6 +278,7 @@ createOrReplace
 				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
 				    BLANK(),
 				    IF ( DDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDDT ))
+				```
 			formatString: #,0
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: a90b310c-8427-4ac7-b91b-0c85058542ab
@@ -388,6 +392,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: de463c54-26d3-4e56-bb5b-d50ff2527f46
 
+		/// [en-US]: "Student Led Movements ⟿"
 		measure 'Dynamic Internal SLM' =
 				
 				VAR DISLM =
@@ -421,6 +426,7 @@ createOrReplace
 			displayFolder: 1 Donor Designated Measures
 			lineageTag: 94829bc2-57e0-42f9-ad7b-7a0e7590bb98
 
+		/// [en-US]: "Digital Strategies ⟿"
 		measure 'Dynamic Internal DS' =
 				
 				VAR DIDS =
@@ -437,6 +443,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: bf1b9478-002e-4b08-9a88-0378dbbbf4ac
 
+		/// [en-US]: "Leader Strategies ⟿"
 		measure 'Dynamic Internal LS' =
 				
 				VAR DILS =
@@ -453,6 +460,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: 81807492-d7f8-497a-a9b9-d11299938b7e
 
+		/// [en-US]: "Global Church Movements ⟿"
 		measure 'Dynamic Internal GCM' =
 				
 				VAR DIGCM =
@@ -469,6 +477,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: eefaaef6-110d-413c-b782-d6288cd77a39
 
+		/// [en-US]: "Jesus Film ⟿"
 		measure 'Dynamic Internal JF' =
 				
 				VAR DIJF =
@@ -485,6 +494,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: 603373dd-e7f3-48eb-85d1-fb4481c0fc21
 
+		/// [en-US]: "Resource Ministries ⟿"
 		measure 'Dynamic Internal RM' = ```
 				
 				VAR DIRM = 
@@ -502,6 +512,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: 383e4f12-7144-400c-b1df-d27f55dd810a
 
+		/// [en-US]: "LDHR ⟿"
 		measure 'Dynamic Internal LDHR' =
 				
 				VAR DILDHR =
@@ -518,6 +529,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: 082a10ec-55ec-489b-a210-67f4bdd99760
 
+		/// [en-US]: "Fund Development ⟿"
 		measure 'Dynamic Internal FD' =
 				
 				VAR DIFD =
@@ -534,6 +546,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: b8a98507-4ca5-4c39-9682-d3bc2f81a372
 
+		/// [en-US]: "Operations ⟿"
 		measure 'Dynamic Internal Ops' =
 				
 				VAR DIOps =
@@ -550,6 +563,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: 49412dfd-9f2b-4335-ab59-1127f765e087
 
+		/// [en-US]: "National Leadership ⟿"
 		measure 'Dynamic Internal NL' =
 				
 				VAR DINL =
@@ -566,6 +580,7 @@ createOrReplace
 			displayFolder: 3 Internal Restriction Measures
 			lineageTag: 9dfe0442-b4b0-4a57-9f6b-4e1cb745b455
 
+		/// [en-US]: "Other ⟿"
 		measure 'Dynamic Internal Other' =
 				
 				VAR DIO =
@@ -583,7 +598,7 @@ createOrReplace
 			lineageTag: 522609d6-5095-40c1-98a3-0955e82b50ff
 
 		/// [en-US]: "Internal Restrictions ⟿"
-		measure 'Dynamic Internal All' =
+		measure 'Dynamic Internal All withdrill' =
 				
 				VAR DIA =
 				SWITCH ( TRUE,
@@ -618,6 +633,7 @@ createOrReplace
 			displayFolder: 4 UFB/Avg/FAM Measures
 			lineageTag: c63aac73-0a2d-4eff-ae87-0bffa1af699f
 
+		/// [en-US]: "Staff"
 		measure 'Dynamic NegBal Staff' =
 				
 				VAR DNS =
@@ -634,6 +650,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 7db15c0c-547e-46cc-ae87-0b45eb756c41
 
+		/// [en-US]: "Student Led Movements ⟿"
 		measure 'Dynamic NegBal SLM' =
 				
 				VAR DNSLM =
@@ -650,6 +667,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 8c634172-2a2e-4343-a117-d56815054eaa
 
+		/// [en-US]: "Digital Strategies ⟿"
 		measure 'Dynamic NegBal DS' = ```
 				
 				VAR DNDS= 
@@ -667,6 +685,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 67b8a04e-6b55-491c-a12b-a6601c90c044
 
+		/// [en-US]: "Leader Strategies ⟿"
 		measure 'Dynamic NegBal LS' =
 				
 				VAR DNLS =
@@ -683,6 +702,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: d49c18a2-c425-4907-bd26-c723ee7541ca
 
+		/// [en-US]: "Global Church Movements ⟿"
 		measure 'Dynamic NegBal GCM' = ```
 				
 				VAR DNGCM = 
@@ -700,6 +720,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 67230941-fd4b-48a6-aea4-f900bec97af4
 
+		/// [en-US]: "Jesus Film ⟿"
 		measure 'Dynamic NegBal JF' =
 				
 				VAR DNJF =
@@ -732,6 +753,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 1e53e83b-2794-4308-8902-c2c617141fc1
 
+		/// [en-US]: "LDHR ⟿"
 		measure 'Dynamic NegBal LDHR' =
 				
 				VAR DNLDHR =
@@ -748,6 +770,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 63a403c9-28a0-4b63-b3fd-e81ca099e545
 
+		/// [en-US]: "Fund Development ⟿"
 		measure 'Dynamic NegBal FD' =
 				
 				VAR DNFD =
@@ -764,6 +787,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 7d573d0d-5562-45e2-b81e-ccd84159b603
 
+		/// [en-US]: "Operations ⟿"
 		measure 'Dynamic NegBal Ops' =
 				
 				VAR DNOps =
@@ -780,6 +804,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 0cdda974-57f9-4bad-99d3-56b2bff893a6
 
+		/// [en-US]: "National Leadership ⟿"
 		measure 'Dynamic NegBal NL' =
 				
 				VAR DNNL =
@@ -796,6 +821,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: 0cd8354d-9a39-4f92-8b35-cb6f980f68c1
 
+		/// [en-US]: "Other ⟿"
 		measure 'Dynamic NegBal Other' =
 				
 				VAR DNO =
@@ -1140,8 +1166,8 @@ createOrReplace
 				VAR LowestValue =
 				    MINX (
 				        vMonths,
-				        MIN ( 0, [Dynamic Donor All] )
-				            + MIN ( 0, [Dynamic Internal All] )
+				        MIN ( 0, [Dynamic Donor All withDrill] )
+				            + MIN ( 0, [Dynamic Internal All withdrill] )
 				            + MIN ( 0, [Dynamic UFB after Internal Restrictions] )
 				    )
 				RETURN
@@ -1172,8 +1198,8 @@ createOrReplace
 				VAR HighestValue =
 				    MAXX (
 				        vMonths,
-				        MAX ( 0, [Dynamic Donor All] )
-				            + MAX ( 0, [Dynamic Internal All] )
+				        MAX ( 0, [Dynamic Donor All withDrill] )
+				            + MAX ( 0, [Dynamic Internal All withdrill] )
 				            + MAX ( 0, [Dynamic UFB after Internal Restrictions] )
 				    )
 				RETURN
@@ -1185,6 +1211,206 @@ createOrReplace
 			lineageTag: aa041f66-ef30-4ecb-93d5-f454cfc3dbdf
 
 			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		/// [en-US]: "TOTAL CASH BALANCE"
+		measure 'Dynamic Total Cash Balance_allCaps' =
+				
+				// duplicate of Dynamic Total Cash Balance but for translation
+				// want it in ALL CAPS
+				VAR DTCB =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Total Cash Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Total Cash Balance],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Total Cash Balance],
+				    ""
+				) * ( -1 )
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DTCB = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DTCB ))
+			formatString: #,0
+			displayFolder: 0 Cash Measures
+			lineageTag: 4f1474c9-b516-4435-bfbe-d20dfa26bac1
+
+		/// [en-US]: "TOTAL OF DONOR DESIGNATED FUNDS ⟿"
+		measure 'Dynamic Donor All ALLCAPS' =
+				
+				// copy of Dynamic Donor All
+				// used for translating CPR report
+				
+				VAR DDDT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor All],
+				    ""
+				)
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDDT ))
+			formatString: #,0
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: 7d267a05-c625-4626-a595-9be8754dd745
+
+		/// [en-US]: "TOTAL OF INTERNAL RESTRICTIONS ⟿"
+		measure 'Dynamic Internal All ALLCAPS' =
+				
+				// duplicate of Dynamic Internal All
+				// used for translating titles in CPR
+				VAR DIA =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal All],
+				    ""
+				)
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DIA = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIA ))
+			formatString: #,0
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: 8ebf92ee-9b7b-4919-87fc-d9120562604a
+
+		/// [en-US]: "TOTAL OF NEGATIVE RCs ⟿"
+		measure 'Dynamic NegBal Total ALLCAPS' =
+				
+				// dup of Dynamic NegBal Total
+				// added in order to make an ALL CAPS line in report.
+				VAR DNT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal All],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNT )
+			formatString: #,0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: bbb02695-2ae9-4a4b-adf5-ed057a34eaf5
+
+		/// [en-US]: "Plus: Short-Term Receivables"
+		measure 'Dynamic Short-Term Receivables OTHERTITLE' =
+				
+				// dup of Dynamic Short-Term Receivables
+				// used so we could translate another title as "Plus: Short-Term Receivables"
+				VAR DSTR =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Short-Term C&R RunT Minus 1239],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Short-Term Receivables],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Short-term Receivables],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF ( DSTR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DSTR )
+			formatString: 0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: b23e0ef6-006c-4640-b27a-87211208ffa2
+
+		/// [en-US]:"Minus: Payables and Current Liabilities"
+		measure 'Dynamic Payables & Current Liabilities OTHERTITLE' =
+				
+				// dup of Dynamic Payables & Current Liabilities
+				// so we can make report title "Minus: Payables & Current Liabilities"
+				VAR DPCL =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Payables & CurLiab RunT Minus 2239],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Payables & Current Liabilities],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Payables & Current Liabilities],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF ( DPCL = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DPCL )
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: cc46cbd6-5ada-48a9-98ec-369de5aecfa3
+
+		/// [en-US]: "TOTAL OF OTHER RESTRICTIONS"
+		measure 'Dynamic Short-Term R&L Running Total NEWTITLE' =
+				
+				// dup of Dynamic Short-Term R&L Running Total
+				// so we can have translated title "TOTAL OF OTHER RESTRICTIONS"
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    VAR DORRT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [Short-Term Receivables & Liabilities RunT],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Other Restrictions Running Total] ,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Other Restrictions Running Total],
+				    ""
+				) * ( -1 )
+				RETURN
+				
+				IF ( DORRT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DORRT ))
+			formatString: #,0
+			displayFolder: 2 Receivable & Liability Measures
+			lineageTag: bb6473a2-cbfe-4fb7-814b-043f87589b9b
+
+		/// [en-US]: "Donor Designated Funds"
+		measure 'Dynamic Donor All' =
+				
+				
+				//copy of Dynamic Donor All //
+				// for report purposes //
+				
+				VAR DDDT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Donor All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Donor All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Donor All],
+				    ""
+				)
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DDDT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DDDT ))
+			displayFolder: 1 Donor Designated Measures
+			lineageTag: f1d736d1-7945-48f5-9a1f-e15e1d7f6223
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		/// [en-US]: "Internal Restrictions"
+		measure 'Dynamic Internal All' =
+				
+				VAR DIA =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC Internal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro Internal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD Internal All],
+				    ""
+				)
+				RETURN
+				IF(SELECTEDVALUE('Currency Options'[Currency Type]) = "Local" && DISTINCTCOUNT('Entity Profile'[Base Currency Name]) > 1,
+				    BLANK(),
+				    IF ( DIA = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DIA ))
+			displayFolder: 3 Internal Restriction Measures
+			lineageTag: aa188364-e793-4c01-ad3a-b846ff818f18
+
+			annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+		/// [en-US]: "TOTAL OF NEGATIVE RCs ⟿"
+		measure 'Dynamic NegBal Total ALLCAPS dkblue' =
+				
+				// dup of Dynamic NegBal Total
+				// added in order to make an ALL CAPS line in report.
+				VAR DNT =
+				SWITCH ( TRUE,
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "Local", [LC NegBal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "EUR", [Euro NegBal All],
+				    SELECTEDVALUE ( 'Currency Options'[Currency Type] ) = "USD", [USD NegBal All],
+				    ""
+				)
+				RETURN
+				
+				IF ( DNT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNT )
+			formatString: 0
+			displayFolder: 5 Negative Balance Measures
+			lineageTag: 11f493e7-3fe1-4d73-b617-e27fb6272e4c
 
 		partition 'CPR Dynamic Measures' = m
 			mode: import

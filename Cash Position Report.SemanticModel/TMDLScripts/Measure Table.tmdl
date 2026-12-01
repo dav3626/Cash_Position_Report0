@@ -3,18 +3,23 @@ createOrReplace
 	table 'Measure Table'
 		lineageTag: ce656b43-30c9-4b11-aef7-277e0c12b00d
 
+		/// [en-US]: "CASH BALANCE"
 		measure 'CASH BALANCE' = [Displayed Currency Slicer Matrix]
 			lineageTag: 5f04111d-301e-485c-bfd1-a700ff67e51e
 
+		/// [en-US]: "Minus DONOR DESIGNATED FUNDS"
 		measure 'Minus DESIGNATED DONOR FUNDS' = [Displayed Currency Slicer Matrix]
 			lineageTag: cc59ecdb-d242-499a-90ea-33becb78df38
 
+		/// [en-US]: "Minus INTERNAL RESTRICTIONS"
 		measure 'INTERNAL RESTRICTIONS' = [Displayed Currency Slicer Matrix]
 			lineageTag: 01b039af-2b49-4580-a636-ff4ed74a845f
 
+		/// [en-US]: "NEGATIVE RESPONSIBILITY CENTER BALANCES"
 		measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES' = [Displayed Currency Slicer Matrix]
 			lineageTag: 8b7c12d1-628d-4405-9b8b-ab379178ef91
 
+		/// [en-US]: "Plus/Minus RECEIVABLES and LIABILITIES"
 		measure 'Plus/Minus OTHER RESTRICTIONS' = [Displayed Currency Slicer Matrix]
 			lineageTag: 79ebf8a9-cb20-4d1c-8a68-779337b23643
 
