@@ -173,6 +173,61 @@
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance Including R&L"
           }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 5,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Donor All noDrill"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#6C6AF3'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Internal All1"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#01B8AA'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic UFB after Internal Restrictions"
+          }
         }
       ],
       "labels": [
@@ -661,5 +716,79 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "0ff3e847d45b5ee8a8c8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "MonthYearDate"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "9465bc0a34e62784d3e5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Donor All"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6c024434d85bdb77cfa6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Internal All"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "802af3a9eace2c08ff54",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic UFB after Internal Restrictions"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c5cfb738367942a8254f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Total Cash Balance Including R&L"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }
