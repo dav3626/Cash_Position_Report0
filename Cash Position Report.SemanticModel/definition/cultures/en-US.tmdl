@@ -45,7 +45,7 @@ cultureInfo en-US
 				measure 'Dynamic Donor Other'
 					caption: Other
 				measure 'Dynamic Donor All withDrill'
-					caption: Total of Donor Designated Funds ⟿
+					caption: Donor Designated Funds ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: Short-Term Receivables
 				measure 'Dynamic Payables & Current Liabilities'
