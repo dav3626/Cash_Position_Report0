@@ -121,7 +121,7 @@
                   "Property": "Dynamic Short-Term R&L Running Total"
                 }
               },
-              "queryRef": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total",
+              "queryRef": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total1",
               "nativeQueryRef": "Dynamic Short-Term R&L Running Total"
             },
             {
@@ -615,134 +615,6 @@
               }
             ],
             "metadata": "CPR Dynamic Measures.Dynamic Donor All"
-          }
-        },
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Conditional": {
-                      "Cases": [
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "999999D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#000000'"
-                            }
-                          }
-                        },
-                        {
-                          "Condition": {
-                            "And": {
-                              "Left": {
-                                "Comparison": {
-                                  "ComparisonKind": 2,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "-9999990D"
-                                    }
-                                  }
-                                }
-                              },
-                              "Right": {
-                                "Comparison": {
-                                  "ComparisonKind": 3,
-                                  "Left": {
-                                    "Measure": {
-                                      "Expression": {
-                                        "SourceRef": {
-                                          "Entity": "CPR Dynamic Measures"
-                                        }
-                                      },
-                                      "Property": "Dynamic Short-Term R&L Running Total"
-                                    }
-                                  },
-                                  "Right": {
-                                    "Literal": {
-                                      "Value": "0D"
-                                    }
-                                  }
-                                }
-                              }
-                            }
-                          },
-                          "Value": {
-                            "Literal": {
-                              "Value": "'#FD625E'"
-                            }
-                          }
-                        }
-                      ]
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total"
           }
         },
         {
@@ -1342,6 +1214,59 @@
             ],
             "metadata": "CPR Dynamic Measures.Dynamic NegBal Total"
           }
+        },
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Conditional": {
+                      "Cases": [
+                        {
+                          "Condition": {
+                            "Comparison": {
+                              "ComparisonKind": 3,
+                              "Left": {
+                                "Measure": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Entity": "CPR Dynamic Measures"
+                                    }
+                                  },
+                                  "Property": "Dynamic Short-Term R&L Running Total"
+                                }
+                              },
+                              "Right": {
+                                "Literal": {
+                                  "Value": "0D"
+                                }
+                              }
+                            }
+                          },
+                          "Value": {
+                            "Literal": {
+                              "Value": "'#FD625E'"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total1"
+          }
         }
       ],
       "subTotals": [
@@ -1696,20 +1621,6 @@
             "styleHeader": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
                   "Value": "true"
                 }
               }
@@ -2010,20 +1921,6 @@
         "type": "Advanced"
       },
       {
-        "name": "ec54b54f75e4322ebe96",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "CPR Dynamic Measures"
-              }
-            },
-            "Property": "Dynamic Short-Term R&L Running Total"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "7f59dfd5fbd3e3e696d7",
         "field": {
           "Measure": {
@@ -2131,6 +2028,20 @@
               }
             },
             "Property": "Band Black"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ba505e9db2a2ff9cc273",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Short-Term R&L Running Total"
           }
         },
         "type": "Advanced"

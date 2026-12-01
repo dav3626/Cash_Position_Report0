@@ -56,7 +56,7 @@ cultureInfo fr-FR
 					caption: Créances à court terme
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: Dettes fournisseurs et passifs courants
-				measure 'Dynamic Short-Term R&L Running Total'
+				measure 'Dynamic Short-Term R&L Running Total TOTAL R&L'
 					caption: Total des créances et des dettes
 				measure 'Dynamic UFB'
 					caption: Solde des fonds non restreints

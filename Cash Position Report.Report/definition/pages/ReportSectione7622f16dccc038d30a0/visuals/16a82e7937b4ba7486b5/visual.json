@@ -179,12 +179,24 @@
                           [
                             {
                               "Literal": {
-                                "Value": "2026L"
+                                "Value": "2024L"
                               }
                             },
                             {
                               "Literal": {
-                                "Value": "'Current Month'"
+                                "Value": "'December 2024'"
+                              }
+                            }
+                          ],
+                          [
+                            {
+                              "Literal": {
+                                "Value": "2024L"
+                              }
+                            },
+                            {
+                              "Literal": {
+                                "Value": "'November 2024'"
                               }
                             }
                           ]
@@ -222,7 +234,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "2026L"
+                                      "Value": "2024L"
                                     }
                                   }
                                 ]
@@ -231,7 +243,27 @@
                                 "1": [
                                   {
                                     "Literal": {
-                                      "Value": "'Current Month'"
+                                      "Value": "'December 2024'"
+                                    }
+                                  }
+                                ]
+                              }
+                            ],
+                            [
+                              {
+                                "0": [
+                                  {
+                                    "Literal": {
+                                      "Value": "2024L"
+                                    }
+                                  }
+                                ]
+                              },
+                              {
+                                "1": [
+                                  {
+                                    "Literal": {
+                                      "Value": "'November 2024'"
                                     }
                                   }
                                 ]
@@ -267,8 +299,12 @@
                         },
                         "valueMap": [
                           {
-                            "0": "2026",
-                            "1": "Current Month"
+                            "0": "2024",
+                            "1": "December 2024"
+                          },
+                          {
+                            "0": "2024",
+                            "1": "November 2024"
                           }
                         ]
                       }

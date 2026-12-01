@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "65250f1085e09d79c0dc",
   "position": {
     "x": 5.4545454545454541,
@@ -87,7 +87,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'Agapé en Action France'"
+                                "Value": "'FamilyLife Philippines'"
                               }
                             }
                           ]

@@ -1796,7 +1796,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Short-Term R&L Running Total"
+            "Property": "Dynamic Short-Term R&L Running Total TOTAL R&L"
           }
         },
         "type": "Advanced",

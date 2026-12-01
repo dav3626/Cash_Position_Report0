@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "00420f184ed0ba6a4807",
   "position": {
     "x": 5,
@@ -80,7 +80,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'Europe'"
+                                "Value": "'SESA'"
                               }
                             }
                           ]

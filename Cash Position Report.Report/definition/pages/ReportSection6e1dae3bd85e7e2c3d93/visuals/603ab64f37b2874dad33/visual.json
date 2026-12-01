@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "603ab64f37b2874dad33",
   "position": {
     "x": 5.4545454545454541,
@@ -88,7 +88,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'France'"
+                                "Value": "'Philippines'"
                               }
                             }
                           ]
@@ -257,5 +257,23 @@
       "fieldChanges": true
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "4b84c54d8c45e3c15171",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ISO3"
+              }
+            },
+            "Property": "Display Name"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

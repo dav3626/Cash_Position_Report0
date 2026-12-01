@@ -459,7 +459,7 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Short-Term R&L Running Total"
+                  "Property": "Dynamic Short-Term R&L Running Total TOTAL R&L"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Other Restrictions Running Total",
@@ -474,7 +474,7 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Short-Term R&L Running Total NEWTITLE"
+                  "Property": "Dynamic Short-Term R&L Running Total OTHERRESTRICT"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Short-Term R&L Running Total NEWTITLE",
@@ -5395,7 +5395,7 @@
                 "Entity": "CPR Dynamic Measures"
               }
             },
-            "Property": "Dynamic Short-Term R&L Running Total"
+            "Property": "Dynamic Short-Term R&L Running Total TOTAL R&L"
           }
         },
         "type": "Advanced"

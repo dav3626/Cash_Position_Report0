@@ -50,7 +50,7 @@ cultureInfo en-GB
 					caption: Short-Term Receivables
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: Payables and Current Liabilities
-				measure 'Dynamic Short-Term R&L Running Total'
+				measure 'Dynamic Short-Term R&L Running Total TOTAL R&L'
 					caption: TOTAL OF RECEIVABLES AND LIABILITIES
 				measure 'Dynamic UFB'
 					caption: Unrestricted Fund Balance

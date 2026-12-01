@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "1aff501a287ffd62f933",
   "position": {
     "x": 5.4545454545454541,
@@ -87,7 +87,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "'Agapé en Action France'"
+                                "Value": "'FamilyLife Philippines'"
                               }
                             }
                           ]
@@ -249,5 +249,23 @@
       "fieldChanges": true
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e2fa71696b54ddbd65b9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Entity Profile"
+              }
+            },
+            "Property": "Entity Name"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
   }
 }

@@ -50,7 +50,7 @@ cultureInfo es
 					caption: Cuentas por cobrar a corto plazo
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: Cuentas por pagar y Pasivos Corrientes
-				measure 'Dynamic Short-Term R&L Running Total'
+				measure 'Dynamic Short-Term R&L Running Total TOTAL R&L'
 					caption: Total de cuentas por cobrar y pasivos
 				measure 'Dynamic UFB'
 					caption: Saldo de fondos no restringidos

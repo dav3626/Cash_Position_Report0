@@ -50,7 +50,7 @@ cultureInfo ar
 					caption: الذمم المدينة قصيرة الأجل
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: المستحقات والالتزامات المتداولة
-				measure 'Dynamic Short-Term R&L Running Total'
+				measure 'Dynamic Short-Term R&L Running Total TOTAL R&L'
 					caption: إجمالي المستحقات والالتزامات
 				measure 'Dynamic UFB'
 					caption: رصيد الصندوق غير المقيد

@@ -50,7 +50,7 @@ cultureInfo ur-PK
 					caption: قلیل مدتی قابل وصول
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: قابل ادائیگی اور موجودہ واجبات
-				measure 'Dynamic Short-Term R&L Running Total'
+				measure 'Dynamic Short-Term R&L Running Total TOTAL R&L'
 					caption: وصولیوں اور واجبات کی کل
 				measure 'Dynamic UFB'
 					caption: غیر متعینہ فنڈ بیلنس
