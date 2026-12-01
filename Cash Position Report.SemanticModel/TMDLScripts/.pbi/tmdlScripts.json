@@ -3,12 +3,9 @@
   "tabOrder": [
     "Script 1",
     "Script 2",
-    "CPR Dynamic Measures-old",
-    "CPR Local Measures-old",
-    "Currency Options-old",
     "CPR Local",
     "CPR Dynamic",
     "Measure Table"
   ],
-  "defaultTab": "CPR Dynamic"
+  "defaultTab": "Script 1"
 }

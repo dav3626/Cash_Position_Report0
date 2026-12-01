@@ -737,6 +737,7 @@ createOrReplace
 			displayFolder: 5 Negative Balance Measures
 			lineageTag: b803bbb0-f300-4e08-9eed-14d4b783e967
 
+		/// [en-US]: "Resource Ministries ⟿"
 		measure 'Dynamic NegBal RM' =
 				
 				VAR DNRM =
