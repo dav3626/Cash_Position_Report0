@@ -43,7 +43,7 @@
               },
               "queryRef": "Date Table.Display Date",
               "nativeQueryRef": "Display Date",
-              "active": true
+              "active": false
             }
           ]
         }
@@ -99,20 +99,7 @@
             "isPinned": true
           }
         ],
-        "root": {
-          "children": [
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "2026L"
-                  }
-                }
-              ],
-              "isToggled": true
-            }
-          ]
-        }
+        "root": {}
       }
     ],
     "objects": {
@@ -169,7 +156,7 @@
                           [
                             {
                               "Literal": {
-                                "Value": "2026L"
+                                "Value": "2024L"
                               }
                             }
                           ]
@@ -197,7 +184,7 @@
                                 "0": [
                                   {
                                     "Literal": {
-                                      "Value": "2026L"
+                                      "Value": "2024L"
                                     }
                                   }
                                 ]
@@ -221,7 +208,7 @@
                         },
                         "valueMap": [
                           {
-                            "0": "2026"
+                            "0": "2024"
                           }
                         ]
                       }
