@@ -2,17 +2,18 @@ cultureInfo en-GB
 	translations
 		model Model
 			table 'Measure Table'
+				measure 'CASH BALANCE'
+					caption: CASH BALANCE
 				measure 'Minus DESIGNATED DONOR FUNDS'
 					caption: Minus DONOR DESIGNATED FUNDS
 				measure 'INTERNAL RESTRICTIONS'
 					caption: Minus INTERNAL RESTRICTIONS
+				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+					caption: NEGATIVE RESPONSIBILITY CENTRE BALANCES
 				measure 'Plus/Minus OTHER RESTRICTIONS'
 					caption: Plus/Minus RECEIVABLES and LIABILITIES
 				measure 'Displayed Currency Slicer Matrix'
-					caption: Currency in:
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: Financial Agility Measure
+					caption: "Currency in:"
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: Total Bank and Cash
@@ -31,21 +32,21 @@ cultureInfo en-GB
 				measure 'Dynamic Donor GCM'
 					caption: Global Church Movements ⟿
 				measure 'Dynamic Donor JF'
-					caption: Jesus Film
+					caption: Jesus Film ⟿
 				measure 'Dynamic Donor RM'
-					caption: Resource Ministries
+					caption: Resource Ministries ⟿
 				measure 'Dynamic Donor LDHR'
-					caption: LDHR
+					caption: LDHR ⟿
 				measure 'Dynamic Donor FD'
-					caption: Fund Development
+					caption: Fund Development ⟿
 				measure 'Dynamic Donor Ops'
-					caption: Operations
+					caption: Operations ⟿
 				measure 'Dynamic Donor NL'
-					caption: National Leadership
+					caption: National Leadership ⟿
 				measure 'Dynamic Donor Other'
-					caption: Other
+					caption: Other ⟿
 				measure 'Dynamic Donor All withDrill'
-					caption: Total of Donor Designated Funds ⟿
+					caption: Donor Designated Funds ⟿
 				measure 'Dynamic Short-Term Receivables'
 					caption: Short-Term Receivables
 				measure 'Dynamic Payables & Current Liabilities'
@@ -58,14 +59,87 @@ cultureInfo en-GB
 					caption: 12 Month Average Ministry Expenses
 				measure 'Dynamic Internal Staff'
 					caption: Staff
+				measure 'Dynamic Internal SLM'
+					caption: Student Led Movements ⟿
 				measure 'Dynamic Donor Staff'
 					caption: Staff
+				measure 'Dynamic Internal DS'
+					caption: Digital Strategies ⟿
+				measure 'Dynamic Internal LS'
+					caption: Leader Strategies ⟿
+				measure 'Dynamic Internal GCM'
+					caption: Global Church Movements ⟿
+				measure 'Dynamic Internal JF'
+					caption: Jesus Film ⟿
+				measure 'Dynamic Internal RM'
+					caption: Resource Ministries ⟿
+				measure 'Dynamic Internal LDHR'
+					caption: LDHR ⟿
+				measure 'Dynamic Internal FD'
+					caption: Fund Development ⟿
+				measure 'Dynamic Internal Ops'
+					caption: Operations ⟿
+				measure 'Dynamic Internal NL'
+					caption: National Leadership ⟿
+				measure 'Dynamic Internal Other'
+					caption: Other ⟿
 				measure 'Dynamic Internal All withdrill'
 					caption: Internal Restrictions ⟿
 				measure 'Dynamic UFB after Internal Restrictions'
 					caption: Unrestricted Fund Balance after Internal Restrictions
+				measure 'Dynamic NegBal Staff'
+					caption: Staff
+				measure 'Dynamic NegBal SLM'
+					caption: Student Led Movements ⟿
+				measure 'Dynamic NegBal DS'
+					caption: Digital Strategies ⟿
+				measure 'Dynamic NegBal LS'
+					caption: Leader Strategies ⟿
+				measure 'Dynamic NegBal GCM'
+					caption: Global Church Movements ⟿
+				measure 'Dynamic NegBal JF'
+					caption: Jesus Film ⟿
+				measure 'Dynamic NegBal RM'
+					caption: Resource Ministries ⟿
+				measure 'Dynamic NegBal LDHR'
+					caption: LDHR ⟿
+				measure 'Dynamic NegBal FD'
+					caption: Fund Development ⟿
+				measure 'Dynamic NegBal Ops'
+					caption: Operations ⟿
+				measure 'Dynamic NegBal NL'
+					caption: National Leadership ⟿
+				measure 'Dynamic NegBal Other'
+					caption: Other ⟿
 				measure 'Dynamic NegBal Total'
 					caption: Total of Negative Responsibility Centres ⟿
 				measure 'Dynamic Exchange Rate'
 					caption: Exchange Rate (Local ÷ Selected)
+				measure 'Dynamic Total Cash Balance Including R&L'
+					caption: Total Cash Balance Including Receivables and Liabilities
+				measure 'Dynamic Total Cash Balance_allCaps'
+					caption: TOTAL CASH BALANCE
+				measure 'Dynamic Donor All ALLCAPS'
+					caption: TOTAL OF DONOR DESIGNATED FUNDS ⟿
+				measure 'Dynamic Internal All ALLCAPS'
+					caption: TOTAL OF INTERNAL RESTRICTIONS ⟿
+				measure 'Dynamic NegBal Total ALLCAPS'
+					caption: TOTAL OF NEGATIVE RESPONSIBILITY CENTRES ⟿
+				measure 'Dynamic Short-Term Receivables OTHERTITLE'
+					caption: "Plus: Short-Term Receivables"
+				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
+					caption: "Minus: Payables and Current Liabilities"
+				measure 'Dynamic Short-Term R&L Running Total OTHERRESTRICT'
+					caption: TOTAL OF OTHER RESTRICTIONS
+				measure 'Dynamic Donor All'
+					caption: Donor Designated Funds
+				measure 'Dynamic Internal All'
+					caption: Internal Restrictions
+				measure 'Dynamic NegBal Total ALLCAPS dkblue'
+					caption: TOTAL OF NEGATIVE RESPONSIBILITY CENTRES ⟿
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: Short-Term Receivables and Liabilities
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: Financial Agility Measure
 
