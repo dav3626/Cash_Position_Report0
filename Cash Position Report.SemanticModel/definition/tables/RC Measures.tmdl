@@ -11,7 +11,7 @@ table 'RC Measures'
 			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
 			        'CPR Designation Types'[cpr_designation_name] = "Discretionary Funds",
 			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
-			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			       KEEPFILTERS( NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } )),
 			        FILTER ( ALL ( 'Fiscal Period Table' ),
 			            'Fiscal Period Table'[Account Period ID] <= vAP
 			        )
@@ -32,7 +32,7 @@ table 'RC Measures'
 			        REMOVEFILTERS ( 'NS Transactions 4 CPR' ),
 			        'CPR Designation Types'[cpr_designation_name] = "Donor Funds",
 			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
-			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        KEEPFILTERS(NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } )),
 			        FILTER ( ALL ( 'Fiscal Period Table' ),
 			            'Fiscal Period Table'[Account Period ID] <= vAP
 			        )
@@ -72,7 +72,7 @@ table 'RC Measures'
 			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
 			        'CPR Designation Types'[cpr_designation_name] = "Internal Funds",
 			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
-			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        KEEPFILTERS(NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } )),
 			        FILTER ( ALL ( 'Fiscal Period Table' ),
 			            'Fiscal Period Table'[Account Period ID] <= vAP
 			        )
@@ -92,7 +92,7 @@ table 'RC Measures'
 			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
 			        'CPR Designation Types'[cpr_designation_name] = "None",
 			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
-			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        KEEPFILTERS(NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } )),
 			        FILTER ( ALL ( 'Fiscal Period Table' ),
 			                'Fiscal Period Table'[Account Period ID] <= vAP
 			            )
@@ -111,7 +111,7 @@ table 'RC Measures'
 			    CALCULATE (
 			        SUM ( 'NS Transactions 4 CPR'[total_local_amount] ),
 			        'GL Accounts NS'[GL Type] IN { "Income", "Other Income", "Expense", "Other Expense", "Equity" },
-			        NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } ),
+			        KEEPFILTERS(NOT ( 'RC List'[RC Code] IN { "ITCONTRA-System", "None" } )),
 			        FILTER ( ALL ( 'Fiscal Period Table' ),
 			                'Fiscal Period Table'[Account Period ID] <= vAP
 			            )

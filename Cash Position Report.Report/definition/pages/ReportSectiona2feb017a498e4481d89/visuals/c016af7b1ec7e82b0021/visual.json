@@ -4353,6 +4353,31 @@
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic NegBal Total ALLCAPS dkblue"
           }
+        },
+        {
+          "properties": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCF0FF'"
+                    }
+                  }
+                }
+              }
+            },
+            "styleHeader": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "CPR Dynamic Measures.Dynamic Bank & Cash"
+          }
         }
       ],
       "rowTotal": [
@@ -5441,6 +5466,118 @@
               }
             },
             "Property": "Dynamic UFB after Internal Restrictions"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b620293579caffa248ef",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Date Table"
+              }
+            },
+            "Property": "MonthYearDate"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "28c0e27c8ea4982cb6b2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Total Cash Balance_allCaps"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "14ff1a06bec4cbe22b31",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Donor All ALLCAPS"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3fef8c510ecf992e155b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Short-Term Receivables OTHERTITLE"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "388a5c59a5b89f0740cf",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Payables & Current Liabilities OTHERTITLE"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c0d9f41c0393c581ecd2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Short-Term R&L Running Total OTHERRESTRICT"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ebaaf3e0d16da17a1d76",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic Internal All ALLCAPS"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "427c43676ba911946cde",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "CPR Dynamic Measures"
+              }
+            },
+            "Property": "Dynamic NegBal Total ALLCAPS dkblue"
           }
         },
         "type": "Advanced"

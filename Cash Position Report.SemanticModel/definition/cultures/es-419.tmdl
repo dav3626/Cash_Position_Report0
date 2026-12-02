@@ -13,7 +13,10 @@ cultureInfo es-419
 				measure 'Plus/Minus OTHER RESTRICTIONS'
 					caption: Cuentas por cobrar y pasivos (más/menos)
 				measure 'Displayed Currency Slicer Matrix'
-					caption: "Moneda en:"
+					caption: Moneda en:
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: Indicador de Agilidad Financiera
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: Total de Bancos y Efectivo
@@ -124,9 +127,9 @@ cultureInfo es-419
 				measure 'Dynamic NegBal Total ALLCAPS'
 					caption: TOTAL DE RC NEGATIVOS ⟿
 				measure 'Dynamic Short-Term Receivables OTHERTITLE'
-					caption: "Además: Cuentas por cobrar a corto plazo"
+					caption: Además: Cuentas por cobrar a corto plazo
 				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
-					caption: "Menos: Cuentas por pagar y pasivos corrientes"
+					caption: Menos: Cuentas por pagar y pasivos corrientes
 				measure 'Dynamic Short-Term R&L Running Total OTHERRESTRICT'
 					caption: TOTAL DE OTRAS RESTRICCIONES
 				measure 'Dynamic Donor All'
@@ -137,7 +140,4 @@ cultureInfo es-419
 					caption: TOTAL DE RC NEGATIVOS ⟿
 				measure 'Dynamic Short-Term R&L Running Total'
 					caption: Cuentas por cobrar y pasivos a corto plazo
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: Indicador de Agilidad Financiera
 

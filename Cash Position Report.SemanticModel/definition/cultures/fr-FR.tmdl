@@ -13,7 +13,10 @@ cultureInfo fr-FR
 				measure 'Plus/Minus OTHER RESTRICTIONS'
 					caption: Plus/Moins CRÉANCES et PASSIFS
 				measure 'Displayed Currency Slicer Matrix'
-					caption: "Devise en :"
+					caption: Devise en :
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: Mesure de l'agilité financière
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: Total des espèces et des fonds bancaires
@@ -51,8 +54,6 @@ cultureInfo fr-FR
 					caption: Créances à court terme
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: Dettes fournisseurs et passifs courants
-				measure 'Dynamic Short-Term R&L Running Total'
-					caption: TOTAL DES CRÉANCES ET DES PASSIFS
 				measure 'Dynamic UFB'
 					caption: Solde des fonds non restreints
 				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
@@ -124,15 +125,15 @@ cultureInfo fr-FR
 				measure 'Dynamic NegBal Total ALLCAPS'
 					caption: TOTAL DES RC NÉGATIFS ⟿
 				measure 'Dynamic Short-Term Receivables OTHERTITLE'
-					caption: "De plus : créances à court terme"
+					caption: De plus : créances à court terme
 				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
-					caption: "Points négatifs : Dettes fournisseurs et passifs courants"
+					caption: Points négatifs : Dettes fournisseurs et passifs courants
 				measure 'Dynamic Donor All'
 					caption: Fonds désignés par les donateurs
 				measure 'Dynamic Internal All'
 					caption: Restrictions internes
 				measure 'Dynamic NegBal Total ALLCAPS dkblue'
 					caption: TOTAL DES RC NÉGATIFS ⟿
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: Mesure de l'agilité financière
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: TOTAL DES CRÉANCES ET DES PASSIFS
+

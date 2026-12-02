@@ -13,7 +13,10 @@ cultureInfo en-US
 				measure 'Plus/Minus OTHER RESTRICTIONS'
 					caption: Plus/Minus RECEIVABLES and LIABILITIES
 				measure 'Displayed Currency Slicer Matrix'
-					caption: "Currency in:"
+					caption: Currency in:
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: Financial Agility Measure
 			table 'CPR Dynamic Measures'
 				measure 'Dynamic Bank & Cash'
 					caption: Total Bank and Cash
@@ -124,9 +127,9 @@ cultureInfo en-US
 				measure 'Dynamic NegBal Total ALLCAPS'
 					caption: TOTAL OF NEGATIVE RCs ⟿
 				measure 'Dynamic Short-Term Receivables OTHERTITLE'
-					caption: "Plus: Short-Term Receivables"
+					caption: Plus: Short-Term Receivables
 				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
-					caption: "Minus: Payables and Current Liabilities"
+					caption: Minus: Payables and Current Liabilities
 				measure 'Dynamic Short-Term R&L Running Total OTHERRESTRICT'
 					caption: TOTAL OF OTHER RESTRICTIONS
 				measure 'Dynamic Donor All'
@@ -137,7 +140,4 @@ cultureInfo en-US
 					caption: TOTAL OF NEGATIVE RCs ⟿
 				measure 'Dynamic Short-Term R&L Running Total'
 					caption: Short-Term Receivables and Liabilities
-			table 'CPR Local Measures'
-				measure 'Financial Agility Measure Adjusted'
-					caption: Financial Agility Measure
 
