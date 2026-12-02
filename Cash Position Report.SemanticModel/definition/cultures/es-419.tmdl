@@ -51,7 +51,7 @@ cultureInfo es-419
 					caption: Cuentas por cobrar a corto plazo
 				measure 'Dynamic Payables & Current Liabilities'
 					caption: Cuentas por pagar y Pasivos Corrientes
-				measure 'Dynamic Short-Term R&L Running Total'
+				measure 'Dynamic Short-Term R&L Running Total TOTAL R&L'
 					caption: TOTAL DE CUENTAS POR COBRAR Y PASIVOS
 				measure 'Dynamic UFB'
 					caption: Saldo de fondos no restringidos
@@ -127,13 +127,16 @@ cultureInfo es-419
 					caption: "Además: Cuentas por cobrar a corto plazo"
 				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
 					caption: "Menos: Cuentas por pagar y pasivos corrientes"
-
+				measure 'Dynamic Short-Term R&L Running Total OTHERRESTRICT'
+					caption: TOTAL DE OTRAS RESTRICCIONES
 				measure 'Dynamic Donor All'
 					caption: Fondos designados por el donante
 				measure 'Dynamic Internal All'
 					caption: Restricciones internas
 				measure 'Dynamic NegBal Total ALLCAPS dkblue'
 					caption: TOTAL DE RC NEGATIVOS ⟿
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: Cuentas por cobrar y pasivos a corto plazo
 			table 'CPR Local Measures'
 				measure 'Financial Agility Measure Adjusted'
 					caption: Indicador de Agilidad Financiera
