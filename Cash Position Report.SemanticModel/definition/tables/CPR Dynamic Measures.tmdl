@@ -1182,6 +1182,7 @@ table 'CPR Dynamic Measures'
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	/// [en-US]: "Total Cash Balance Including Receivables and Liabilities"
 	measure 'Dynamic Total Cash Balance Including R&L' = ```
 			
 			    'CPR Dynamic Measures'[Dynamic Total Cash Balance] + 'CPR Dynamic Measures'[Dynamic Short-Term R&L Running Total TOTAL R&L]
@@ -1410,7 +1411,7 @@ table 'CPR Dynamic Measures'
 			RETURN
 			
 			IF ( DNT = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DNT )
-		formatString: 0
+		formatString: #,0
 		displayFolder: 5 Negative Balance Measures
 		lineageTag: 11f493e7-3fe1-4d73-b617-e27fb6272e4c
 
