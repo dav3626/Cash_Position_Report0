@@ -127,8 +127,7 @@ cultureInfo es-419
 					caption: "Además: Cuentas por cobrar a corto plazo"
 				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
 					caption: "Menos: Cuentas por pagar y pasivos corrientes"
-				measure 'Dynamic Short-Term R&L Running Total NEWTITLE'
-					caption: TOTAL DE OTRAS RESTRICCIONES
+
 				measure 'Dynamic Donor All'
 					caption: Fondos designados por el donante
 				measure 'Dynamic Internal All'

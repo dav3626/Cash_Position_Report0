@@ -127,8 +127,6 @@ cultureInfo fr-FR
 					caption: "De plus : créances à court terme"
 				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
 					caption: "Points négatifs : Dettes fournisseurs et passifs courants"
-				measure 'Dynamic Short-Term R&L Running Total NEWTITLE'
-					caption: TOTAL DES AUTRES RESTRICTIONS
 				measure 'Dynamic Donor All'
 					caption: Fonds désignés par les donateurs
 				measure 'Dynamic Internal All'
