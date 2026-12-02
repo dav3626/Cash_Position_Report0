@@ -1,0 +1,145 @@
+cultureInfo pt-BR
+	translations
+		model Model
+			table 'Measure Table'
+				measure 'CASH BALANCE'
+					caption: SALDO DE CAIXA
+				measure 'Minus DESIGNATED DONOR FUNDS'
+					caption: Menos fundos designados pelo doador
+				measure 'INTERNAL RESTRICTIONS'
+					caption: Menos restrições internas
+				measure 'NEGATIVE RESPONSIBILITY CENTER BALANCES'
+					caption: SALDOS NEGATIVOS DO CENTRO DE RESPONSABILIDADE
+				measure 'Plus/Minus OTHER RESTRICTIONS'
+					caption: Mais/Menos CONTAS A RECEBER e PASSIVOS
+				measure 'Displayed Currency Slicer Matrix'
+					caption: "Moeda em:"
+			table 'CPR Dynamic Measures'
+				measure 'Dynamic Bank & Cash'
+					caption: Total Bank e Cash
+				measure 'Dynamic Transmittal Cash Clearing'
+					caption: Transmissão de Compensação de Caixa
+				measure 'Dynamic Money at Regional Bank Accounts'
+					caption: Dinheiro em contas bancárias regionais
+				measure 'Dynamic Total Cash Balance'
+					caption: Saldo total em dinheiro
+				measure 'Dynamic Donor SLM'
+					caption: Movimentos liderados por estudantes ⟿
+				measure 'Dynamic Donor DS'
+					caption: Estratégias Digitais ⟿
+				measure 'Dynamic Donor LS'
+					caption: Estratégias de Liderança ⟿
+				measure 'Dynamic Donor GCM'
+					caption: Movimentos Globais da Igreja ⟿
+				measure 'Dynamic Donor JF'
+					caption: Filme de Jesus ⟿
+				measure 'Dynamic Donor RM'
+					caption: Ministérios de Recursos ⟿
+				measure 'Dynamic Donor LDHR'
+					caption: LDHR ⟿
+				measure 'Dynamic Donor FD'
+					caption: Desenvolvimento de Fundos ⟿
+				measure 'Dynamic Donor Ops'
+					caption: Operações ⟿
+				measure 'Dynamic Donor NL'
+					caption: Liderança Nacional ⟿
+				measure 'Dynamic Donor Other'
+					caption: Outros ⟿
+				measure 'Dynamic Donor All withDrill'
+					caption: Fundos designados pelo doador ⟿
+				measure 'Dynamic Short-Term Receivables'
+					caption: Contas a receber de curto prazo
+				measure 'Dynamic Payables & Current Liabilities'
+					caption: Contas a pagar e passivos circulantes
+				measure 'Dynamic Short-Term R&L Running Total TOTAL R&L'
+					caption: TOTAL DE CONTAS A RECEBER E PASSIVOS
+				measure 'Dynamic UFB'
+					caption: Saldo irrestrito do fundo
+				measure 'Dynamic 12 Month Avg Min Exp Adjusted'
+					caption: Média das despesas do ministério nos últimos 12 meses
+				measure 'Dynamic Internal Staff'
+					caption: Funcionários
+				measure 'Dynamic Internal SLM'
+					caption: Movimentos liderados por estudantes ⟿
+				measure 'Dynamic Donor Staff'
+					caption: Funcionários
+				measure 'Dynamic Internal DS'
+					caption: Estratégias Digitais ⟿
+				measure 'Dynamic Internal LS'
+					caption: Estratégias de Liderança ⟿
+				measure 'Dynamic Internal GCM'
+					caption: Movimentos Globais da Igreja ⟿
+				measure 'Dynamic Internal JF'
+					caption: Filme de Jesus ⟿
+				measure 'Dynamic Internal RM'
+					caption: Ministérios de Recursos ⟿
+				measure 'Dynamic Internal LDHR'
+					caption: LDHR ⟿
+				measure 'Dynamic Internal FD'
+					caption: Desenvolvimento de Fundos ⟿
+				measure 'Dynamic Internal Ops'
+					caption: Operações ⟿
+				measure 'Dynamic Internal NL'
+					caption: Liderança Nacional ⟿
+				measure 'Dynamic Internal Other'
+					caption: Outros ⟿
+				measure 'Dynamic Internal All withdrill'
+					caption: Restrições internas ⟿
+				measure 'Dynamic UFB after Internal Restrictions'
+					caption: Saldo de Fundos Não Restrito após Restrições Internas
+				measure 'Dynamic NegBal Staff'
+					caption: Funcionários
+				measure 'Dynamic NegBal SLM'
+					caption: Movimentos liderados por estudantes ⟿
+				measure 'Dynamic NegBal DS'
+					caption: Estratégias Digitais ⟿
+				measure 'Dynamic NegBal LS'
+					caption: Estratégias de Liderança ⟿
+				measure 'Dynamic NegBal GCM'
+					caption: Movimentos Globais da Igreja ⟿
+				measure 'Dynamic NegBal JF'
+					caption: Filme de Jesus ⟿
+				measure 'Dynamic NegBal RM'
+					caption: Ministérios de Recursos ⟿
+				measure 'Dynamic NegBal LDHR'
+					caption: LDHR ⟿
+				measure 'Dynamic NegBal FD'
+					caption: Desenvolvimento de Fundos ⟿
+				measure 'Dynamic NegBal Ops'
+					caption: Operações ⟿
+				measure 'Dynamic NegBal NL'
+					caption: Liderança Nacional ⟿
+				measure 'Dynamic NegBal Other'
+					caption: Outros ⟿
+				measure 'Dynamic NegBal Total'
+					caption: Total de RCs negativos ⟿
+				measure 'Dynamic Exchange Rate'
+					caption: Taxa de câmbio (local ÷ selecionada)
+				measure 'Dynamic Total Cash Balance Including R&L'
+					caption: Saldo total de caixa, incluindo contas a receber e passivos
+				measure 'Dynamic Total Cash Balance_allCaps'
+					caption: SALDO TOTAL EM DINHEIRO
+				measure 'Dynamic Donor All ALLCAPS'
+					caption: TOTAL DE FUNDOS DESTINADOS PELO DOADOR ⟿
+				measure 'Dynamic Internal All ALLCAPS'
+					caption: TOTAL DE RESTRIÇÕES INTERNAS ⟿
+				measure 'Dynamic NegBal Total ALLCAPS'
+					caption: TOTAL DE RCs NEGATIVOS ⟿
+				measure 'Dynamic Short-Term Receivables OTHERTITLE'
+					caption: "Além disso: Contas a receber de curto prazo"
+				measure 'Dynamic Payables & Current Liabilities OTHERTITLE'
+					caption: "Menos: Contas a pagar e passivos circulantes"
+				measure 'Dynamic Short-Term R&L Running Total OTHERRESTRICT'
+					caption: TOTAL DE OUTRAS RESTRIÇÕES
+				measure 'Dynamic Donor All'
+					caption: Fundos designados pelo doador
+				measure 'Dynamic Internal All'
+					caption: Restrições internas
+				measure 'Dynamic NegBal Total ALLCAPS dkblue'
+					caption: TOTAL DE RCs NEGATIVOS ⟿
+				measure 'Dynamic Short-Term R&L Running Total'
+					caption: Contas a receber e passivos de curto prazo
+			table 'CPR Local Measures'
+				measure 'Financial Agility Measure Adjusted'
+					caption: Medida de Agilidade Financeira
+
