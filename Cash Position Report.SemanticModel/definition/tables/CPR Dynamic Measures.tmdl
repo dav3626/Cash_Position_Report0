@@ -1309,7 +1309,7 @@ table 'CPR Dynamic Measures'
 			RETURN
 			
 			IF ( DSTR = BLANK() && COUNT ( 'Entity Profile'[Entity Alpha Code] ) = 1, 0, DSTR )
-		formatString: 0
+		formatString: #,0
 		displayFolder: 2 Receivable & Liability Measures
 		lineageTag: b23e0ef6-006c-4640-b27a-87211208ffa2
 

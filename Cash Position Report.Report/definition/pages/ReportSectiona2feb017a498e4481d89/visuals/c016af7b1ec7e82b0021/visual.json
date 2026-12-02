@@ -133,20 +133,6 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Total Cash Balance"
-                }
-              },
-              "queryRef": "CPR Dynamic Measures.Dynamic Total Cash Balance",
-              "nativeQueryRef": "Dynamic Total Cash Balance"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CPR Dynamic Measures"
-                    }
-                  },
                   "Property": "Dynamic Total Cash Balance_allCaps"
                 }
               },
@@ -358,21 +344,6 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Donor All withDrill"
-                }
-              },
-              "queryRef": "CPR Dynamic Measures.Dynamic Donor Designated",
-              "nativeQueryRef": "TOTAL OF DONOR DESIGNATED FUNDS ⟿",
-              "displayName": "TOTAL OF DONOR DESIGNATED FUNDS ⟿"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CPR Dynamic Measures"
-                    }
-                  },
                   "Property": "Dynamic Donor All ALLCAPS"
                 }
               },
@@ -430,41 +401,11 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Payables & Current Liabilities"
-                }
-              },
-              "queryRef": "CPR Dynamic Measures.Dynamic Payables & Current Liabilities",
-              "nativeQueryRef": "Minus: Payables & Current Liabilities",
-              "displayName": "Minus: Payables & Current Liabilities"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CPR Dynamic Measures"
-                    }
-                  },
                   "Property": "Dynamic Payables & Current Liabilities OTHERTITLE"
                 }
               },
               "queryRef": "CPR Dynamic Measures.Dynamic Payables & Current Liabilities OTHERTITLE",
               "nativeQueryRef": "Dynamic Payables & Current Liabilities OTHERTITLE"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CPR Dynamic Measures"
-                    }
-                  },
-                  "Property": "Dynamic Short-Term R&L Running Total TOTAL R&L"
-                }
-              },
-              "queryRef": "CPR Dynamic Measures.Dynamic Other Restrictions Running Total",
-              "nativeQueryRef": "TOTAL OF OTHER RESTRICTIONS",
-              "displayName": "TOTAL OF OTHER RESTRICTIONS"
             },
             {
               "field": {
@@ -743,21 +684,6 @@
                       "Entity": "CPR Dynamic Measures"
                     }
                   },
-                  "Property": "Dynamic Internal All withdrill"
-                }
-              },
-              "queryRef": "CPR Dynamic Measures.Dynamic Internal Total",
-              "nativeQueryRef": "TOTAL OF INTERNAL RESTRICTIONS ⟿",
-              "displayName": "TOTAL OF INTERNAL RESTRICTIONS ⟿"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CPR Dynamic Measures"
-                    }
-                  },
                   "Property": "Dynamic Internal All ALLCAPS"
                 }
               },
@@ -1019,21 +945,6 @@
               },
               "queryRef": "CPR Dynamic Measures.Dynamic NegBal Other",
               "nativeQueryRef": "Dynamic NegBal Other"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "CPR Dynamic Measures"
-                    }
-                  },
-                  "Property": "Dynamic NegBal Total"
-                }
-              },
-              "queryRef": "CPR Dynamic Measures.Dynamic NegBal Total",
-              "nativeQueryRef": "TOTAL OF NEGATIVE RCs ⟿",
-              "displayName": "TOTAL OF NEGATIVE RCs ⟿"
             },
             {
               "field": {
@@ -2762,43 +2673,6 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#64A0B4'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Total Cash Balance"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
                       "Value": "'#E6E6E6'"
                     }
                   }
@@ -3008,105 +2882,6 @@
           },
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Donor LS"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#808080'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Donor Designated"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#DCF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Payables & Current Liabilities"
-          }
-        },
-        {
-          "properties": {
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#64A0B4'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Other Restrictions Running Total"
           }
         },
         {
@@ -3443,43 +3218,6 @@
           },
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic Internal Other"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#808080'"
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic Internal Total"
           }
         },
         {
@@ -3884,43 +3622,6 @@
           },
           "selector": {
             "metadata": "CPR Dynamic Measures.Dynamic NegBal Other"
-          }
-        },
-        {
-          "properties": {
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#64A0B4'"
-                    }
-                  }
-                }
-              }
-            },
-            "styleHeader": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 0,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "CPR Dynamic Measures.Dynamic NegBal Total"
           }
         },
         {
@@ -5002,7 +4703,8 @@
             "Property": "Dynamic Payables & Current Liabilities"
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "Filterdf6b8d95688e85119c4b",
@@ -5363,7 +5065,8 @@
             "Property": "Dynamic Total Cash Balance"
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "Filter907ba8eddc8a8705aa87",
@@ -5378,7 +5081,8 @@
             "Property": "Dynamic Donor All withDrill"
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "Filtere98fb253007709986ea4",
@@ -5393,7 +5097,8 @@
             "Property": "Dynamic Internal All withdrill"
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "Filtera90c7b01ad659b38bb35",
@@ -5408,7 +5113,8 @@
             "Property": "Dynamic NegBal Total"
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "Filterda72d90abd64c7cc7c30",
@@ -5423,7 +5129,8 @@
             "Property": "Dynamic Short-Term R&L Running Total TOTAL R&L"
           }
         },
-        "type": "Advanced"
+        "type": "Advanced",
+        "howCreated": "User"
       },
       {
         "name": "Filter0b4030baeba7015e4e05",
